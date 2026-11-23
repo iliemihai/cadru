@@ -1,0 +1,14 @@
+# cheia API — nu intră niciodată în repository
+cadru_key.txt
+*_key.txt
+
+# rezultate și fișiere de lucru
+*.zip
+*.mp4
+*.mov
+*.m4a
+*.wav
+structura.json
+rezultate/
+__pycache__/
+.DS_Store

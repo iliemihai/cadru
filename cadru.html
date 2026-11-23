@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadru · capitole și cadre din video</title>
+<style>
+:root{--bg:#0d0e11;--pan:#15171c;--pan2:#1b1e25;--line:#272b35;--fg:#e8eaf0;--mut:#8b93a5;--dim:#5d6475;--acc:#7c8cff;--acc2:#a5b0ff;--ok:#3ecf8e;--warn:#f5a524;--err:#ff6b6b;--r:10px}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{background:var(--pan2);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s}
+button:hover:not(:disabled){background:#232732;border-color:#363c4a}button:disabled{opacity:.45;cursor:default}
+button.pri{background:var(--acc);border-color:var(--acc);color:#0b0c12;font-weight:600}button.pri:hover:not(:disabled){background:var(--acc2);border-color:var(--acc2)}
+button.ghost{background:none;border-color:transparent;color:var(--mut);padding:4px 8px}button.ghost:hover:not(:disabled){color:var(--fg);background:var(--pan2)}
+kbd{font:11px ui-monospace,Menlo,monospace;background:#0b0c10;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--mut);margin-left:6px}
+input[type=text],select{background:#0b0c10;border:1px solid var(--line);border-radius:8px;padding:8px 10px;outline:none}
+input[type=text]:focus,select:focus{border-color:var(--acc)}
+input[type=range]{accent-color:var(--acc);width:120px}
+.mut{color:var(--mut)}.mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+header{height:52px;flex:none;display:flex;align-items:center;gap:14px;padding:0 16px;border-bottom:1px solid var(--line);background:var(--pan)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:650;letter-spacing:-.01em;font-size:15px}
+.logo i{width:20px;height:20px;border-radius:6px;background:linear-gradient(135deg,var(--acc),#3ecf8e);display:block}
+#fname{color:var(--mut);max-width:28vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#prog{flex:1;min-width:120px;display:flex;flex-direction:column;gap:5px}
+#ptxt{font-size:12.5px;color:var(--mut);display:flex;justify-content:space-between;gap:10px;white-space:nowrap;overflow:hidden}
+#ptxt b{color:var(--fg);font-weight:500;overflow:hidden;text-overflow:ellipsis}
+#pbar{height:3px;background:var(--line);border-radius:2px;overflow:hidden}#pbar div{height:100%;width:0;background:var(--acc);transition:width .25s}
+.chip{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--mut);white-space:nowrap}
+.chip.ok{color:var(--ok);border-color:#1f4d3a}.chip.bad{color:var(--warn);border-color:#5a4215}
+
+/* ecran de start */
+#start{flex:1;display:grid;place-items:center;padding:24px;overflow:auto}
+.hero{width:min(720px,100%)}
+.hero h1{font-size:28px;letter-spacing:-.02em;margin:0 0 6px;font-weight:650}
+.hero p{color:var(--mut);margin:0 0 20px;font-size:15px}
+#drop{border:1.5px dashed #343a48;border-radius:14px;padding:38px 20px;text-align:center;cursor:pointer;background:var(--pan);transition:.15s}
+#drop:hover,#drop.over{border-color:var(--acc);background:#171a26}
+#drop b{font-size:16px;display:block;margin-bottom:4px}
+.urlrow{display:flex;gap:8px;margin-top:12px}.urlrow input{flex:1}
+#urlmsg{font-size:12.5px;margin-top:8px;min-height:18px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:18px;padding:14px;background:var(--pan);border:1px solid var(--line);border-radius:var(--r)}
+.opts label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mut)}
+.msg{margin-top:12px;padding:9px 12px;border-radius:8px;background:#2b1d0c;color:var(--warn);font-size:13px;border:1px solid #5a4215}
+
+/* spațiul de lucru */
+#work{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(380px,1fr);gap:1px;background:var(--line)}
+#left,#right{background:var(--bg);min-height:0;display:flex;flex-direction:column}
+#left{padding:14px;gap:10px;overflow:auto}
+#vid{width:100%;max-height:46vh;background:#000;border-radius:var(--r);flex:none}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#clock{margin-left:auto;color:var(--mut);font-size:13px}
+#tlwrap{background:var(--pan);border:1px solid var(--line);border-radius:var(--r);padding:8px 10px 6px;flex:none}
+#tl{width:100%;height:112px;display:block;touch-action:none}
+.legend{display:flex;gap:14px;font-size:11.5px;color:var(--dim);margin-top:4px;flex-wrap:wrap}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#striph{font-size:12px;color:var(--mut);display:flex;justify-content:space-between}
+#strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;flex:none;min-height:84px}
+.cand{position:relative;flex:none;width:128px;border-radius:7px;overflow:hidden;border:2px solid transparent;cursor:pointer;background:#000}
+.cand img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;opacity:.72}
+.cand:hover img{opacity:1}.cand.used{border-color:var(--acc)}.cand.used img{opacity:1}
+.cand span{position:absolute;left:4px;bottom:3px;font-size:10.5px;background:rgba(0,0,0,.7);padding:0 4px;border-radius:3px}
+.cand button{position:absolute;right:3px;top:3px;padding:0 6px;font-size:13px;line-height:18px;border-radius:5px;background:rgba(10,11,16,.85);opacity:0}
+.cand:hover button{opacity:1}
+
+#rhead{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px;background:var(--pan)}
+.tabs{display:flex;gap:4px}.tabs button{border:none;background:none;color:var(--mut);padding:5px 10px;border-radius:7px}
+.tabs button.on{background:var(--pan2);color:var(--fg)}
+.sl{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mut)}.sl b{color:var(--fg);min-width:32px;font-weight:500}
+#rbody{flex:1;overflow:auto;padding:12px 14px 40px}
+.ch{margin-bottom:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);overflow:hidden}
+.ch.act{border-color:#3a4160}
+.chh{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.chn{flex:none;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-weight:700;font-size:12px;color:#0b0c12}
+.cht{flex:1;min-width:0;font-weight:600;font-size:14.5px;outline:none;border-radius:5px;padding:1px 4px;margin-left:-4px}
+.cht:focus{background:#0b0c10;box-shadow:0 0 0 1px var(--acc)}
+.chtime{font-size:12px;color:var(--mut);cursor:pointer}
+.frs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;padding:10px 12px 12px}
+.fr{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg);position:relative}
+.fr.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.fr img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;display:block;cursor:pointer}
+.fr .tb{position:absolute;left:6px;top:6px;font-size:11px;background:rgba(0,0,0,.72);padding:1px 6px;border-radius:4px}
+.fr .rm{position:absolute;right:5px;top:5px;padding:0 7px;line-height:20px;background:rgba(10,11,16,.85);opacity:0}
+.fr:hover .rm{opacity:1}
+.fr p{margin:0;padding:7px 9px;font-size:12.5px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.fr p.open{display:block}
+.empty{padding:12px;color:var(--dim);font-size:12.5px}
+.skiprow{display:flex;align-items:center;gap:9px;margin:0 12px 10px;padding:6px 10px;border-radius:8px;cursor:pointer;
+  background:repeating-linear-gradient(135deg,rgba(245,165,36,.09) 0 6px,transparent 6px 12px);border:1px dashed rgba(245,165,36,.45);font-size:12.5px}
+.skiprow b{color:var(--warn);font-weight:600}.skiprow span{color:var(--mut);font-variant-numeric:tabular-nums}
+.skiprow i{margin-left:auto;color:var(--dim);font-style:normal;font-size:11.5px}
+.fr h4{margin:0;padding:8px 9px 0;font-size:13px;font-weight:600;line-height:1.35}
+.fr ul{margin:4px 0 0;padding:0 9px 0 26px;font-size:12.5px;color:#c9cfdb;line-height:1.5}
+.fr ul li{margin:1px 0}
+.fr .spk{padding:4px 9px 0;font-size:12px;color:var(--dim);font-style:italic}
+.fr .note{padding:3px 9px 0;font-size:12.5px;color:#c9cfdb;line-height:1.45}
+.ch.skip{opacity:.5}.ch.skip .chh{border-bottom:none}
+.sumcard{margin-bottom:14px;padding:12px 14px;border:1px solid #3a4160;border-radius:var(--r);background:linear-gradient(180deg,#191d2e,var(--pan))}
+.sumcard b{font-size:15px;display:block;margin-bottom:4px}.sumcard p{margin:0;color:#c9cfdb;font-size:13px}
+#claudeMsg{font-size:12px;color:var(--mut);flex:1;min-width:120px}
+.trl{display:flex;gap:10px;padding:5px 8px;border-radius:6px;cursor:pointer;font-size:13.5px}
+.trl:hover{background:var(--pan)}.trl.act{background:#1c2033}.trl time{color:var(--dim);flex:none;width:44px;font-size:12px;padding-top:1px}
+.trh{margin:14px 0 4px;font-weight:600;font-size:13px;display:flex;gap:8px;align-items:center}
+#log{white-space:pre-wrap;font:11.5px/1.5 ui-monospace,Menlo,monospace;color:var(--mut)}
+#capv{position:absolute;left:-9999px;width:2px;height:2px;opacity:0}
+[hidden]{display:none!important}
+@media (max-width:900px){#work{grid-template-columns:1fr;overflow:auto}body{overflow:auto}#right{min-height:70vh}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><i></i>Cadru</div>
+  <span id="fname"></span>
+  <div id="prog" hidden><div id="ptxt"><b id="pt"></b><span id="ps" class="mono"></span></div><div id="pbar"><div></div></div></div>
+  <span style="flex:1" id="spacer"></span>
+  <span class="chip" id="gpu">WebGPU…</span>
+  <span class="chip" id="mode" title="Ce e activ. Fără server nu merg: cartoanele de capitol, reclamele și structura scrisă de Claude.">verific…</span>
+  <button id="bNew" hidden>Alt video</button>
+  <button id="bCopyL" hidden title="Scheletul prezentării: un slot per slide, cu dovada de sub el">Copiază scheletul</button>
+  <button class="pri" id="bZip" hidden>Descarcă pachetul .zip</button>
+</header>
+
+<section id="start">
+  <div class="hero">
+    <h1>Din video în capitole, idei și cadre</h1>
+    <p>Totul rulează pe calculatorul tău: codecul găsește tăieturile, Whisper transcrie, un model de embeddings taie transcriptul în capitole, iar pentru fiecare idee se alege cadrul cel mai potrivit. Apoi ajustezi totul cu mouse-ul.</p>
+    <div id="drop"><b>Trage aici un video .mp4 / .mov</b><span class="mut">sau apasă ca să alegi un fișier</span><input type="file" id="fv" accept="video/mp4,video/quicktime,.mp4,.mov,.m4v" hidden></div>
+    <div class="urlrow"><input type="text" id="url" placeholder="sau lipește un link YouTube / link direct .mp4" spellcheck="false"><button class="pri" id="bUrl">Adu video-ul</button></div>
+    <div id="urlmsg" class="mut"></div>
+    <div class="opts">
+      <label>Transcriere <select id="asr">
+        <option value="onnx-community/whisper-tiny">Whisper tiny · cel mai rapid, mai multe greșeli</option>
+        <option value="onnx-community/whisper-base" selected>Whisper base · rapid</option>
+        <option value="onnx-community/whisper-small">Whisper small</option>
+        <option value="onnx-community/whisper-large-v3-turbo">Whisper large-v3-turbo · cel mai bun pt. română</option></select></label>
+      <label>Limba vorbită <select id="lang"><option value="english">engleză</option><option value="romanian">română</option><option value="french">franceză</option><option value="german">germană</option><option value="spanish">spaniolă</option></select></label>
+      <label>Alegerea cadrelor <select id="clip">
+        <option value="Xenova/clip-vit-base-patch32">potrivire text–imagine (CLIP, ~300 MB o dată)</option>
+        <option value="">doar vizual · fără model în plus</option></select></label>
+      <label>Structura (capitole, idei, cadre) <select id="struct">
+        <option value="claude">Claude, automat la final · recomandat (~0,25 $)</option>
+        <option value="local">doar local · gratis, fără internet</option></select></label>
+      <label>Titluri de capitol (varianta locală) <select id="vlm">
+        <option value="none">propoziția reprezentativă · instant</option>
+        <option value="0.8B">scrise de Qwen3.5-0.8B</option>
+        <option value="2B">scrise de Qwen3.5-2B</option></select></label>
+      <label>Titluri și slide-uri în <select id="olang"><option value="engleză">engleză</option><option value="română">română</option></select></label>
+    </div>
+    <div id="err"></div>
+  </div>
+</section>
+
+<section id="work" hidden>
+  <div id="left">
+    <video id="vid" controls playsinline></video>
+    <div class="bar">
+      <button id="bAdd">+ Cadru aici<kbd>F</kbd></button>
+      <button id="bCut">✂ Capitol nou aici<kbd>C</kbd></button>
+      <button id="bDel" disabled>Șterge cadrul<kbd>⌫</kbd></button>
+      <span id="clock" class="mono"></span>
+    </div>
+    <div id="tlwrap">
+      <canvas id="tl"></canvas>
+      <div class="legend"><span><i style="background:var(--acc)"></i>capitole · trage de margini</span><span><i style="background:#4b5262"></i>activitate în imagine</span><span><i style="background:#fff"></i>cadre alese · trage ca să muți, dublu-click ca să adaugi</span><span><i style="background:#2f6f55"></i>vorbire</span></div>
+    </div>
+    <div id="striph"><span id="stript">Candidați în capitolul curent</span><span>click = sari acolo · + = adaugă la cadre</span></div>
+    <div id="strip"></div>
+    <details><summary class="mut" style="cursor:pointer;font-size:12.5px">Jurnal</summary><div id="log"></div></details>
+  </div>
+  <div id="right">
+    <div id="rhead">
+      <div class="bar" style="justify-content:space-between">
+        <div class="tabs"><button class="on" data-tab="out">Structură</button><button data-tab="tr">Transcript</button></div>
+        <span id="count" class="mut" style="font-size:12.5px"></span>
+      </div>
+      <div class="bar">
+        <span class="sl">Capitole <input type="range" id="sN" min="0" max="20" value="0"><b id="vN">auto</b></span>
+        <span class="sl">Cadre / capitol <input type="range" id="sF" min="0" max="8" value="0"><b id="vF">auto</b></span>
+      </div>
+      <div class="bar" id="claudeBar" hidden>
+        <button class="pri" id="bClaude" title="Refă structura cu Claude. Trimite transcriptul, textul de pe ecran și foile de contact la Claude (~40.000 de tokeni, câțiva cenți)">✦ Alege cu Claude</button>
+        <button id="bPack" title="Descarcă cererea (text + foi de contact) ca s-o dai manual lui Claude">Pachet pentru Claude</button>
+        <button id="bImport" title="Încarcă răspunsul JSON primit de la Claude">Importă răspunsul</button>
+        <input type="file" id="fImport" accept=".json,application/json" hidden>
+        <span id="claudeMsg"></span>
+      </div>
+    </div>
+    <div id="rbody"><div id="out"></div><div id="trv" hidden></div></div>
+  </div>
+</section>
+<video id="capv" muted playsinline preload="auto"></video>
+<script>
+// ===== Nucleu: citire MP4 fără decodare + detecție momente =====
+const MP4 = (() => {
+  const str4 = (dv, p) => String.fromCharCode(dv.getUint8(p), dv.getUint8(p + 1), dv.getUint8(p + 2), dv.getUint8(p + 3));
+
+  function* boxes(dv, start, end) {
+    let p = start;
+    while (p + 8 <= end) {
+      let size = dv.getUint32(p), hdr = 8;
+      const type = str4(dv, p + 4);
+      if (size === 1) { size = Number(dv.getBigUint64(p + 8)); hdr = 16; }
+      else if (size === 0) size = end - p;
+      if (size < hdr || p + size > end) break;
+      yield { type, start: p + hdr, end: p + size };
+      p += size;
+    }
+  }
+  const child = (dv, box, type) => { for (const b of boxes(dv, box.start, box.end)) if (b.type === type) return b; return null; };
+
+  async function header(file, pos) {
+    const dv = new DataView(await file.slice(pos, Math.min(pos + 16, file.size)).arrayBuffer());
+    if (dv.byteLength < 8) return null;
+    let size = dv.getUint32(0), hdr = 8;
+    const type = str4(dv, 4);
+    if (size === 1 && dv.byteLength >= 16) { size = Number(dv.getBigUint64(8)); hdr = 16; }
+    else if (size === 0) size = file.size - pos;
+    return { size, type, hdr };
+  }
+
+  async function parse(file) {
+    let pos = 0, moov = null, moof = false, guard = 0;
+    while (pos < file.size && guard++ < 20000) {
+      const h = await header(file, pos);
+      if (!h || h.size < 8) break;
+      if (h.type === 'moov') moov = { pos, size: h.size };
+      if (h.type === 'moof') moof = true;
+      if (moov && moof) break;
+      pos += h.size;
+    }
+    if (!moov) throw new Error('Nu am găsit structura MP4 (moov). Încarcă un fișier .mp4 sau .mov.');
+    const dv = new DataView(await file.slice(moov.pos, moov.pos + moov.size).arrayBuffer());
+    const root = { start: 8, end: dv.byteLength };
+    for (const trak of boxes(dv, root.start, root.end)) {
+      if (trak.type !== 'trak') continue;
+      const mdia = child(dv, trak, 'mdia'); if (!mdia) continue;
+      const hdlr = child(dv, mdia, 'hdlr'); if (!hdlr || str4(dv, hdlr.start + 8) !== 'vide') continue;
+      const mdhd = child(dv, mdia, 'mdhd');
+      const ts = dv.getUint8(mdhd.start) === 1 ? dv.getUint32(mdhd.start + 20) : dv.getUint32(mdhd.start + 12);
+      const stbl = child(dv, child(dv, mdia, 'minf'), 'stbl');
+      const stsd = child(dv, stbl, 'stsd'); const codec = stsd ? str4(dv, stsd.start + 12) : '?';
+      let wc = null;
+      if (stsd) { // intrarea vizuală: header 8 + 78 bytes, apoi box-uri copil (avcC etc.)
+        const e0 = stsd.start + 8, eSize = dv.getUint32(e0), W = dv.getUint16(e0 + 32), Hh = dv.getUint16(e0 + 34);
+        for (const bx of boxes(dv, e0 + 8 + 78, e0 + eSize)) if (bx.type === 'avcC') {
+          const d = new Uint8Array(dv.buffer, dv.byteOffset + bx.start, bx.end - bx.start).slice();
+          const h = x => x.toString(16).padStart(2, '0');
+          wc = { codec: 'avc1.' + h(d[1]) + h(d[2]) + h(d[3]), description: d, codedWidth: W, codedHeight: Hh };
+        }
+      }
+      const stsz = child(dv, stbl, 'stsz');
+      if (!stsz) throw new Error('Formatul de mărimi (stz2) nu e suportat. Re-mux: ffmpeg -i in.mp4 -c copy out.mp4');
+      const fixed = dv.getUint32(stsz.start + 4), n = dv.getUint32(stsz.start + 8);
+      if (n === 0) throw new Error(moof ? 'MP4 fragmentat. Rulează: ffmpeg -i in.mp4 -c copy -movflags +faststart out.mp4' : 'Pista video nu are cadre.');
+      const size = new Float64Array(n);
+      for (let i = 0; i < n; i++) size[i] = fixed || dv.getUint32(stsz.start + 12 + 4 * i);
+      const key = new Uint8Array(n);
+      const stss = child(dv, stbl, 'stss');
+      if (stss) { const c = dv.getUint32(stss.start + 4); for (let i = 0; i < c; i++) key[dv.getUint32(stss.start + 8 + 4 * i) - 1] = 1; }
+      else key.fill(1);
+      const dts = new Float64Array(n);
+      const stts = child(dv, stbl, 'stts');
+      { let k = 0, cur = 0; const c = dv.getUint32(stts.start + 4);
+        for (let e = 0; e < c; e++) { const cnt = dv.getUint32(stts.start + 8 + 8 * e), d = dv.getUint32(stts.start + 12 + 8 * e);
+          for (let j = 0; j < cnt && k < n; j++) { dts[k++] = cur; cur += d; } } }
+      const pts = Float64Array.from(dts);
+      const ctts = child(dv, stbl, 'ctts');
+      if (ctts) { let k = 0; const c = dv.getUint32(ctts.start + 4);
+        for (let e = 0; e < c; e++) { const cnt = dv.getUint32(ctts.start + 8 + 8 * e), off = dv.getInt32(ctts.start + 12 + 8 * e);
+          for (let j = 0; j < cnt && k < n; j++) pts[k++] += off; } }
+      let mediaTime = 0;
+      const edts = child(dv, trak, 'edts'), elst = edts && child(dv, edts, 'elst');
+      if (elst) { const v = dv.getUint8(elst.start), c = dv.getUint32(elst.start + 4);
+        for (let e = 0, p = elst.start + 8; e < c; e++) {
+          const mt = v === 1 ? Number(dv.getBigInt64(p + 8)) : dv.getInt32(p + 4);
+          p += v === 1 ? 20 : 12;
+          if (mt >= 0) { mediaTime = mt; break; } } }
+      // offset-ul fiecărui sample în fișier (stsc + stco/co64), pentru decodare cu WebCodecs
+      let off = null;
+      try {
+        const stsc = child(dv, stbl, 'stsc'), stco = child(dv, stbl, 'stco'), co64 = child(dv, stbl, 'co64');
+        const nc = dv.getUint32((stco || co64).start + 4), co = new Float64Array(nc);
+        for (let i = 0; i < nc; i++) co[i] = stco ? dv.getUint32(stco.start + 8 + 4 * i) : Number(dv.getBigUint64(co64.start + 8 + 8 * i));
+        const ne = dv.getUint32(stsc.start + 4), fc = [], spc = [];
+        for (let e = 0; e < ne; e++) { fc.push(dv.getUint32(stsc.start + 8 + 12 * e)); spc.push(dv.getUint32(stsc.start + 12 + 12 * e)); }
+        off = new Float64Array(n); let k = 0;
+        for (let ci = 0, e = 0; ci < nc && k < n; ci++) { while (e + 1 < ne && fc[e + 1] <= ci + 1) e++; let o = co[ci]; for (let j = 0; j < spc[e] && k < n; j++) { off[k] = o; o += size[k]; k++; } }
+      } catch { off = null; }
+      const order = Array.from({ length: n }, (_, i) => i).sort((a, b) => pts[a] - pts[b]);
+      const t = new Float64Array(n), b = new Float64Array(n), k2 = new Uint8Array(n);
+      order.forEach((src, i) => { t[i] = Math.max(0, (pts[src] - mediaTime) / ts); b[i] = size[src]; k2[i] = key[src]; });
+      if (wc && off) Object.assign(wc, { off, size, key, p2d: Uint32Array.from(order), ptsUs: Float64Array.from(pts, x => Math.round(Math.max(0, (x - mediaTime) / ts) * 1e6)) });
+      else wc = null;
+      return { codec, wc, t, b, key: k2, n, duration: t[n - 1] + (n > 1 ? t[n - 1] - t[n - 2] : 0) };
+    }
+    throw new Error('Nu am găsit o pistă video în fișier.');
+  }
+  return { parse };
+})();
+
+const Detect = (() => {
+  const median = a => { if (!a.length) return 0; const s = Array.from(a).sort((x, y) => x - y); return s[s.length >> 1]; };
+
+  function run(sig, opt = {}) {
+    const k = opt.k ?? 3, { t, b, key, n } = sig;
+    const dt = []; for (let i = 1; i < Math.min(n, 2000); i++) dt.push(t[i] - t[i - 1]);
+    const fps = 1 / (median(dt) || 1 / 30);
+
+    // keyframe-uri: regulate (GOP fix) vs. puse de encoder la schimbări de scenă
+    const keys = []; for (let i = 0; i < n; i++) if (key[i]) keys.push(i);
+    const iv = keys.slice(1).map((ki, j) => Math.round((t[ki] - t[keys[j]]) * 10) / 10);
+    const cnt = {}; iv.forEach(x => cnt[x] = (cnt[x] || 0) + 1);
+    let mode = null, modeC = 0; for (const x in cnt) if (cnt[x] > modeC) { modeC = cnt[x]; mode = +x; }
+    const regular = iv.length >= 4 && modeC >= 0.5 * iv.length;
+    const sceneKey = new Uint8Array(n);
+    keys.forEach((ki, j) => { if (j === 0) return; const d = iv[j - 1];
+      if (!regular || Math.abs(d - mode) > Math.max(0.15, 0.05 * mode)) sceneKey[ki] = 1; });
+
+    // semnalul: bytes/frame; keyframe-urile regulate sunt înlocuite (altfel ar fi vârfuri false)
+    const nonKey = []; for (let i = 0; i < n; i++) if (!key[i]) nonKey.push(b[i]);
+    const srt = nonKey.length ? nonKey.sort((x, y) => x - y) : Array.from(b).sort((x, y) => x - y);
+    const gmed = srt[srt.length >> 1], p25 = srt[srt.length >> 2];
+    const s = Float64Array.from(b);
+    for (let i = 0; i < n; i++) if (key[i]) s[i] = i > 0 ? s[i - 1] : gmed;
+
+    // ferestre locale: înainte (2 s), după (1 s), nivel (1 s centrat), liniște (p25 pe ±30 s)
+    const W2 = Math.max(3, Math.round(2 * fps)), W1 = Math.max(2, Math.round(fps)), H = Math.max(1, W1 >> 1);
+    const med = (lo, hi) => median(s.subarray(Math.max(0, lo), Math.min(n, hi)));
+    const prevM = new Float64Array(n), nextM = new Float64Array(n), lev = new Float64Array(n), quiet = new Float64Array(n);
+    for (let i = 0; i < n; i++) { prevM[i] = Math.max(1, med(i - W2, i)); nextM[i] = Math.max(1, med(i + 1, i + 1 + W1)); lev[i] = med(i - H, i + H + 1); }
+    const W30 = Math.round(30 * fps); let q = p25;
+    for (let i = 0; i < n; i++) {
+      if (i % W1 === 0) { const w = Array.from(s.subarray(Math.max(0, i - W30), Math.min(n, i + W30))).sort((x, y) => x - y); q = Math.max(1, w[w.length >> 2]); }
+      quiet[i] = q;
+    }
+    const floor = Math.max(150, 1.5 * p25), m = opt.m ?? 4;
+    const motion = new Uint8Array(n); for (let i = 0; i < n; i++) motion[i] = lev[i] > m * quiet[i] && lev[i] > floor ? 1 : 0;
+    const base = prevM;
+
+    const ev = [{ t: 0, kind: 'start', score: 1e9 }];
+    // 1) mișcare continuă: nivelul rămâne sus > 2 s
+    for (let i = 0; i < n;) {
+      if (!motion[i]) { i++; continue; }
+      let j = i; while (j + 1 < n && motion[j + 1]) j++;
+      if (t[j] - t[i] > 2) { ev.push({ t: t[i], end: t[j], kind: 'mișcare', score: 1e7 }); ev.push({ t: t[j], kind: 'după mișcare', score: 1e6 }); }
+      i = j + 1;
+    }
+    // 2) vârfuri scurte (slide nou, bullet, tăietură) + keyframe-uri puse de encoder
+    for (let i = 1; i < n; i++) {
+      if (motion[i]) continue;
+      const spike = s[i] > k * prevM[i] && s[i] > k * nextM[i] && s[i] > floor;
+      if (sceneKey[i] || spike) ev.push({ t: t[i], kind: sceneKey[i] ? 'scenă nouă' : 'schimbare', score: sceneKey[i] ? 1e6 : s[i] / prevM[i] });
+    }
+    ev.sort((x, y) => x.t - y.t);
+    for (let i = ev.length - 1; i > 0; i--) if (ev[i].t - ev[i - 1].t < 1 && ev[i].kind !== 'după mișcare' && ev[i - 1].kind !== 'mișcare') {
+      if (ev[i].score > ev[i - 1].score && ev[i - 1].kind !== 'start') ev.splice(i - 1, 1); else ev.splice(i, 1);
+    }
+
+    // max 3 momente / 10 s, apoi acoperire: dacă e liniște > 45 s, un cadru la 30 s
+    const byWin = {}; ev.forEach(e => (byWin[Math.floor(e.t / 10)] ||= []).push(e));
+    let out = []; Object.values(byWin).forEach(es => out.push(...es.sort((a, b) => b.score - a.score).slice(0, 3)));
+    out.sort((a, b) => a.t - b.t);
+    const maxCand = opt.maxCand ?? 250;
+    if (out.length > maxCand) { const stp = out.length / maxCand; out = out.filter((e, i) => i === 0 || Math.floor(i / stp) !== Math.floor((i - 1) / stp)); }
+    const dur = sig.duration, filled = [];
+    for (let i = 0; i < out.length; i++) {
+      filled.push(out[i]);
+      const nt = i + 1 < out.length ? out[i + 1].t : dur;
+      for (let x = out[i].t + 30; nt - out[i].t > 45 && x < nt - 10; x += 30) filled.push({ t: x, kind: 'acoperire', score: 0 });
+    }
+    filled.forEach((e, i) => {
+      const nt = i + 1 < filled.length ? filled[i + 1].t : dur;
+      e.at = e.kind === 'mișcare' ? (e.t + e.end) / 2 : Math.min(e.t + 0.5, Math.max(e.t, nt - 0.15));
+    });
+    return { events: filled, s, base, fps, sceneKey, regularGop: regular ? mode : null, gmed };
+  }
+  return { run };
+})();
+</script>
+<script type="module">
+// Cadru — capitole → idei → cadre, totul în browser (WebGPU). MP4 și Detect vin din core.js.
+const TJS = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js';
+const EMB_ID = 'Xenova/multilingual-e5-small';
+const PAL = ['#7c8cff', '#3ecf8e', '#f5a524', '#ef6b9a', '#38bdf8', '#c084fc', '#f97316', '#a3e635'];
+const $ = id => document.getElementById(id);
+const S = { file: null, name: '', sig: null, det: null, dur: 0, tr: [], cands: [], gaps: [], ch: [], frames: [], skips: [], N: 0, F: 0, sel: null, server: false, ocr: false, asr: false, ytJob: null, cardCh: null, claude: null };
+const M = {};
+const now = () => performance.now();
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : String(m).padStart(2, '0')) + ':' + String(x).padStart(2, '0'); };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const col = i => PAL[i % PAL.length];
+function log(t) { const L = $('log'); L.textContent = (new Date().toLocaleTimeString('ro-RO') + '  ' + t + '\n' + L.textContent).slice(0, 6000); console.log(t); }
+function setMode() {                                      // ce e activ acum: altfel nu se vede de ce lipsesc cartoanele sau reclamele
+  const m = $('mode'); if (!m) return;
+  if (location.protocol === 'file:') { m.textContent = '⚠️ fișier local · fără server'; m.className = 'chip bad';
+    m.title = 'Pagina e deschisă ca fișier. Deschide http://127.0.0.1:8765 ca să ai cartoane de capitol, reclame și structura scrisă de Claude.'; return; }
+  if (!S.server) { m.textContent = '⚠️ fără server'; m.className = 'chip bad'; return; }
+  const on = [S.ocr && 'text', S.asr && 'voce', S.claudeOK && 'Claude'].filter(Boolean);
+  m.textContent = (S.claudeOK ? '✓ ' : '⚠️ ') + 'server: ' + (on.join(' · ') || 'doar de bază');
+  m.className = 'chip ' + (S.claudeOK ? 'ok' : 'bad');
+}
+const err = t => { $('err').innerHTML = t ? `<div class="msg">${esc(t)}</div>` : ''; if (t) log('❌ ' + t); };
+
+// ---------- progres ----------
+const WEIGHT = { parse: 2, scan: 13, asr: 50, struct: 20, frames: 10, titles: 5 }, PRG = {};
+let T0 = 0;
+function stage(k, pct, txt) {
+  PRG[k] = clamp(pct, 0, 100) / 100;
+  const tot = Object.entries(WEIGHT).reduce((a, [n, w]) => a + w * (PRG[n] || 0), 0);
+  $('pbar').firstElementChild.style.width = tot + '%';
+  if (txt) $('pt').textContent = txt;
+  $('ps').textContent = Math.round(tot) + '% · ' + fmt((now() - T0) / 1000);
+}
+function done(txt) { $('pbar').firstElementChild.style.width = '100%'; $('pt').textContent = txt; $('ps').textContent = fmt((now() - T0) / 1000); }
+
+// ---------- modele ----------
+let LIB = null;
+async function lib() {
+  if (LIB) return LIB;
+  try { LIB = await import(TJS); } catch { throw new Error('nu pot încărca transformers.js de pe cdn.jsdelivr.net (verifică internetul)'); }
+  try { await caches.open('tjs-test'); } catch { try { LIB.env.useBrowserCache = false; } catch {} }
+  return LIB;
+}
+function dlProgress(label) {
+  const f = {};
+  return p => { if (p.status !== 'progress' || !p.total) return; f[p.file] = [p.loaded, p.total];
+    const L = Object.values(f).reduce((a, x) => a + x[0], 0), T = Object.values(f).reduce((a, x) => a + x[1], 0);
+    if (L < T) $('pt').textContent = `descarc ${label}: ${Math.round(L / 1e6)} / ${Math.round(T / 1e6)} MB (o singură dată)`; };
+}
+async function tryEach(list, fn) { let last; for (const o of list) { try { return await fn(o); } catch (e) { last = e; console.warn('variantă eșuată', o, e); } } throw last; }
+const gpuFirst = dts => [...(navigator.gpu ? dts.map(dtype => ({ device: 'webgpu', dtype })) : []), { device: 'wasm', dtype: 'q8' }];
+
+async function getASR(id) {
+  if (M.asr?.id === id) return M.asr.p; const { pipeline } = await lib();
+  const p = await tryEach([{ encoder_model: 'fp16', decoder_model_merged: 'q4' }, { encoder_model: 'fp32', decoder_model_merged: 'q4' }, 'fp32'],
+    dtype => pipeline('automatic-speech-recognition', id, { device: 'webgpu', dtype, progress_callback: dlProgress('Whisper') }));
+  M.asr = { id, p }; return p;
+}
+async function getEmb() {
+  if (M.emb) return M.emb; const { pipeline } = await lib();
+  return M.emb = await tryEach(S.asr ? [...gpuFirst(['fp16']), { device: 'wasm', dtype: 'q8' }] : [{ device: 'wasm', dtype: 'q8' }, ...gpuFirst(['fp16'])], o => pipeline('feature-extraction', EMB_ID, { ...o, progress_callback: dlProgress('modelul de embeddings') }));
+}
+const EC = new Map();                                    // text → vector normalizat
+async function embed(texts) {
+  const need = [...new Set(texts.filter(t => !EC.has(t)))];
+  if (need.length) { const ext = await getEmb();
+    for (let i = 0; i < need.length; i += 16) { const b = need.slice(i, i + 16);
+      const out = await ext(b.map(t => 'query: ' + t.slice(0, 1200)), { pooling: 'mean', normalize: true });
+      out.tolist().forEach((v, k) => EC.set(b[k], Float32Array.from(v))); } }
+  return texts.map(t => EC.get(t));
+}
+async function getClip(id) {
+  if (M.clip?.id === id) return M.clip; const L = await lib();
+  const opt = o => ({ ...o, progress_callback: dlProgress('CLIP') });
+  const tok = await L.AutoTokenizer.from_pretrained(id), proc = await L.AutoProcessor.from_pretrained(id);
+  const tm = await tryEach(gpuFirst(['fp16', 'fp32']), o => L.CLIPTextModelWithProjection.from_pretrained(id, opt(o)));
+  const vm = await tryEach(gpuFirst(['fp16', 'fp32']), o => L.CLIPVisionModelWithProjection.from_pretrained(id, opt(o)));
+  return M.clip = { id, tok, proc, tm, vm };
+}
+const unit = v => { let n = 0; for (const x of v) n += x * x; n = Math.sqrt(n) || 1; return Float32Array.from(v, x => x / n); };
+const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
+const rows = (t) => { const [n, d] = t.dims, o = []; for (let i = 0; i < n; i++) o.push(unit(t.data.subarray(i * d, (i + 1) * d))); return o; };
+const CT = new Map();
+async function clipText(texts) {
+  const c = M.clip, need = [...new Set(texts.filter(t => !CT.has(t)))];
+  for (let i = 0; i < need.length; i += 16) { const b = need.slice(i, i + 16);
+    const { text_embeds } = await c.tm(c.tok(b, { padding: true, truncation: true })); rows(text_embeds).forEach((v, k) => CT.set(b[k], v)); }
+  return texts.map(t => CT.get(t));
+}
+async function clipImages() {
+  const id = $('clip').value; if (!id) return;
+  try { const c = await getClip(id), todo = S.cands.filter(x => !x.ie);
+    for (let i = 0; i < todo.length; i += 12) { const b = todo.slice(i, i + 12);
+      const { image_embeds } = await c.vm(await c.proc(b.map(x => LIB.RawImage.fromCanvas(x.thumb))));
+      rows(image_embeds).forEach((v, k) => b[k].ie = v);
+      stage('struct', 35 + 60 * (i + b.length) / todo.length); }
+  } catch (e) { console.warn(e); M.clip = null; log('ℹ️ CLIP nu a pornit (' + String(e?.message || e).slice(0, 120) + '); aleg cadrele doar vizual'); }
+}
+
+// ---------- cadre din video ----------
+const capv = $('capv');
+function seek(v, t) { return new Promise(res => { let d = false; const f = () => { if (d) return; d = true; v.removeEventListener('seeked', f); res(); }; v.addEventListener('seeked', f); setTimeout(f, 4000); v.currentTime = clamp(t, 0, Math.max(0, (v.duration || t) - 0.05)); }); }
+const GW = 128, GH = 72, gcv = document.createElement('canvas'); gcv.width = GW; gcv.height = GH; const gctx = gcv.getContext('2d', { willReadFrequently: true });
+let USE_WC = false;
+function decIdx(t) { const T = S.sig.t; let lo = 0, hi = T.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (T[m] <= t) lo = m; else hi = m - 1; } return S.sig.wc.p2d[lo]; }
+async function wcFrame(t) {                               // decodare directă cu WebCodecs când <video> nu poate reda fișierul
+  const W = S.sig.wc, d = decIdx(t); let k = d; while (k > 0 && !W.key[k]) k--;
+  const last = Math.min(W.off.length - 1, d + 4), a = W.off[k]; let b = 0; for (let i = k; i <= last; i++) b = Math.max(b, W.off[i] + W.size[i]);
+  const buf = new Uint8Array(await S.file.slice(a, b).arrayBuffer()); let best = null;
+  const dec = new VideoDecoder({ output: f => { if (!best || Math.abs(f.timestamp - W.ptsUs[d]) < Math.abs(best.timestamp - W.ptsUs[d])) { best?.close(); best = f; } else f.close(); }, error: e => console.warn(e) });
+  dec.configure({ codec: W.codec, description: W.description, codedWidth: W.codedWidth, codedHeight: W.codedHeight, optimizeForLatency: true });
+  for (let i = k; i <= last; i++) { const s = W.off[i] - a; dec.decode(new EncodedVideoChunk({ type: W.key[i] ? 'key' : 'delta', timestamp: W.ptsUs[i], data: buf.subarray(s, s + W.size[i]) })); }
+  await dec.flush(); dec.close(); if (!best) throw new Error('WebCodecs nu a produs cadrul'); return best;
+}
+let grabQ = Promise.resolve();                            // un singur seek o dată pe videoul ascuns
+function withFrame(t, fn) {
+  const job = grabQ.then(async () => {
+    if (USE_WC) { const f = await wcFrame(t); try { return await fn(f, f.displayWidth, f.displayHeight); } finally { f.close(); } }
+    await seek(capv, t); return fn(capv, capv.videoWidth, capv.videoHeight); });
+  grabQ = job.catch(() => {}); return job;
+}
+function grayOf(src) { gctx.drawImage(src, 0, 0, GW, GH); const d = gctx.getImageData(0, 0, GW, GH).data, g = new Uint8Array(GW * GH); for (let i = 0; i < g.length; i++) g[i] = (d[4 * i] * 3 + d[4 * i + 1] * 6 + d[4 * i + 2]) / 10; return g; }
+// cât de „grafic” e cadrul: diagramele, slide-urile și textul au zone plate + muchii tari; filmările au textură peste tot
+function graphic(g) {
+  let flat = 0, strong = 0, n = 0;
+  for (let y = 0; y < GH - 1; y++) for (let x = 0; x < GW - 1; x++) { const i = y * GW + x, m = Math.max(Math.abs(g[i] - g[i + 1]), Math.abs(g[i] - g[i + GW])); n++; if (m < 5) flat++; else if (m > 36) strong++; }
+  flat /= n; strong /= n; return strong * flat * flat;
+}
+const scanAt = t => withFrame(t, (src, w, h) => { const gray = grayOf(src), c = document.createElement('canvas'); c.width = 224; c.height = 126;
+  c.getContext('2d').drawImage(src, 0, 0, 224, 126); const out = { t, gray, g: graphic(gray), thumb: c, url: c.toDataURL('image/jpeg', .6) };
+  if (S.ocr) { const sc = Math.min(1, 1280 / w), o = document.createElement('canvas'); o.width = Math.round(w * sc); o.height = Math.round(h * sc);   // pt. citirea textului
+    o.getContext('2d').drawImage(src, 0, 0, o.width, o.height); out.ocrCanvas = o; }
+  return out; });
+const HI = new Map();
+function grab(t) {
+  const k = t.toFixed(2); if (HI.has(k)) return HI.get(k);
+  const p = withFrame(t, async (src, w, h) => { const sc = Math.min(1, 1280 / w), c = document.createElement('canvas'); c.width = Math.round(w * sc); c.height = Math.round(h * sc);
+    c.getContext('2d').drawImage(src, 0, 0, c.width, c.height); const gray = grayOf(src);
+    const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', 0.86)); return { t, blob, url: URL.createObjectURL(blob), gray }; });
+  HI.set(k, p); return p;
+}
+// În interiorul unui plan, animația se umple: cel mai bun moment e acela în care s-a desenat cel mai mult
+// și imaginea nu se mai mișcă. Îl căutăm cu câteva sondaje, nu cu decodare completă.
+// Momentul bun dintr-un plan: imaginea trebuie să fie așezată ÎN AMBELE SENSURI. Un fade lent se schimbă
+// atât de puțin de la un cadru la altul încât o verificare doar înainte îl declară „stabil”; de aceea comparăm
+// și înapoi, cu un pas mai lung. Pentru cartoane căutăm în prima parte a planului: ele apar întregi și apoi se sting.
+// Momentul bun dintr-un plan. O tranziție lentă (text care apare peste imagine, animație care se umple)
+// trece neobservată dacă te uiți doar la cât se schimbă de la un cadru la altul: se schimbă puțin, dar continuu.
+// Criteriul care ține: imaginea e cea mai „desenată” atunci când e completă — text crispat, fundal curat.
+// Cât de mult se mișcă rămâne doar o penalizare blândă, ca să nu cădem în mijlocul unei tăieturi.
+async function bestMoment(a, b, fallback, dense = false) {
+  if (b - a < 1.2) return fallback;
+  const lo = a + .25, hi = Math.max(lo, b - .25), span = hi - lo;
+  const n = clamp(Math.round(span / (dense ? .3 : .6)) + 1, 3, dense ? 14 : 8);
+  const ts = [];
+  for (let i = 0; i < n; i++) ts.push(+(lo + span * (n === 1 ? 0 : i / (n - 1))).toFixed(2));
+  // Salturi, nu decodare în bloc: măsurat pe acest video, blocul a ieșit 75 s față de 15 s, fiindcă trebuie
+  // decodat tot intervalul de la cadrul-cheie, în timp ce playerul sare direct și își refolosește cache-ul.
+  const want = [...new Set(ts.flatMap(t => [t - .4, t, t + .4]).map(t => +clamp(t, 0, S.dur - .05).toFixed(2)))];
+  const by = new Map();
+  for (const t of want) by.set(t, await withFrame(t, src => grayOf(src)));
+  const at = t => by.get(+clamp(t, 0, S.dur - .05).toFixed(2));
+  // Un plan poate conține o mișcare care se oprește (un zoom, o animație care se așază). Dacă există momente
+  // în care imaginea stă, alegem dintre ELE pe cel mai desenat; altfel luăm cel mai desenat, penalizat de mișcare.
+  let best = fallback, bv = -Infinity, still = null, sv = -Infinity;
+  for (const t of ts) {
+    const cur = at(t), move = Math.max(diffFrac(at(t - .4), cur), diffFrac(cur, at(t + .4)));
+    const v = graphic(cur);
+    if (move < .03 && v > sv) { sv = v; still = t; }
+    const pen = v * (1 - .35 * Math.min(1, move / .5));
+    if (pen > bv) { bv = pen; best = t; }
+  }
+  return still ?? best;
+}
+const diffFrac = (a, b, n = a.length) => { let c = 0; for (let i = 0; i < n; i++) if (Math.abs(a[i] - b[i]) > 24) c++; return c / n; };
+const sameShot = (a, b, T = .08) => diffFrac(a, b) <= T && diffFrac(a, b, GW * Math.round(GH * 0.22)) <= T / 8;
+function idxAt(t) { const T = S.sig.t; let lo = 0, hi = T.length - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (T[m] < t) lo = m + 1; else hi = m; } return lo; }
+function quietTime(a, b) {                                // momentul cu cei mai puțini bytes: nimic nu se mișcă, nicio tranziție
+  if (b - a < 1.2) return (a + b) / 2;
+  const T = S.sig.t, s = S.det.s, w = Math.max(2, Math.round(S.det.fps * .5)), step = Math.max(1, Math.round(S.det.fps * .25));
+  const lo = idxAt(a) + w, hi = idxAt(b) - w; if (hi <= lo) return (a + b) / 2;
+  let best = (a + b) / 2, bv = Infinity;
+  for (let i = lo; i <= hi; i += step) { let v = 0; for (let j = i - w; j <= i + w; j++) v += s[j]; if (v < bv) { bv = v; best = T[i]; } }
+  return best;
+}
+async function scanCandidates() {
+  const ev = S.det.events, t0 = now();
+  for (let i = 0; i < ev.length; i++) { const e = ev[i], nt = i + 1 < ev.length ? ev[i + 1].t : S.dur;
+    e.cap = await scanAt(e.kind === 'mișcare' ? e.at : quietTime(e.t + .3, Math.max(e.t + .35, Math.min(nt - .2, e.t + 4))));
+    const o = e.cap.ocrCanvas; if (o) { e.cap.ocrBlob = new Promise(r => o.toBlob(r, 'image/jpeg', .8)); delete e.cap.ocrCanvas; }   // codare JPEG în fundal, fără să țină coada de seek
+    if (i % 4 === 0) stage('scan', 100 * (i + 1) / ev.length, `mă uit la tăieturi: ${i + 1}/${ev.length}`); }
+  const segs = []; let cur = null;                        // tăieturi consecutive care arată la fel = același plan
+  for (const e of ev) { const mot = e.kind === 'mișcare';
+    if (cur && !mot && !cur.motion && sameShot(cur.cap.gray, e.cap.gray)) { cur.cap = e.cap; continue; }
+    cur = { start: e.t, cap: e.cap, motion: mot }; segs.push(cur); }
+  S.cands = segs.map((s, i) => ({ ...s.cap, start: s.start, end: i + 1 < segs.length ? segs[i + 1].start : S.dur }));
+  ev.forEach(e => e.cap.ocrBlob = null);                  // păstrăm imaginea mare doar pentru planurile distincte
+  const gs = S.cands.map(c => c.g), mu = gs.reduce((a, b) => a + b, 0) / (gs.length || 1), sd = Math.sqrt(gs.reduce((a, b) => a + (b - mu) ** 2, 0) / (gs.length || 1)) || 1;
+  S.cands.forEach(c => c.gz = (c.g - mu) / sd);
+  stage('scan', 100); log(`imagine: ${ev.length} tăieturi → ${S.cands.length} planuri diferite, ${((now() - t0) / 1000).toFixed(1)} s`);
+}
+
+// ---------- text de pe ecran (Apple Vision, prin serverul local) ----------
+async function ocrSend(blobs) {                           // un lot de imagini → rândurile citite, sortate de sus în jos
+  const bufs = await Promise.all(blobs.map(async b => (await b).arrayBuffer()));
+  const r = await fetch('/api/ocr', { method: 'POST', headers: { 'X-Sizes': bufs.map(x => x.byteLength).join(',') }, body: new Blob(bufs) }), j = await r.json();
+  if (!r.ok) throw new Error(j.error || 'OCR ' + r.status);
+  return (j.lines || []).map(L => (L || []).sort((p, q) => p.y - q.y));
+}
+async function runOCR() {
+  const todo = S.cands.filter(c => c.ocrBlob), t0 = now();
+  for (let i = 0; i < todo.length; i += 48) { const b = todo.slice(i, i + 48), lines = await ocrSend(b.map(c => c.ocrBlob));
+    b.forEach((c, k) => { c.ocr = lines[k] || []; c.text = c.ocr.map(l => l.t).join(' / '); c.ocrBlob = null; }); }
+  // Un plan poate conține mai multe stări: un carton care apare după câteva secunde nu se vede în primul cadru citit.
+  // La planurile lungi și grafice mai citim o dată, spre final, și păstrăm varianta care arată mai mult a carton.
+  const late = S.cands.filter(c => c.end - c.start > 3 && c.gz >= .3), t1 = now();
+  for (let i = 0; i < late.length; i += 48) {
+    const b = late.slice(i, i + 48);
+    const imgs = await Promise.all(b.map(c => withFrame(clamp(c.end - .5, c.start + .5, S.dur - .05), (src, w, h) => {
+      const sc = Math.min(1, 1280 / w), o = document.createElement('canvas'); o.width = Math.round(w * sc); o.height = Math.round(h * sc);
+      o.getContext('2d').drawImage(src, 0, 0, o.width, o.height); return new Promise(r => o.toBlob(r, 'image/jpeg', .8)); })));
+    const lines = await ocrSend(imgs);
+    b.forEach((c, k) => { const L = lines[k] || []; if (!L.length) return;
+      const alt = { ...c, ocr: L }; if (cardScore(alt) > cardScore(c)) { c.ocr = L; c.text = L.map(l => l.t).join(' / '); } });
+  }
+  log(`text de pe ecran: ${todo.length} planuri citite (+${late.length} a doua oară), ${S.cands.filter(c => c.text).length} cu text, ${((now() - t0) / 1000).toFixed(1)} s`);
+}
+// Un cadru care anunță o secțiune e cea mai valoroasă imagine din video: text mare, puține rânduri, fundal curat.
+// Judecăm forma, nu cuvintele, ca să meargă la orice fel de video: carton de capitol, titlu de slide, intertitlu.
+function cardScore(c) {
+  const L = (c.ocr || []).filter(l => /\p{L}{2}/u.test(l.t));              // rândurile de un caracter sunt zgomot, nu titluri
+  if (L.length < 1 || L.length > 12) return 0;
+  const chars = L.reduce((n, l) => n + l.t.trim().length, 0); if (chars < 8) return 0;
+  const mh = Math.max(...L.map(l => l.h)); if (mh < .05) return 0;          // rânduri mai înalte de 5% din cadru
+  const big = L.filter(l => l.h >= mh * .6).length;
+  return mh * (big / L.length) * Math.min(1, chars / 14) * (1 + clamp(c.gz, -1, 2) / 2);
+}
+const CARD_MIN = .045;
+const skipped = t => (S.skips || []).some(k => t >= k.start && t < k.end);   // reclame, promo, generic: intervale în interiorul capitolelor
+// imaginea de deschidere a fiecărui capitol: cel mai „carton” plan de la începutul lui
+function addCovers() {
+  if (!S.ocr) return [];
+  const want = [];
+  for (const c of chList()) {
+    if (S.tocShot && S.tocShot.t >= c.start && S.tocShot.t < c.end && !skipped(S.tocShot.t)) want.push({ ch: c.i, sh: S.tocShot });
+    const win = Math.min(90, Math.max(20, (c.end - c.start) * .25));
+    const named = (S.cardCh || []).find(k => k.shot && Math.abs(k.start - c.start) < 12
+      && k.shot.t >= c.start - 2 && k.shot.t <= c.start + win);             // cartonul capitolului, dacă e chiar la începutul lui
+    if (named) { want.push({ ch: c.i, sh: named.shot }); continue; }
+    let best = null, bs = CARD_MIN;
+    for (const sh of S.cands) { if (sh.t < c.start - 8 || sh.t > c.start + win) continue;
+      if (skipped(sh.t)) continue;
+      const sc = cardScore(sh); if (sc > bs) { bs = sc; best = sh; } }
+    if (best) want.push({ ch: c.i, sh: best }); }
+  return want;
+}
+async function applyCovers() {
+  if (S.prov) return;                                                       // în faza provizorie nu s-a citit încă textul de pe ecran
+  for (const { ch, sh } of addCovers()) {
+    const t = await bestMoment(sh.start, sh.end, sh.t, true);               // cartoanele se caută des: apar treptat
+    const ex = S.frames.find(f => Math.abs(f.t - sh.t) < Math.max(.5, (sh.end - sh.start) / 2));
+    if (ex && !ex.manual) { if (Math.abs(ex.t - t) > .05) { const g = await grab(t); Object.assign(ex, { t, url: g.url, blob: g.blob, gray: g.gray, ocr: null, ocrLines: null }); }
+      ex.cover = true; ex.ch = ch; continue; }                               // planul era deja ales: îl mutăm pe momentul curat
+    if (ex) { ex.cover = true; ex.ch = ch; continue; }
+    const g = await grab(t);
+    S.frames.push({ id: 'f' + (++fid), t, url: g.url, blob: g.blob, gray: g.gray, cover: true, ch, title: '', note: '' }); }
+  S.frames.sort((a, b) => a.t - b.t);
+}
+
+// capitolele anunțate chiar de video: cartoane „Chapter 2: The Climb” și cuprinsuri cu mai multe capitole
+const NUMW = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, unu: 1, doi: 2, trei: 3, patru: 4, cinci: 5 };
+const roman = s => { const v = { i: 1, v: 5, x: 10, l: 50 }; let n = 0; s = s.toLowerCase(); for (let i = 0; i < s.length; i++) { const a = v[s[i]], b = v[s[i + 1]] || 0; n += a < b ? -a : a; } return n; };
+const CARD = /^(chapter|part|capitolul|capitol|partea|episode|section|act)\s+(\d{1,2}|[ivxl]{1,5}|one|two|three|four|five|six|seven|eight|nine|ten|unu|doi|trei|patru|cinci)\b\s*[:.\-–—]?\s*(.*)$/i;
+function cardChapters() {
+  const toc = new Map(), starts = []; let tocBest = null;   // cuprinsul apare animat: ne trebuie cadrul cu toate capitolele
+  for (const c of S.cands) { if (!c.ocr?.length) continue; const L = c.ocr.map(l => l.t.trim()), hits = [];
+    L.forEach((line, i) => { const m = line.match(CARD); if (!m) return; const k = m[2].toLowerCase(), n = /^\d+$/.test(k) ? +k : NUMW[k] || roman(k);
+      const title = (m[3] || (L[i + 1] && !CARD.test(L[i + 1]) ? L[i + 1] : '')).trim(); if (n) hits.push({ n, word: m[1], title }); });
+    if (hits.length >= 2) { if (!tocBest || hits.length > tocBest.n) tocBest = { n: hits.length, shot: c };
+      hits.forEach(h => { if (!toc.has(h.n)) toc.set(h.n, { ...h, end: c.end, shot: c, fromToc: true }); }); }
+    else if (hits.length === 1 && L.length <= 6) starts.push({ ...hits[0], start: c.start, shot: c }); }
+  // cuprinsul apare uneori animat, un capitol pe rând: cartoanele dinaintea sfârșitului lui fac parte din cuprins
+  const tocEnd = Math.max(0, ...[...toc.values()].map(h => h.end)), byN = new Map();
+  const own = new Map();                                   // cartonul care arată DOAR capitolul n, de preferat cel de după cuprins
+  for (const s of starts.sort((a, b) => a.start - b.start)) { const prev = own.get(s.n);
+    if (!prev || (prev.start < tocEnd && s.start >= tocEnd)) own.set(s.n, s); }
+  for (const s of starts.sort((a, b) => a.start - b.start)) if (!byN.has(s.n) && !(toc.has(s.n) && s.start < tocEnd)) byN.set(s.n, s);
+  if (toc.has(1) && !byN.has(1)) byN.set(1, { ...toc.get(1), start: tocEnd });   // cuprinsul vine de obicei chiar înaintea capitolului 1
+  const list = [...byN.values()].sort((a, b) => a.start - b.start).filter((s, i, a) => !i || s.n > a[i - 1].n);
+  if (list.length < 2) return null;
+  S.tocShot = tocBest?.shot || null;                       // cuprinsul întreg: slide de agendă, în capitolul în care apare
+  return list.map(s => { const t = s.title || toc.get(s.n)?.title || ''; return { start: s.start, shot: own.get(s.n)?.shot || (s.fromToc && tocBest ? tocBest.shot : s.shot), title: `${s.word[0].toUpperCase()}${s.word.slice(1).toLowerCase()} ${s.n}${t ? ': ' + t : ''}` }; });
+}
+
+// ---------- audio + Whisper ----------
+async function decodeAudio(file) {
+  const ctx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 16000 });
+  try { const buf = await ctx.decodeAudioData(await file.arrayBuffer());
+    if (buf.numberOfChannels === 1) return buf.getChannelData(0);
+    const a = buf.getChannelData(0), b = buf.getChannelData(1), m = new Float32Array(a.length); for (let i = 0; i < a.length; i++) m[i] = (a[i] + b[i]) / 2; return m;
+  } finally { ctx.close(); }
+}
+// bucăți de max 28 s tăiate exact în pauzele de vorbire: granițele lor sunt apoi locurile unde poate începe un capitol
+function cutPieces(audio, SR = 16000, maxS = 28, minS = 14) {
+  const hop = SR / 50, n = Math.floor(audio.length / hop), rms = new Float32Array(n);
+  for (let i = 0; i < n; i++) { let s = 0; for (let j = i * hop, e = j + hop; j < e; j++) s += audio[j] * audio[j]; rms[i] = Math.sqrt(s / hop); }
+  const pre = new Float64Array(n + 1); for (let i = 0; i < n; i++) pre[i + 1] = pre[i] + rms[i];
+  const sorted = Float32Array.from(rms).sort(), p95 = sorted[Math.floor(n * .95)] || 0, pieces = [];
+  for (let a = 0; a < n;) { let b = Math.min(n, a + maxS * 50);
+    if (b < n) { let best = b, bv = Infinity; for (let i = a + minS * 50; i < b; i++) { const v = pre[Math.min(n, i + 8)] - pre[Math.max(0, i - 7)]; if (v < bv) { bv = v; best = i; } } b = best; }
+    const loud = Float32Array.from(rms.subarray(a, b)).sort()[Math.floor((b - a) * .9)] || 0;
+    pieces.push({ a: a * hop, b: b >= n ? audio.length : b * hop, silent: loud < Math.max(.0015, .08 * p95) }); a = b; }
+  return pieces;
+}
+function cleanText(s) {                                   // Whisper repetă uneori aceeași propoziție pe zgomot
+  const parts = String(s || '').replace(/\s+/g, ' ').trim().split(/(?<=[.!?…])\s+/), out = []; let reps = 0;
+  for (const x of parts) { if (out.length && x.toLowerCase() === out.at(-1).toLowerCase()) { reps++; continue; } out.push(x); }
+  const r = out.join(' ').trim(); return reps >= 3 && r.split(' ').length <= 6 ? '' : r;
+}
+// motorul de vorbire din macOS 26, prin serverul local: ~60× timp real pe Neural Engine, GPU-ul rămâne liber
+const APPLE_LANG = { english: 'en-US', romanian: 'ro-RO', french: 'fr-FR', german: 'de-DE', spanish: 'es-ES' };
+async function transcribeApple(file) {
+  const t0 = now(), lang = APPLE_LANG[$('lang').value] || 'en-US';
+  stage('asr', 1, S.ytJob ? 'transcriu cu motorul Apple' : 'trimit video-ul serverului local pentru transcriere');
+  const r = await fetch(`/api/asr?lang=${encodeURIComponent(lang)}${S.ytJob ? '&job=' + S.ytJob : ''}`, { method: 'POST', body: S.ytJob ? null : file }), j = await r.json();
+  if (!r.ok) throw Object.assign(new Error(j.error || 'server ' + r.status), { code: j.code || 'failed' });
+  const out = [];
+  for (;;) { await new Promise(res => setTimeout(res, 700));
+    const s = await (await fetch(`/api/asr/${j.id}?since=${out.length}`)).json();
+    out.push(...s.segments.map(x => ({ t: x.t, end: x.end, text: x.text })));
+    if (s.state === 'error') throw Object.assign(new Error(s.error), { code: s.code });
+    const doneS = out.length ? out.at(-1).end : 0, dur = s.dur || S.dur, sp = doneS / Math.max(.1, (now() - t0) / 1000);
+    stage('asr', s.state === 'done' ? 100 : 3 + 96 * Math.min(1, doneS / dur), (!out.length && s.status) || `transcriu (Apple, Neural Engine): ${fmt(doneS)} din ${fmt(dur)} · ${sp.toFixed(0)}× timp real`);
+    if (s.segments.length) { S.tr = out; if (tab === 'tr') renderTranscript(); else renderOutline(); }
+    if (s.state === 'done') break; }
+  const sec = (now() - t0) / 1000;
+  log(`transcriere Apple (${lang}): ${out.length} fraze, ${sec.toFixed(0)} s = ${(S.dur / sec).toFixed(1)}× timp real`);
+  return out;
+}
+async function transcribe(file) {
+  if (S.asr) try { return await transcribeApple(file); }
+    catch (e) { log(`ℹ️ transcrierea Apple nu merge aici (${String(e?.message || e).slice(0, 120)}); folosesc Whisper în browser`); }
+  if (!navigator.gpu) { stage('asr', 100); return []; }
+  const t0 = now(); stage('asr', 1, 'decodez sunetul');
+  let audio; try { audio = await decodeAudio(file); } catch { stage('asr', 100); log('video fără sunet decodabil'); return []; }
+  const SR = 16000, all = cutPieces(audio, SR), pieces = all.filter(x => !x.silent), total = audio.length / SR;
+  const asr = await getASR($('asr').value), lang = $('lang').value, opts = { task: 'transcribe', language: lang }, out = [];
+  const tA = now();
+  for (let i = 0; i < pieces.length;) {
+    const x = pieces[i], txt = cleanText((await asr(audio.subarray(x.a, x.b), opts))?.text);
+    if (txt) out.push({ t: x.a / SR, end: x.b / SR, text: txt });
+    i++; const doneS = x.b / SR, sp = doneS / Math.max(.1, (now() - tA) / 1000);
+    stage('asr', 5 + 95 * i / pieces.length, `transcriu: ${fmt(doneS)} din ${fmt(total)} · ${sp.toFixed(0)}× timp real`);
+    S.tr = out; if (tab === 'tr') renderTranscript(); else if (i % 5 === 0) renderOutline();
+  }
+  const sec = (now() - t0) / 1000; stage('asr', 100);
+  log(`transcriere: ${pieces.length} bucăți (${all.length - pieces.length} fără vorbire), ${$('asr').value.split('/').pop()}, ${sec.toFixed(0)} s = ${(total / sec).toFixed(1)}× timp real`);
+  return out;
+}
+
+// ---------- capitole din transcript ----------
+const trText = (a, b) => S.tr.filter(c => c.t >= a - .01 && c.t < b - .01).map(c => c.text).join(' ').trim();
+// TextTiling pe embeddings: comparăm ce se spune înainte și după fiecare pauză; unde asemănarea are o vale, se schimbă subiectul.
+async function computeGaps() {
+  S.gaps = []; const B = [];                               // blocuri de ~20 s, oricât de scurte sunt frazele transcrierii
+  for (const p of S.tr) { const b = B.at(-1); if (b && p.t - b.t < 20) { b.text += ' ' + p.text; b.end = p.end; } else B.push({ ...p }); }
+  S.blocks = B; const n = B.length; if (n < 6) return;
+  const E = await embed(B.map(p => p.text)), w = 3, d = E[0].length, sim = new Float64Array(n);
+  const mean = (a, b) => { const m = new Float32Array(d); for (let i = a; i < b; i++) for (let j = 0; j < d; j++) m[j] += E[i][j]; return unit(m); };
+  for (let i = 1; i < n; i++) sim[i] = dot(mean(Math.max(0, i - w), i), mean(i, Math.min(n, i + w)));
+  for (let i = 1; i < n; i++) { let l = i, r = i; while (l > 1 && sim[l - 1] >= sim[l]) l--; while (r < n - 1 && sim[r + 1] >= sim[r]) r++;
+    S.gaps.push({ t: B[i].t, depth: (sim[l] - sim[i]) + (sim[r] - sim[i]) }); }
+}
+function greedyCuts(a, b, k, minLen) {                    // cele mai adânci k văi din [a,b], la distanță de minim minLen
+  const c = [];
+  for (const g of S.gaps.filter(g => g.t > a && g.t < b).sort((x, y) => y.depth - x.depth)) {
+    if (c.length >= k || g.depth <= 0) break;
+    if (g.t - a < minLen || b - g.t < minLen || c.some(x => Math.abs(x - g.t) < minLen)) continue; c.push(g.t); }
+  return c.sort((x, y) => x - y);
+}
+function snap(t, tol = 4) { let best = t, bd = tol; for (const p of S.tr) { const d = Math.abs(p.t - t); if (d < bd) { bd = d; best = p.t; } } return best; }
+function splitTo(a, b, k, minLen) {                       // k segmente: întâi văile de subiect, apoi înjumătățim ce a rămas prea lung
+  const cuts = [a, ...greedyCuts(a, b, k - 1, minLen), b];
+  while (cuts.length - 1 < k) { let bi = 0; for (let i = 1; i < cuts.length - 1; i++) if (cuts[i + 1] - cuts[i] > cuts[bi + 1] - cuts[bi]) bi = i;
+    if (cuts[bi + 1] - cuts[bi] < 2 * minLen) break; const m = snap((cuts[bi] + cuts[bi + 1]) / 2); if (m <= cuts[bi] + 1 || m >= cuts[bi + 1] - 1) break; cuts.splice(bi + 1, 0, m); }
+  return cuts;
+}
+function buildChapters() {
+  const D = S.dur; let N = S.N;
+  if (!N && S.cardCh) { const first = S.cardCh[0].start, intro = first > 15 ? [{ start: 0, title: $('olang').value === 'engleză' ? 'Intro' : 'Introducere', edited: true }] : [];
+    S.ch = [...intro, ...S.cardCh.map(c => ({ ...c, edited: true }))]; S.ch[0].start = 0; return; }
+  if (!N) { const d = S.gaps.map(g => g.depth), mu = d.reduce((a, b) => a + b, 0) / (d.length || 1), sd = Math.sqrt(d.reduce((a, b) => a + (b - mu) ** 2, 0) / (d.length || 1));
+    const strong = greedyCuts(0, D, 99, Math.max(45, D / 30)).filter(t => S.gaps.find(g => g.t === t).depth > mu + sd).length;
+    N = D < 90 ? 1 : clamp(strong + 1, Math.max(2, Math.round(D / 600)), clamp(Math.round(D / 150), 3, 12)); }
+  const cuts = splitTo(0, D, N, Math.max(20, D / (N * 4)));
+  S.ch = cuts.slice(0, -1).map(start => ({ start, title: '', edited: false }));
+}
+const chList = () => S.ch.map((c, i) => ({ ...c, ref: c, i, end: i + 1 < S.ch.length ? S.ch[i + 1].start : S.dur }));
+const chAt = t => { const L = chList(); return L.findLast(c => c.start <= t + 1e-6) || L[0]; };
+
+// ---------- un cadru pentru fiecare idee ----------
+async function pickFrames() {
+  const clip = M.clip && S.cands.some(c => c.ie), plan = [];
+  for (const c of chList()) { const len = c.end - c.start, F = S.F || clamp(Math.round(len / 75), 1, 6), cuts = splitTo(c.start, c.end, F, Math.max(10, len / (F * 3)));
+    for (let i = 0; i + 1 < cuts.length; i++) plan.push({ a: cuts[i], b: cuts[i + 1], ch: c.i, text: trText(cuts[i], cuts[i + 1]) }); }
+  if (clip) { const te = await clipText(plan.map(p => p.text.slice(0, 280) || 'video frame')); plan.forEach((p, i) => p.te = te[i]); }
+  const chosen = [];
+  for (const p of plan) {
+    const pool = S.cands.filter(c => c.t >= p.a && c.t < p.b);
+    let sims = clip ? pool.map(c => dot(c.ie, p.te)) : null;
+    if (sims && pool.length > 1) { const mu = sims.reduce((a, b) => a + b, 0) / sims.length, sd = Math.sqrt(sims.reduce((a, b) => a + (b - mu) ** 2, 0) / sims.length) || 1; sims = sims.map(x => (x - mu) / sd); } else if (sims) sims = sims.map(() => 0);
+    const ranked = pool.map((c, i) => ({ c, s: (sims ? sims[i] : 0) + 0.7 * c.gz + 0.15 * Math.log(1 + Math.min(20, c.end - c.start)) })).sort((x, y) => y.s - x.s);
+    const mine = chosen.filter(f => f.ch === p.ch);       // diversitate: nu repetăm un plan deja ales în capitol
+    const best = ranked.find(r => !mine.some(f => sameShot(f.gray, r.c.gray, .1)));
+    chosen.push({ a: p.a, ch: p.ch, t: best ? best.c.t : quietTime(p.a + (p.b - p.a) * .3, p.b - (p.b - p.a) * .2), gray: best?.c.gray });
+  }
+  const out = [];
+  for (let i = 0; i < chosen.length; i++) { const ch = chosen[i], sh = S.cands.find(c => ch.t >= c.start - .01 && ch.t < c.end);
+    const f = await grab(sh ? await bestMoment(sh.start, sh.end, ch.t) : ch.t); out.push({ id: 'f' + (++fid), t: f.t, a: chosen[i].a, url: f.url, blob: f.blob, gray: f.gray });
+    stage('frames', 100 * (i + 1) / chosen.length, `scot cadrele la rezoluție mare: ${i + 1}/${chosen.length}`); }
+  S.frames = out; await applyCovers(); ocrFrames();
+}
+let fid = 0;
+// textul unui cadru = ce se spune în bucata lui de capitol
+// Cadrele se împart pe capitole după timp, cu o excepție: cartonul care ANUNȚĂ un capitol apare cu câteva
+// secunde înaintea lui, deci ar cădea la finalul capitolului dinainte. Coperta își ține capitolul explicit (f.ch).
+function spans(c) {
+  const fs = S.frames.filter(f => f.ch != null ? f.ch === c.i : (f.t >= c.start && f.t < c.end))
+    .map(f => ({ f, et: f.cover && f.t < c.start ? c.start : f.t })).sort((x, y) => x.et - y.et);
+  return fs.map((x, i) => { const f = x.f, nx = fs[i + 1], a = i === 0 ? c.start : x.lo;
+    const b = nx ? (nx.f.a != null && nx.f.a > x.et && nx.f.a <= nx.et ? nx.f.a : snap((x.et + nx.et) / 2, 8)) : c.end;
+    if (nx) nx.lo = b; return { f, a, b, text: trText(a, b) }; });
+}
+
+// ---------- titluri ----------
+async function repTitles(list) {                          // propoziția cea mai apropiată de „centrul” capitolului
+  for (const c of list) { if (c.ref.edited) continue;
+    const text = trText(c.start, c.end); if (!text) { c.ref.title = 'Fără vorbire'; continue; }
+    let sents = text.split(/(?<=[.!?…])\s+/).filter(s => { const w = s.split(/\s+/).length; return w >= 4 && w <= 22; });
+    if (!sents.length) { c.ref.title = text.split(/\s+/).slice(0, 9).join(' ') + '…'; continue; }
+    if (sents.length > 12) { const st = sents.length / 12; sents = Array.from({ length: 12 }, (_, i) => sents[Math.floor(i * st)]); }
+    let best = sents[0];
+    try { if (M.emb) { const ps = (S.blocks || []).filter(b => b.t >= c.start - .01 && b.t < c.end - .01).map(b => EC.get(b.text)).filter(Boolean);
+        if (ps.length) { const cen = new Float32Array(ps[0].length); ps.forEach(v => v.forEach((x, j) => cen[j] += x)); const u = unit(cen), E = await embed(sents);
+          let bs = -1; E.forEach((v, i) => { const s = dot(v, u); if (s > bs) { bs = s; best = sents[i]; } }); } } } catch (e) { console.warn(e); }
+    best = best.replace(/[.!?…]+$/, '').replace(/^(and|but|so|now|well|și|dar|deci|iar|acum)[ ,]+/i, ''); best = best[0].toUpperCase() + best.slice(1); c.ref.title = best.length > 84 ? best.slice(0, 82).replace(/\s+\S*$/, '') + '…' : best; }
+}
+async function getVLM(size) {
+  if (M.vlm?.size === size) return M.vlm; const { AutoProcessor, Qwen3_5ForConditionalGeneration } = await lib();
+  const ids = [`onnx-community/Qwen3.5-${size}-ONNX-OPT`, `onnx-community/Qwen3.5-${size}-ONNX`], base = { embed_tokens: 'q4', decoder_model_merged: 'q4' };
+  let last; for (const id of ids) { try { const processor = await AutoProcessor.from_pretrained(id);
+    const model = await tryEach([{ ...base, vision_encoder: 'fp16' }, { ...base, vision_encoder: 'fp32' }], dtype => Qwen3_5ForConditionalGeneration.from_pretrained(id, { device: 'webgpu', dtype, progress_callback: dlProgress('Qwen3.5') }));
+    return M.vlm = { size, id, processor, model }; } catch (e) { last = e; console.warn(id, e); } } throw last;
+}
+async function gen(vlm, prompt, maxNew) {
+  const text = vlm.processor.apply_chat_template([{ role: 'user', content: [{ type: 'text', text: prompt }] }], { add_generation_prompt: true, enable_thinking: false });
+  const inputs = await vlm.processor(text), out = await vlm.model.generate({ ...inputs, max_new_tokens: maxNew, do_sample: false, repetition_penalty: 1.05 });
+  return (vlm.processor.batch_decode(out.slice(null, [inputs.input_ids.dims.at(-1), null]), { skip_special_tokens: true })[0] || '').replace(/<think>[\s\S]*?<\/think>/g, '').replace(/\*\*|["„”]/g, '').split('\n')[0].trim();
+}
+const TP = { 'engleză': (a, b, t) => `Transcript of one part (${a}–${b}) of a video:\n<<<\n${t}\n>>>\n\nWrite ONE line only: a short chapter title (max 7 words). No preamble, no quotes.`,
+  'română': (a, b, t) => `Transcriptul unei părți (${a}–${b}) dintr-un video:\n<<<\n${t}\n>>>\n\nScrie UN singur rând în română: un titlu scurt de capitol (maxim 7 cuvinte). Fără introducere, fără ghilimele.` };
+async function makeTitles() {
+  const list = chList(); if (S.prov) { list.forEach(c => c.ref.title = 'se transcrie…'); renderOutline(); drawTL(); return; }
+  await repTitles(list); renderOutline(); drawTL();
+  if ($('vlm').value === 'none' || !navigator.gpu) { stage('titles', 100); return; }
+  try { stage('titles', 5, 'încarc Qwen3.5 pentru titluri'); const vlm = await getVLM($('vlm').value), P = TP[$('olang').value];
+    for (const c of list) { if (c.ref.edited) continue; const t = trText(c.start, c.end); if (!t) continue;
+      stage('titles', 10 + 90 * c.i / list.length, `scriu titlul capitolului ${c.i + 1}/${list.length}`);
+      const r = await gen(vlm, P(fmt(c.start), fmt(c.end), t.slice(0, 2400)), 24); if (r && S.ch.includes(c.ref) && !c.ref.edited) { c.ref.title = r; renderOutline(); drawTL(); } }
+  } catch (e) { console.warn(e); log('ℹ️ Qwen nu a pornit; rămân titlurile din transcript (' + String(e?.message || e).slice(0, 100) + ')'); }
+  stage('titles', 100);
+}
+// Invariante: lucruri care trebuie să fie adevărate indiferent de video. Rulează după fiecare construcție
+// și scriu în jurnal ce nu se potrivește. Prind clasa de greșeli (ceva pus unde nu trebuie, ceva pierdut),
+// nu un caz anume, deci nu mai depind de ce observ eu cu ochiul pe un video.
+function check() {
+  const p = [], L = chList(), D = S.dur;
+  if (L.length) {
+    if (Math.abs(L[0].start) > .01) p.push('primul capitol nu pornește de la 0');
+    if (Math.abs(L.at(-1).end - D) > .5) p.push('ultimul capitol nu ajunge la final');
+    L.forEach((c, i) => { if (i && c.start <= L[i - 1].start + .01) p.push(`capitolele ${i} și ${i + 1} nu sunt în ordine`); });
+  }
+  for (const k of S.skips || []) { if (k.end <= k.start) p.push('interval sărit gol'); if (k.end - k.start > D * .5) p.push(`interval sărit prea lung: ${fmt(k.end - k.start)}`); }
+  const seen = new Set();
+  for (const f of S.frames) {
+    if (f.t < -.01 || f.t > D + .01) p.push(`cadru în afara video-ului la ${fmt(f.t)}`);
+    if (skipped(f.t)) p.push(`cadru într-un interval sărit la ${fmt(f.t)}`);
+    const k = f.t.toFixed(1); if (seen.has(k)) p.push(`două cadre la ${fmt(f.t)}`); seen.add(k);
+    if (f.ch != null && !L[f.ch]) p.push(`cadru legat de un capitol inexistent (${f.ch})`);
+  }
+  for (const k of S.cardCh || []) {                       // cartonul trebuie să fie în capitolul pe care îl anunță
+    const c = L.find(x => Math.abs(x.start - k.start) < 12); if (!c || !k.shot) continue;
+    const f = S.frames.find(x => x.cover && Math.abs(x.t - k.shot.t) < Math.max(.8, (k.shot.end - k.shot.start) / 2 + .4));
+    if (!f) p.push(`cartonul "${k.title}" nu e printre cadre`);
+    else if (f.ch !== c.i) p.push(`cartonul "${k.title}" e în capitolul ${(f.ch ?? -1) + 1}, nu în al lui (${c.i + 1})`);
+  }
+  const T = tree(), inTree = T.reduce((n, { sp }) => n + sp.length, 0);
+  if (S.frames.length && inTree < S.frames.filter(f => !skipped(f.t)).length) p.push(`${S.frames.filter(f => !skipped(f.t)).length - inTree} cadre nu ajung în structură`);
+  T.forEach(({ c, sp }) => { if (!sp.length && c.end - c.start > 60) p.push(`capitolul ${c.i + 1} n-are niciun cadru`); });
+  if (p.length) log('⚠️ verificări: ' + [...new Set(p)].slice(0, 8).join(' · '));
+  checkMotion();                                           // partea cu salturi rulează după, ca să nu întârzie rezultatul
+  return p;
+}
+// Cadrul ales trebuie să fie așezat: dacă imaginea se schimbă mult la ±0,4 s, l-am prins într-o tranziție.
+// Asta lipsea — tranzițiile le prindea ochiul, nu codul. Rulează în fundal, pe cadrele deja extrase.
+let motionRun = 0;
+async function checkMotion() {
+  const run = ++motionRun, bad = [], gray = t => withFrame(clamp(t, 0, S.dur - .05), src => grayOf(src));
+  for (const f of S.frames.slice()) {
+    if (run !== motionRun) return; if (f.manual || !f.gray || f.moveOk != null) continue;
+    const lim = f.cover ? .05 : .14;                       // la coperte cerem mai mult: sunt cartoane, trebuie să stea
+    try { const move = Math.max(diffFrac(await gray(f.t - .4), f.gray), diffFrac(f.gray, await gray(f.t + .4)));
+      f.moveOk = move <= lim;
+      if (!f.moveOk) bad.push(`${f.cover ? 'coperta' : 'cadrul'} de la ${fmt(f.t)} e prins în mișcare (${Math.round(move * 100)}%)`);
+    } catch {}
+  }
+  if (run === motionRun && bad.length) log('⚠️ mișcare: ' + bad.slice(0, 8).join(' · '));
+}
+let building = false, again = false;
+async function rebuild() {                                // capitole → cadre → titluri; glisoarele o reapelează
+  if (building) { again = true; return; } building = true;
+  try { do { again = false; S.claude = null; buildChapters(); await pickFrames(); S.sel = null; renderAll(); await makeTitles(); } while (again); if (!S.prov) check(); }
+  finally { building = false; }
+}
+
+// ---------- editare manuală ----------
+async function addFrame(t) { t = clamp(t, 0, S.dur - .05); if (S.frames.some(f => Math.abs(f.t - t) < .15)) return;
+  const g = await grab(t), f = { id: 'f' + (++fid), t, url: g.url, blob: g.blob, gray: g.gray, manual: true }; S.frames.push(f); S.sel = f.id; renderAll(); ocrFrames(); }
+function removeFrame(id) { S.frames = S.frames.filter(f => f.id !== id); if (S.sel === id) S.sel = null; renderAll(); }
+async function moveFrame(f, t) { const g = await grab(t); Object.assign(f, { t, url: g.url, blob: g.blob, gray: g.gray, ocr: null, ocrLines: null, moveOk: null, a: null, ch: null, cover: false, manual: true }); renderAll(); ocrFrames(); }
+async function splitChapter(t) { t = snap(t); if (S.ch.some(c => Math.abs(c.start - t) < 5) || t < 5 || t > S.dur - 5) return;
+  S.ch.push({ start: t, title: '', edited: false }); S.ch.sort((a, b) => a.start - b.start); await retitle(); }
+async function mergeUp(i) { if (i < 1) return; S.ch.splice(i, 1); await retitle(); }
+async function retitle() { renderAll(); await repTitles(chList().filter(c => !c.ref.title || !c.ref.edited)); renderAll(); }
+
+// ---------- timeline ----------
+const tl = $('tl'), vid = $('vid'); let TLC = null, drag = null;
+const TLH = 112, BAND = 18, SIG0 = 24, SIG1 = 84, PIN = 98;
+function drawTL() {
+  if (!S.sig) return; const dpr = devicePixelRatio || 1, w = tl.clientWidth; if (!w) return;
+  if (tl.width !== Math.round(w * dpr)) { tl.width = Math.round(w * dpr); tl.height = TLH * dpr; TLC = null; }
+  const x = tl.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, w, TLH);
+  const D = S.dur || 1, X = t => t / D * w;
+  if (!TLC || TLC.length !== w) { TLC = new Float32Array(w); const { t, n } = S.sig, s = S.det.s; let mx = 1;
+    for (let i = 0; i < n; i++) { const c = Math.min(w - 1, Math.floor(X(t[i]))); if (s[i] > TLC[c]) TLC[c] = s[i]; if (s[i] > mx) mx = s[i]; }
+    const lo = Math.log10(Math.max(1, S.det.gmed / 8)), hi = Math.log10(mx) + .05; for (let c = 0; c < w; c++) TLC[c] = TLC[c] ? clamp((Math.log10(TLC[c]) - lo) / (hi - lo), 0.03, 1) : 0; }
+  x.font = '600 11px -apple-system,system-ui,sans-serif'; x.textBaseline = 'middle';
+  for (const c of chList()) { const a = X(c.start), b = X(c.end);
+    x.globalAlpha = .08; x.fillStyle = col(c.i); x.fillRect(a, BAND, b - a, SIG1 - BAND + 8);
+    x.globalAlpha = 1; x.beginPath(); x.roundRect(a + 1, 0, Math.max(2, b - a - 2), BAND, 4); x.fill();
+    x.save(); x.beginPath(); x.rect(a + 1, 0, Math.max(0, b - a - 6), BAND); x.clip(); x.fillStyle = '#0b0c12'; x.fillText(`${c.i + 1}  ${c.title || ''}`, a + 7, BAND / 2 + .5); x.restore(); }
+  x.fillStyle = '#4b5262'; for (let c = 0; c < w; c++) if (TLC[c]) { const h = TLC[c] * (SIG1 - SIG0); x.fillRect(c, SIG1 - h, 1, h); }
+  x.fillStyle = '#2f6f55'; for (const p of S.tr) x.fillRect(X(p.t), SIG1 + 3, Math.max(1, X(p.end) - X(p.t) - 1), 3);
+  for (const k of S.skips || []) {                        // reclame, promo, generic: se văd, dar nu intră în prezentare
+    const a = X(k.start), w = Math.max(2, X(k.end) - a);
+    x.save(); x.beginPath(); x.rect(a, 0, w, SIG1 + 10); x.clip();
+    x.fillStyle = 'rgba(16,17,22,.72)'; x.fillRect(a, 0, w, SIG1 + 10);
+    x.strokeStyle = 'rgba(245,165,36,.5)'; x.lineWidth = 1;                  // hașură: zonă scoasă
+    for (let i = -SIG1; i < w + SIG1; i += 7) { x.beginPath(); x.moveTo(a + i, SIG1 + 10); x.lineTo(a + i + SIG1 + 10, 0); x.stroke(); }
+    x.fillStyle = 'rgba(245,165,36,.95)'; x.fillRect(a, 0, w, BAND);
+    if (w > 42) { x.fillStyle = '#17120a'; x.font = '600 11px -apple-system,system-ui,sans-serif'; x.textBaseline = 'top';
+      x.fillText('⏭ ' + k.label, a + 5, BAND / 2 - 5, w - 8); }
+    x.restore(); }
+  x.fillStyle = '#5d6475'; for (const c of S.cands) x.fillRect(X(c.t), SIG1 + 8, 1, 4);
+  for (const f of S.frames) { const p = X(f.t), on = f.id === S.sel; x.strokeStyle = on ? '#fff' : 'rgba(255,255,255,.55)'; x.lineWidth = on ? 2 : 1;
+    x.beginPath(); x.moveTo(p, BAND + 2); x.lineTo(p, PIN - 5); x.stroke(); x.fillStyle = on ? '#fff' : col(chAt(f.t).i);
+    x.beginPath(); x.moveTo(p, PIN - 6); x.lineTo(p + 6, PIN); x.lineTo(p, PIN + 6); x.lineTo(p - 6, PIN); x.closePath(); x.fill(); x.strokeStyle = '#0d0e11'; x.lineWidth = 1; x.stroke(); }
+  const ph = X(vid.currentTime || 0); x.fillStyle = '#ff5d5d'; x.fillRect(ph - .75, 0, 1.5, TLH);
+}
+const tlT = e => clamp((e.clientX - tl.getBoundingClientRect().left) / tl.clientWidth, 0, 1) * S.dur;
+function hit(e) {
+  const r = tl.getBoundingClientRect(), px = e.clientX - r.left, y = e.clientY - r.top, X = t => t / S.dur * r.width;
+  if (y > SIG1) { let b = null, bd = 8; for (const f of S.frames) { const d = Math.abs(X(f.t) - px); if (d < bd) { bd = d; b = f; } } if (b) return { kind: 'frame', f: b }; }
+  if (y < BAND + 4) { let b = -1, bd = 6; S.ch.forEach((c, i) => { if (!i) return; const d = Math.abs(X(c.start) - px); if (d < bd) { bd = d; b = i; } }); if (b > 0) return { kind: 'cut', i: b }; }
+  return { kind: 'scrub' };
+}
+tl.onpointermove = e => { if (!S.sig) return;
+  if (!drag) { const h = hit(e); tl.style.cursor = h.kind === 'frame' ? 'grab' : h.kind === 'cut' ? 'col-resize' : 'pointer'; return; }
+  const t = tlT(e); drag.moved = true;
+  if (drag.kind === 'frame') { drag.f.t = clamp(t, 0, S.dur - .05); vid.currentTime = drag.f.t; }
+  else if (drag.kind === 'cut') { const lo = S.ch[drag.i - 1].start + 5, hi = (S.ch[drag.i + 1]?.start ?? S.dur) - 5; if (hi > lo) S.ch[drag.i].start = clamp(t, lo, hi); vid.currentTime = S.ch[drag.i].start; }
+  else vid.currentTime = t; drawTL(); };
+tl.onpointerdown = e => { if (!S.sig) return; tl.setPointerCapture(e.pointerId); drag = hit(e);
+  if (drag.kind === 'frame') { S.sel = drag.f.id; vid.currentTime = drag.f.t; markSel(); } else if (drag.kind === 'scrub') vid.currentTime = tlT(e); drawTL(); };
+tl.onpointerup = async () => { const d = drag; drag = null; if (!d?.moved) return;
+  if (d.kind === 'frame') await moveFrame(d.f, d.f.t);
+  if (d.kind === 'cut') { const lo = S.ch[d.i - 1].start + 5, hi = (S.ch[d.i + 1]?.start ?? S.dur) - 5; S.ch[d.i].start = clamp(snap(S.ch[d.i].start), lo, hi); await retitle(); } };
+tl.ondblclick = e => { if (S.sig && hit(e).kind === 'scrub') addFrame(tlT(e)); };
+
+// ---------- afișare ----------
+let tab = 'out', actCh = -1;
+function renderOutline() {
+  const L = chList();
+  $('out').innerHTML = (S.claude ? `<div class="sumcard"><b>${esc(S.claude.title)}</b><p>${esc(S.claude.summary)}</p></div>` : '') + L.map(c => { const sp = spans(c);
+    return `<div class="ch" data-ch="${c.i}"><div class="chh"><span class="chn" style="background:${col(c.i)}">${c.i + 1}</span>
+      <div class="cht" contenteditable="plaintext-only" spellcheck="false" data-ch="${c.i}">${esc(c.title || '…')}</div>
+      <span class="chtime mono" data-t="${c.start}">${fmt(c.start)}–${fmt(c.end)}</span>
+      ${c.i ? `<button class="ghost" data-merge="${c.i}" title="Unește cu capitolul de dinainte">⤒ unește</button>` : ''}</div>
+      ${sp.length ? `<div class="frs">${sp.map(s => `<div class="fr${s.f.id === S.sel ? ' sel' : ''}" data-f="${s.f.id}"><img src="${s.f.url}" data-t="${s.f.t}" loading="lazy"><span class="tb mono">${fmt(s.f.t)}${s.f.cover ? ' · deschidere capitol' : s.f.manual ? ' · manual' : s.f.fallback ? ' · ales automat' : ''}${s.f.replaced ? ' · înlocuit' : s.f.checked ? ' ✓' : ''}</span>${s.f.problem && !s.f.replaced ? `<span class="tb mono" style="top:auto;bottom:6px;background:rgba(245,165,36,.85);color:#0b0c12">${esc(s.f.problem)}</span>` : ''}
+        <button class="rm" data-rm="${s.f.id}" title="Scoate cadrul">×</button>${s.f.slide?.title || s.f.title ? `<h4>${esc(s.f.slide?.title || s.f.title)}</h4>` : ''}${s.f.slide?.bullets?.length ? `<ul>${s.f.slide.bullets.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${s.f.slide?.note ? `<div class="spk">${esc(s.f.slide.note)}</div>` : ''}${s.f.caption ? `<div class="note" style="color:var(--mut);font-style:italic">${esc(s.f.caption)}</div>` : ''}${s.f.note ? `<div class="note">${esc(s.f.note)}</div>` : ''}${s.text ? `<p>${esc(s.text)}</p>` : ''}</div>`).join('')}</div>`
+        : '<div class="empty">Niciun cadru aici. Du playerul unde vrei și apasă F, sau alege un candidat de sub timeline.</div>'}
+      ${(S.skips || []).filter(k => k.start < c.end && k.end > c.start).map(k => `<div class="skiprow" data-t="${k.start}"><b>⏭ ${esc(k.label)}</b><span>${fmt(k.start)}–${fmt(k.end)}</span><i>nu intră în prezentare</i></div>`).join('')}</div>`; }).join('');
+  const sk = (S.skips || []).reduce((n, k) => n + k.end - k.start, 0);
+  $('count').textContent = `${L.length} capitole · ${S.frames.length} cadre` + (sk > 1 ? ` · ${fmt(sk)} excluse` : ''); $('bDel').disabled = !S.sel; actCh = -1; tick();
+}
+function renderTranscript() {
+  const L = S.ch.length ? chList() : []; let ci = -1;
+  $('trv').innerHTML = S.tr.length ? S.tr.map(p => { let h = ''; while (ci + 1 < L.length && L[ci + 1].start <= p.t + .01) { ci++; h += `<div class="trh"><span class="chn" style="background:${col(ci)};width:20px;height:20px">${ci + 1}</span>${esc(L[ci].title)}</div>`; }
+    return h + `<div class="trl" data-t="${p.t}"><time class="mono">${fmt(p.t)}</time><span>${esc(p.text)}</span></div>`; }).join('') : '<div class="empty">Transcriptul apare aici pe măsură ce e gata.</div>';
+}
+function renderStrip() {
+  const c = chAt(vid.currentTime || 0); if (!c) return;
+  $('stript').textContent = `Candidați în capitolul ${c.i + 1} (${S.cands.filter(x => x.t >= c.start && x.t < c.end).length} planuri)`;
+  $('strip').innerHTML = S.cands.filter(x => x.t >= c.start && x.t < c.end).map(x => `<div class="cand${S.frames.some(f => Math.abs(f.t - x.t) < .06) ? ' used' : ''}" data-t="${x.t}"><img src="${x.url}" loading="lazy"><span class="mono">${fmt(x.t)}</span><button data-add="${x.t}" title="Adaugă la cadre">+</button></div>`).join('');
+}
+function renderAll() { renderOutline(); renderTranscript(); actCh = -1; tick(); drawTL(); }
+function markSel() { document.querySelectorAll('.fr').forEach(e => e.classList.toggle('sel', e.dataset.f === S.sel)); $('bDel').disabled = !S.sel; }
+function tick() {                                         // ce se schimbă odată cu playerul
+  const t = vid.currentTime || 0; $('clock').textContent = fmt(t) + ' / ' + fmt(S.dur);
+  if (!S.ch.length) return; const c = chAt(t);
+  if (c.i !== actCh) { actCh = c.i; document.querySelectorAll('.ch').forEach(e => e.classList.toggle('act', +e.dataset.ch === c.i)); renderStrip(); }
+  if (tab === 'tr') { let cur = null; for (const e of $('trv').querySelectorAll('.trl')) { if (+e.dataset.t <= t + .05) cur = e; else break; } $('trv').querySelector('.trl.act')?.classList.remove('act'); cur?.classList.add('act'); }
+}
+(function loop() { if (S.sig && !$('work').hidden) { if (!vid.paused || drag) drawTL(); tick(); } requestAnimationFrame(loop); })();
+vid.addEventListener('seeked', () => { drawTL(); tick(); });
+addEventListener('resize', drawTL);
+
+$('out').addEventListener('click', e => { const el = e.target;
+  if (el.dataset.rm) return removeFrame(el.dataset.rm);
+  if (el.dataset.merge) return mergeUp(+el.dataset.merge);
+  if (el.tagName === 'P') return el.classList.toggle('open');
+  if (el.dataset.t != null) { vid.currentTime = +el.dataset.t; const fr = el.closest('.fr'); if (fr) { S.sel = fr.dataset.f; markSel(); drawTL(); } } });
+$('out').addEventListener('focusout', e => { const el = e.target; if (!el.classList?.contains('cht')) return; const c = S.ch[+el.dataset.ch], v = el.textContent.trim();
+  if (c && v && v !== c.title) { c.title = v; c.edited = true; drawTL(); renderTranscript(); } });
+$('out').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.classList?.contains('cht')) { e.preventDefault(); e.target.blur(); } });
+$('trv').addEventListener('click', e => { const l = e.target.closest('.trl'); if (l) vid.currentTime = +l.dataset.t; });
+$('strip').addEventListener('click', e => { if (e.target.dataset.add) return addFrame(+e.target.dataset.add); const c = e.target.closest('.cand'); if (c) vid.currentTime = +c.dataset.t; });
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { tab = b.dataset.tab; document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b)); $('out').hidden = tab !== 'out'; $('trv').hidden = tab !== 'tr'; tick(); });
+$('bAdd').onclick = () => addFrame(vid.currentTime); $('bCut').onclick = () => splitChapter(vid.currentTime); $('bDel').onclick = () => S.sel && removeFrame(S.sel);
+addEventListener('keydown', e => { if ($('work').hidden || e.metaKey || e.ctrlKey || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) || e.target.isContentEditable) return;
+  if (e.key === 'f' || e.key === 'F') addFrame(vid.currentTime); else if (e.key === 'c' || e.key === 'C') splitChapter(vid.currentTime);
+  else if ((e.key === 'Backspace' || e.key === 'Delete') && S.sel) removeFrame(S.sel);
+  else if (e.key === ' ') { e.preventDefault(); vid.paused ? vid.play() : vid.pause(); }
+  else if (e.key === 'ArrowLeft') vid.currentTime -= e.shiftKey ? 10 : 1; else if (e.key === 'ArrowRight') vid.currentTime += e.shiftKey ? 10 : 1; });
+$('struct').onchange = () => $('struct').dataset.auto = $('struct').value === 'local' ? 'off' : '';
+const slider = (id, out, key) => { $(id).oninput = () => { $(out).textContent = +$(id).value || 'auto'; }; $(id).onchange = () => { S[key] = +$(id).value; if (S.cands.length && !busy) rebuild().then(() => done(`Gata: ${S.ch.length} capitole, ${S.frames.length} cadre.`)); }; };
+slider('sN', 'vN', 'N'); slider('sF', 'vF', 'F');
+
+// ---------- export ----------
+function tree() { return chList().map(c => ({ c, sp: spans(c).filter(s => !skipped(s.f.t)).map((s, j) => ({ ...s, id: `C${String(c.i + 1).padStart(2, '0')}F${j + 1}` })) })); }
+// textul de pe cadru pentru schelet: rândurile mari întâi (titluri, cifre), până la un buget;
+// un tabel periodic întreg n-are ce căuta pe un slide și ar îneca restul scheletului.
+function frameOCR(f, budget = 320) {
+  if (!f.ocrLines) return f.ocr ?? ((S.cands.find(c => f.t >= c.start - .01 && f.t < c.end) || {}).text || '');
+  const keep = []; let n = 0;
+  for (const l of [...f.ocrLines].sort((a, b) => b.h - a.h)) { if (n + l.t.length > budget && keep.length) continue; keep.push(l); n += l.t.length + 3; }
+  const out = keep.sort((a, b) => a.y - b.y).map(l => l.t).join(' / ');
+  return out + (keep.length < f.ocrLines.length ? ` … (+${f.ocrLines.length - keep.length} rânduri mărunte)` : '');
+}
+// cadrele alese se recitesc cu modul precis: în schelet cifrele trebuie să fie exacte („2.7 km", nu „2.71(m")
+let ocrRun = 0;
+async function ocrFrames() {
+  if (!S.ocr) return; const todo = S.frames.filter(f => f.ocr == null && f.blob); if (!todo.length) return;
+  const run = ++ocrRun;
+  try { const bufs = await Promise.all(todo.map(f => f.blob.arrayBuffer()));
+    const r = await fetch('/api/ocr?level=accurate', { method: 'POST', headers: { 'X-Sizes': bufs.map(x => x.byteLength).join(',') }, body: new Blob(bufs) }), j = await r.json();
+    if (!r.ok) throw new Error(j.error || 'OCR ' + r.status);
+    if (run !== ocrRun) return;                           // între timp s-au ales alte cadre
+    todo.forEach((f, k) => { f.ocrLines = (j.lines[k] || []).filter(l => l.t.trim()); f.ocr = f.ocrLines.map(l => l.t).join(' / '); });
+  } catch (e) { log('ℹ️ nu pot reciti cadrele alese cu modul precis: ' + (e?.message || e)); todo.forEach(f => f.ocr ??= ''); }
+}
+// Scheletul: singurul fișier pe care îl dai unui model. Un slot per slide, cu dovada de sub el (ce se vede, ce se spune).
+function skeleton() {
+  const T = tree(), slides = T.reduce((n, { sp }) => n + sp.length, 0);
+  return `# Schelet de prezentare: "${S.name}" (${fmt(S.dur)})
+
+Extras automat din video, local. ${S.claude ? 'Structura a fost propusă de un model pe baza transcriptului și a cadrelor.' : 'Structura vine din schimbările de subiect din transcript și din cartoanele de capitol de pe ecran.'}
+
+## Reguli pentru model
+1. Acest fișier e singura sursă. Nu adăuga fapte, cifre, nume sau context din altă parte, oricât de sigur ai fi.
+2. Fiecare afirmație de pe un slide trebuie să se sprijine pe „Se spune" sau „Pe ecran" de la ACEL slide.
+3. Copiază cifrele, formulele și numele proprii exact cum apar. Nu rotunji, nu converti, nu traduce termenii tehnici.
+4. Dacă un slide n-are destule date, scrie „date insuficiente" în loc să completezi din imaginație.
+5. Păstrează ordinea și împărțirea pe capitole. Nu comasa, nu reordona, nu adăuga slide-uri.
+6. „Pe ecran" e text citit automat din imagine: poate fi trunchiat sau greșit. Dacă se bate cap în cap cu „Se spune", are dreptate „Se spune".
+
+## De completat pentru fiecare slide
+- **Titlu**: maximum 8 cuvinte.
+- **Bullets**: 2-3 rânduri, maximum 12 cuvinte fiecare, afirmații, nu teme.
+- **Notă**: una-două fraze pentru cel care prezintă.
+Imaginea și intervalul sunt deja fixate: nu le schimba.
+
+## Titlul prezentării
+${S.deckTitle || '(negenerat)'}
+
+## Rezumatul video-ului
+${S.claude?.summary || '(negenerat — scrie-l tu din slide-urile de mai jos)'}
+
+---
+
+` + T.map(({ c, sp }) => `## Capitolul ${c.i + 1}: ${c.title} (${fmt(c.start)}-${fmt(c.end)})
+` + (sp.length ? sp.map(s => {
+    const o = frameOCR(s.f);
+    return `
+### Slide ${s.id}${s.f.cover ? ' (deschiderea capitolului)' : ''} - ${s.f.slide?.title || s.f.title || (s.f.cover ? 'Deschidere: ' + c.title : '(fără titlu propus)')}  [${fmt(s.a)}-${fmt(s.b)}]
+Imagine: frames/${s.id}.jpg (cadru la ${fmt(s.f.t)})${s.f.caption ? `
+Se vede: ${s.f.caption}` : ''}${o ? `
+Pe ecran: ${o}` : ''}
+Se spune: ${s.text || '(fără vorbire în acest interval)'}${s.f.note ? `
+Idee propusă: ${s.f.note}` : ''}
+
+${s.f.slide ? `Titlu: ${s.f.slide.title}\nBullets:\n${s.f.slide.bullets.map(x => '- ' + x).join('\n')}\nNotă: ${s.f.slide.note}\n` : 'Titlu:\nBullets:\nNotă:\n'}`;
+  }).join('') : `
+(capitol fără cadre; transcript: ${trText(c.start, c.end) || 'fără vorbire'})
+`)).join('\n---\n\n')
+  + `\n---\n\n${slides} slide-uri în ${T.length} capitole. Intervale sărite (reclame, promo, generic): ${(S.skips || []).map(k => `${fmt(k.start)}-${fmt(k.end)} ${k.label}`).join('; ') || 'niciunul'}.\n`;
+}
+function llmText(withFiles) {
+  return `Pachet extras automat din video-ul "${S.name}" (${fmt(S.dur)}).\nStructură: capitole → idei, fiecare cu un cadru${withFiles ? ' în frames/' : ''} și cu ce se spune în acel interval.\nFolosește-l ca sursă unică; nu inventa nimic care nu e aici.\n\n`
+    + (S.claude ? `Titlu: ${S.claude.title}\nRezumat: ${S.claude.summary}\n\n` : '')
+    + tree().map(({ c, sp }) => `# Capitolul ${c.i + 1}: ${c.title} (${fmt(c.start)}–${fmt(c.end)})\n\n` + (sp.length ? sp.map(s => `## ${s.id} · ${fmt(s.a)}–${fmt(s.b)}${s.f.title ? ' · ' + s.f.title : ''}\n` + (s.f.note ? `Idee: ${s.f.note}\n` : '') + (s.f.caption ? `Pe cadru: ${s.f.caption}\n` : '') + (withFiles ? `Cadru: frames/${s.id}.jpg (la ${fmt(s.f.t)})\n` : '') + `Transcript: ${s.text || '(fără vorbire)'}\n`).join('\n') : `Transcript: ${trText(c.start, c.end) || '(fără vorbire)'}\n`)).join('\n');
+}
+const pkg = () => ({ video: { nume: S.name, durata_s: +S.dur.toFixed(2) }, titlu_prezentare: S.deckTitle || null,
+  titlu: S.claude?.title || null, rezumat: S.claude?.summary || null,
+  sarite: (S.skips || []).map(k => ({ start_s: +k.start.toFixed(2), end_s: +k.end.toFixed(2), eticheta: k.label })),
+  capitole: tree().map(({ c, sp }) => ({ nr: c.i + 1, titlu: c.title, start_s: +c.start.toFixed(2), end_s: +c.end.toFixed(2),
+    idei: sp.map(s => ({ id: s.id, deschidere: !!s.f.cover, slide: s.f.slide || null, titlu: s.f.title || null, idee: s.f.note || null, pe_cadru: s.f.caption || null, start_s: +s.a.toFixed(2), end_s: +s.b.toFixed(2), cadru: `frames/${s.id}.jpg`, cadru_la_s: +s.f.t.toFixed(2), ales_manual: !!s.f.manual, transcript: s.text })) })),
+  transcript: S.tr.map(p => ({ t: +p.t.toFixed(2), end: +p.end.toFixed(2), text: p.text })) });
+const CRCT = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = u => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = CRCT[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function makeZip(files) {                                 // zip fără compresie (JPEG-urile oricum nu se comprimă)
+  const te = new TextEncoder(), parts = [], cd = []; let off = 0;
+  for (const f of files) { const nm = te.encode(f.name), n = f.data.length, crc = crc32(f.data), lh = new DataView(new ArrayBuffer(30));
+    lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x800, true); lh.setUint32(14, crc, true); lh.setUint32(18, n, true); lh.setUint32(22, n, true); lh.setUint16(26, nm.length, true);
+    parts.push(new Uint8Array(lh.buffer), nm, f.data); const ch = new DataView(new ArrayBuffer(46));
+    ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x800, true); ch.setUint32(16, crc, true); ch.setUint32(20, n, true); ch.setUint32(24, n, true); ch.setUint16(28, nm.length, true); ch.setUint32(42, off, true);
+    cd.push(new Uint8Array(ch.buffer), nm); off += 30 + nm.length + n; }
+  const cs = cd.reduce((a, x) => a + x.length, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, cs, true); e.setUint32(16, off, true);
+  return new Blob([...parts, ...cd, new Uint8Array(e.buffer)], { type: 'application/zip' });
+}
+// Prezentarea: un .html de sine stătător, cu imaginile înăuntru. Nu cere model și nu cere internet —
+// datele au deja tot: titlu, bullets, imagine, notă, în ordinea din video.
+async function deckHTML() {
+  const T = tree(), b64 = async bl => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(bl); });
+  const esc2 = x => esc(x), slides = [];
+  const name = esc2(S.deckTitle || S.claude?.title || S.name.replace(/\.[^.]+$/, ''));
+  slides.push(`<section class="title"><h1>${name}</h1>${S.claude?.summary ? `<p>${esc2(S.claude.summary)}</p>` : ''}
+    <footer>${esc2(S.name)} · ${fmt(S.dur)}</footer></section>`);
+  for (const { c, sp } of T) {
+    for (const s of sp) {
+      const img = await b64(s.f.blob), sl = s.f.slide, cover = s.f.cover;
+      const title = esc2(sl?.title || s.f.title || (cover ? c.title : ''));
+      const bullets = (sl?.bullets || []).map(x => `<li>${esc2(x)}</li>`).join('');
+      slides.push(`<section class="${cover ? 'chapter' : 'slide'}">
+        <div class="pic"><img src="${img}" alt=""></div>
+        <div class="txt"><h2>${title}</h2>${bullets ? `<ul>${bullets}</ul>` : ''}</div>
+        <footer>${esc2(c.title)} · ${fmt(s.f.t)}</footer>
+        ${sl?.note ? `<aside class="note">${esc2(sl.note)}</aside>` : ''}</section>`);
+    }
+  }
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${name}</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",system-ui,sans-serif;color:#15171c}
+#deck{position:fixed;inset:0;display:grid;place-items:center}
+section{display:none;width:min(100vw,calc(100vh*16/9));aspect-ratio:16/9;background:#fff;position:relative;
+  padding:4.2% 5%;grid-template-columns:1fr 1fr;gap:4%;align-items:center;box-shadow:0 0 60px rgba(0,0,0,.6)}
+section.on{display:grid}
+section.title{display:none;grid-template-columns:1fr;align-content:center;gap:2.2%;padding:8%}
+section.title.on{display:grid}
+h1{font-size:4.2vmin;line-height:1.15;letter-spacing:-.02em}
+section.title p{font-size:2.1vmin;color:#4a5160;max-width:52ch}
+h2{font-size:2.9vmin;line-height:1.2;letter-spacing:-.01em;margin-bottom:2.4vmin}
+ul{padding-left:3vmin}li{font-size:2vmin;margin:1.1vmin 0;color:#2a303c}
+.pic{height:100%;display:grid;place-items:center}
+.pic img{max-width:100%;max-height:78vmin;border-radius:.8vmin;box-shadow:0 .4vmin 2vmin rgba(0,0,0,.18)}
+section.chapter{grid-template-columns:1fr}
+section.chapter .pic img{max-height:62vmin}
+section.chapter .txt{text-align:center}section.chapter h2{font-size:3.6vmin;margin:2vmin 0 0}
+footer{position:absolute;left:5%;bottom:2.4%;font-size:1.35vmin;color:#99a0ad}
+.note{position:absolute;right:5%;bottom:2.4%;left:40%;font-size:1.35vmin;color:#99a0ad;text-align:right;display:none}
+body.notes .note{display:block}
+#bar{position:fixed;left:0;right:0;bottom:0;height:3px;background:#2a2f3a}#bar i{display:block;height:3px;background:#7c8cff}
+#n{position:fixed;right:14px;bottom:12px;color:#8b93a5;font-size:12px;font-variant-numeric:tabular-nums}
+@media print{@page{size:landscape;margin:0}body{background:#fff}#deck{position:static;display:block}
+  section{display:grid!important;width:100%;height:100vh;page-break-after:always;box-shadow:none}#bar,#n{display:none}.note{display:block}}
+</style></head><body><div id="deck">${slides.join('\n')}</div><div id="bar"><i></i></div><div id="n"></div><script>
+const S=[...document.querySelectorAll('section')];let i=0;
+const go=k=>{i=Math.max(0,Math.min(S.length-1,k));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+  document.querySelector('#bar i').style.width=((i+1)/S.length*100)+'%';document.getElementById('n').textContent=(i+1)+' / '+S.length;};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown')go(i+1);
+  else if(e.key==='ArrowLeft'||e.key==='PageUp')go(i-1);else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);
+  else if(e.key==='n'||e.key==='N')document.body.classList.toggle('notes');
+  else if(e.key==='f'||e.key==='F')document.documentElement.requestFullscreen?.();});
+addEventListener('click',e=>go(i+(e.clientX<innerWidth*.25?-1:1)));go(0);
+<\/script></body></html>`;
+}
+const srtT = x => { const ms = Math.max(0, Math.round(x * 1000)), p = (v, w = 2) => String(v).padStart(w, '0'); return `${p(ms / 3600000 | 0)}:${p(ms % 3600000 / 60000 | 0)}:${p(ms % 60000 / 1000 | 0)},${p(ms % 1000, 3)}`; };
+$('bZip').onclick = async () => { const te = new TextEncoder(), files = [{ name: 'schelet.md', data: te.encode(skeleton()) }, { name: 'pentru-llm.md', data: te.encode(llmText(true)) }, { name: 'structura.json', data: te.encode(JSON.stringify(pkg(), null, 1)) },
+    { name: 'transcript.srt', data: te.encode(S.tr.map((c, i) => `${i + 1}\n${srtT(c.t)} --> ${srtT(c.end)}\n${c.text}\n`).join('\n')) }];
+  for (const { sp } of tree()) for (const s of sp) files.push({ name: `frames/${s.id}.jpg`, data: new Uint8Array(await s.f.blob.arrayBuffer()) });
+  if (S.claude) files.push({ name: 'claude.json', data: te.encode(JSON.stringify(S.claude, null, 1)) });
+  download(makeZip(files), '_pachet.zip'); };
+function download(blob, suffix) { const url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = (S.name || 'video').replace(/\.[^.]+$/, '') + suffix; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 10000); }
+
+// ---------- Claude: structura prezentării + cadrele cheie ----------
+// Claude citește doar text (transcript + textul de pe ecran + tabelul planurilor) și foi de contact cu miniaturi mici;
+// cadrele mari le scoatem noi local, după ID-urile alese de el.
+const CL_SCHEMA = { type: 'object', additionalProperties: false, required: ['title', 'summary', 'skips', 'chapters'], properties: {
+  title: { type: 'string' }, summary: { type: 'string' },
+  skips: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['start_s', 'end_s', 'label'], properties: {
+    start_s: { type: 'number' }, end_s: { type: 'number' }, label: { type: 'string' } } } },
+  chapters: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['title', 'start_s', 'points'], properties: {
+    title: { type: 'string' }, start_s: { type: 'number' },
+    points: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['title', 'summary', 'caption', 'start_s', 'end_s', 'frame_ids'], properties: {
+      title: { type: 'string' }, summary: { type: 'string' }, caption: { type: 'string' }, start_s: { type: 'number' }, end_s: { type: 'number' },
+      frame_ids: { type: 'array', items: { type: 'integer' } } } } } } } } } };
+// API-ul nu acceptă minimum/maximum/maxItems în schemă (testat: 400), deci intervalul valid îl spunem în prompt
+// și verificăm id-urile la aplicare; ce e greșit sau repetat se înlocuiește și se marchează „ales automat”.
+function claudeSheets() {                                  // 7×9 miniaturi pe foaie = 1568×1134 px, sub limita la care Claude micșorează imaginea
+  const W = 224, H = 126, C = 7, per = C * 9, out = [];
+  for (let s = 0; s < S.cands.length; s += per) { const part = S.cands.slice(s, s + per), cv = document.createElement('canvas'); cv.width = W * C; cv.height = H * Math.ceil(part.length / C);
+    const x = cv.getContext('2d'); x.fillStyle = '#000'; x.fillRect(0, 0, cv.width, cv.height); x.font = 'bold 15px -apple-system,system-ui,sans-serif'; x.textBaseline = 'top';
+    part.forEach((c, k) => { const px = (k % C) * W, py = Math.floor(k / C) * H, lab = `#${s + k + 1} ${fmt(c.t)}`; x.drawImage(c.thumb, px, py, W, H);
+      x.fillStyle = 'rgba(0,0,0,.78)'; x.fillRect(px, py, x.measureText(lab).width + 8, 20); x.fillStyle = '#ffe14d'; x.fillText(lab, px + 4, py + 3); x.strokeStyle = '#000'; x.strokeRect(px + .5, py + .5, W - 1, H - 1); });
+    out.push(cv.toDataURL('image/jpeg', .78).split(',')[1]); }
+  return out;
+}
+function claudeRequest() {
+  const lang = $('olang').value === 'engleză' ? 'English' : 'Romanian', images = claudeSheets();
+  const cards = S.cardCh ? S.cardCh.map(c => `${fmt(c.start)} ${c.title}`).join('\n') : '(none found)';
+  const shots = S.cands.map((c, i) => `#${i + 1} ${fmt(c.start)}–${fmt(c.end)} g=${c.gz >= 0 ? '+' : ''}${c.gz.toFixed(1)}${cardScore(c) >= CARD_MIN ? ' [title-card]' : ''}${c.text ? ' | ' + c.text.slice(0, 220) : ''}`).join('\n');
+  const prompt = `Video: "${S.name}" (${fmt(S.dur)}).
+
+The ${images.length} images above are contact sheets of every visually distinct shot in the video; each thumbnail is labeled with its #id and start time.
+
+<chapter_cards>
+Chapter title cards read from the screen (time = when the card appears):
+${cards}
+</chapter_cards>
+
+<transcript>
+${S.tr.map(p => `[${fmt(p.t)}] ${p.text}`).join('\n') || '(no speech)'}
+</transcript>
+
+<shots>
+Every shot, in order; ids run 1-${S.cands.length}: #id, time range, g = how graphic the frame is (diagrams, charts, slides and text score high; talking heads and b-roll score low), then [title-card] when the shot looks like a section/title card (large text on a clean background), then the text read from the screen, if any.
+A [title-card] at the start of a chapter is already used as that chapter's opening image, so do not spend a point's frame_id on it; pick frames that show something else.
+${shots}
+</shots>
+
+Rebuild how this video is organized, as a presentation outline, and pick the frames worth putting on slides.
+1. Chapters follow how the video itself is organized. If chapter title cards exist, the chapters ARE those cards: same wording, same times, nothing added between them, plus one intro chapter for what comes before the first card. Otherwise infer 3-7 chapters from shifts in topic.
+1b. Skips are time ranges, never chapters: sponsor reads, ads, channel promos, end credits. An ad inserted in the middle of a chapter does NOT end that chapter - the chapter continues after it, so put the ad in "skips" with its own start_s and end_s and leave the chapter whole. Keep each range as short as the ad itself, and give no points inside them.
+2. Points. For each content chapter, 2–5 key points in order. Title: at most 8 words. Summary: 1–2 sentences stating the actual claim, number or result, taken from the transcript and the on-screen text. start_s and end_s: where in the video the point is made.
+3. Frames. For each point, 1 frame_id (2 only if both add something; never more), an integer between 1 and ${S.cands.length} of the shot that best shows the point: prefer diagrams, charts, on-screen text, apparatus and demonstrations over talking heads and scenery. Do not reuse an id. Caption: one sentence saying what the chosen frame shows, usable under the image on a slide.
+Use only what is in the transcript, the on-screen text and the images. Write titles and summaries in ${lang}; keep chapter-card titles as they appear on screen. Also give the whole video a title and a 2-3 sentence summary, and the list of skipped ranges (empty when there are none).`;
+  return { system: 'You turn videos into presentation outlines. You are precise about what the video actually says and shows.', prompt, images, schema: CL_SCHEMA };
+}
+async function applyClaude(res) {
+  const all = (res?.chapters || []).filter(c => Number.isFinite(c.start_s)).sort((a, b) => a.start_s - b.start_s);
+  if (!all.length) throw new Error('răspunsul nu are capitole');
+  const skips = (res?.skips || []).filter(k => Number.isFinite(k.start_s) && k.end_s > k.start_s)
+    .map(k => ({ start: clamp(k.start_s, 0, S.dur), end: clamp(k.end_s, 0, S.dur), label: k.label || 'sărit' }));
+  const chs = [];                                          // compatibilitate: un capitol marcat „skip” devine interval, iar capitolul dinainte continuă
+  all.forEach((c, i) => { if (c.kind === 'skip') { skips.push({ start: c.start_s, end: i + 1 < all.length ? all[i + 1].start_s : S.dur, label: c.title || 'sărit' }); return; } chs.push(c); });
+  if (!chs.length) throw new Error('răspunsul nu are capitole de conținut');
+  skips.sort((a, b) => a.start - b.start); S.skips = skips;
+  S.ch = chs.map((c, i) => ({ start: i ? clamp(c.start_s, 1, S.dur - 1) : 0, title: c.title, edited: true }));
+  const pts = chs.flatMap(c => (c.points || []).filter(p => !skipped(+p.start_s || 0))), used = new Set(), out = []; let bad = 0, dup = 0;
+  for (let i = 0; i < pts.length; i++) { const p = pts[i], a = clamp(+p.start_s || 0, 0, S.dur), b = clamp(+p.end_s || a + 1, a + .5, S.dur);
+    const ids = [];
+    for (const id of p.frame_ids || []) { if (!S.cands[id - 1]) { bad++; continue; } if (used.has(id)) { dup++; continue; } if (ids.length < 2) { ids.push(id); used.add(id); } }
+    const picks = ids.length ? ids.map(id => ({ c: S.cands[id - 1], auto: false })) : [{ c: null, auto: true }];
+    for (const pk of picks) {
+      const t = pk.c ? await bestMoment(pk.c.start, pk.c.end, pk.c.t) : await bestMoment(a + (b - a) * .3, b - (b - a) * .15, quietTime(a, b));
+      const g = await grab(t);
+      out.push({ id: 'f' + (++fid), t, a: Math.min(a, t), url: g.url, blob: g.blob, gray: g.gray, title: p.title, note: p.summary, caption: p.caption || '', llm: true, fallback: pk.auto }); }
+    stage('frames', 100 * (i + 1) / pts.length, `scot cadrele alese de Claude: ${i + 1}/${pts.length}`); }
+  if (bad || dup) log(`ℹ️ Claude a dat ${bad} id-uri inexistente și ${dup} repetate; acolo am ales eu cadrul`);
+  if (skips.length) log('intervale sărite: ' + skips.map(k => `${fmt(k.start)}–${fmt(k.end)} ${k.label}`).join(' · '));
+  S.frames = out; await applyCovers(); S.claude = res; S.sel = null; renderAll(); actCh = -1; renderStrip(); check(); await ocrFrames();
+}
+// Pasul doi: cadrele alese se întorc la Claude la 768 px (nu 224, cât are miniatura din foi), ca să vadă
+// detaliul: subtitrare arsă peste imagine, animație neterminată, text ilizibil. Poate cere alt plan.
+const VER_SCHEMA = { type: 'object', additionalProperties: false, required: ['checks'], properties: {
+  checks: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['slide', 'verdict', 'problem', 'replace_with', 'caption'], properties: {
+    slide: { type: 'integer' }, verdict: { type: 'string', enum: ['keep', 'replace'] },
+    problem: { type: 'string' }, replace_with: { type: 'integer' }, caption: { type: 'string' } } } } } };
+async function shrink(blob, w = 768) {                    // 768 px: destul cât să se citească un grafic, fără costul rezoluției întregi
+  const bmp = await createImageBitmap(blob), sc = Math.min(1, w / bmp.width), c = document.createElement('canvas');
+  c.width = Math.round(bmp.width * sc); c.height = Math.round(bmp.height * sc);
+  c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height); bmp.close();
+  return c.toDataURL('image/jpeg', .82).split(',')[1];
+}
+async function verifyFrames() {
+  const fr = S.frames.filter(f => f.llm && !f.cover).slice(0, 20); if (!fr.length) return;
+  cmsg(`Claude verifică ${fr.length} cadre la rezoluție mare…`);
+  const images = []; for (const f of fr) images.push(await shrink(f.blob));
+  const lang = $('olang').value === 'engleză' ? 'English' : 'Romanian';
+  const list = fr.map((f, i) => { const near = S.cands.filter(c => Math.abs(c.t - f.t) < 45 && Math.abs(c.t - f.t) > .1)
+      .map(c => `#${S.cands.indexOf(c) + 1}${c.text ? ' "' + c.text.slice(0, 70) + '"' : ''}`).slice(0, 12).join(', ');
+    return `Slide ${i + 1} (image ${i + 1}, at ${fmt(f.t)}) - point: ${f.title || '(none)'}\n  Claim: ${f.note || '(none)'}\n  Other shots nearby: ${near || '(none)'}`; }).join('\n');
+  const prompt = `These ${fr.length} images are the frames currently chosen for the slides of "${S.name}", one per slide, in order.
+
+${list}
+
+For each slide, judge the frame AS A SLIDE IMAGE, now that you see it large:
+- "replace" if it has a burned-in subtitle or caption bar over the picture, if a drawing or animation is clearly unfinished, if it is blurred or mid-transition, if it is a talking head or scenery that shows nothing about the claim, or if it simply does not match the claim.
+- "keep" otherwise. Prefer keeping: replace only when the slide would visibly suffer.
+Fields: slide = the number above. problem = what is wrong, 6 words max, empty string when keeping. replace_with = a shot id from "Other shots nearby" that is likely better, or 0 if you only want to flag the problem. caption = one sentence in ${lang} describing what this image shows, for use under it on the slide (rewrite it if the current frame stays, so it matches what you actually see).`;
+  const r = await fetch('/api/select', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ system: 'You check whether video stills work as presentation slides. You are strict about legibility and honest about what is in the image.', prompt, images, schema: VER_SCHEMA }) });
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || 'server ' + r.status);
+  let rep = 0, flagged = 0;
+  for (const c of j.result?.checks || []) { const f = fr[(c.slide | 0) - 1]; if (!f) continue;
+    if (c.caption) f.caption = c.caption;
+    if (c.verdict !== 'replace') { f.checked = true; continue; }
+    flagged++; f.problem = c.problem || 'nepotrivit';
+    const cand = S.cands[(c.replace_with | 0) - 1];
+    if (cand && !S.frames.some(x => x !== f && Math.abs(x.t - cand.t) < .3)) {
+      const t = await bestMoment(cand.start, cand.end, cand.t), g = await grab(t);
+      Object.assign(f, { t, url: g.url, blob: g.blob, gray: g.gray, ocr: null, ocrLines: null, checked: true, replaced: true, fallback: false }); rep++; }
+  }
+  log(`verificare cadre: ${flagged} semnalate, ${rep} înlocuite, ${j.usage.input_tokens} tokeni, ${j.seconds} s`);
+  renderAll(); await ocrFrames();
+  return { flagged, rep, tokens: j.usage.input_tokens };
+}
+// Pasul trei: scrie slide-urile. Doar text, fără imagini: dovada e deja strânsă sub fiecare slide.
+const WRITE_SCHEMA = { type: 'object', additionalProperties: false, required: ['deck_title', 'slides'], properties: {
+  deck_title: { type: 'string' },
+  slides: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['id', 'title', 'bullets', 'note'], properties: {
+    id: { type: 'string' }, title: { type: 'string' },
+    bullets: { type: 'array', items: { type: 'string' } }, note: { type: 'string' } } } } } };
+async function writeSlides() {
+  const T = tree(), items = T.flatMap(({ c, sp }) => sp.map(s => ({ c, s }))); if (!items.length) return null;
+  cmsg(`Claude scrie ${items.length} slide-uri…`);
+  const lang = $('olang').value === 'engleză' ? 'English' : 'Romanian';
+  const body = T.map(({ c, sp }) => `## Chapter ${c.i + 1}: ${c.title} (${fmt(c.start)}-${fmt(c.end)})\n` + sp.map(s => {
+    const o = frameOCR(s.f, 260);
+    return `\n### ${s.id} [${fmt(s.a)}-${fmt(s.b)}]${s.f.cover ? ' (chapter opening card)' : ''}\n`
+      + (s.f.title ? `Point: ${s.f.title}\n` : '') + (s.f.note ? `Claim: ${s.f.note}\n` : '')
+      + (s.f.caption ? `Image shows: ${s.f.caption}\n` : '') + (o ? `On screen: ${o}\n` : '')
+      + `Said: ${s.text || '(nothing said here)'}\n`; }).join('')).join('\n');
+  const prompt = `Write the slides of a deck made from the video "${S.name}" (${fmt(S.dur)}).
+
+${body}
+
+Write every slide listed above, in the same order, keeping its id. For each:
+- title: at most 8 words, a statement, not a topic. For a chapter opening card, use the chapter's own wording.
+- bullets: 2-3 lines, at most 12 words each, each one a claim with its number, name or result. No sub-bullets, no trailing periods. A chapter opening card gets 0-2 bullets saying what the chapter covers.
+- note: 1-2 sentences for the speaker, what to say while this slide is up.
+Use ONLY what appears under that slide ("Said", "On screen", "Image shows", "Claim"). Do not carry facts from one slide to another, do not add context you know from elsewhere, do not round or convert numbers. If a slide has too little to say, write fewer bullets rather than inventing. "On screen" is read by machine and can be garbled: when it contradicts "Said", trust "Said". Write in ${lang}. Also give the whole deck a title of at most 10 words.`;
+  const r = await fetch('/api/select', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ system: 'You write presentation slides strictly from supplied evidence. You never add facts that are not in front of you.', prompt, images: [], schema: WRITE_SCHEMA }) });
+  const j = await r.json(); if (!r.ok) throw new Error(j.error || 'server ' + r.status);
+  const byId = new Map(items.map(x => [x.s.id, x.s.f])); let n = 0;
+  for (const sl of j.result?.slides || []) { const f = byId.get(sl.id); if (!f) continue;
+    f.slide = { title: sl.title || '', bullets: (sl.bullets || []).filter(Boolean), note: sl.note || '' }; n++; }
+  if (j.result?.deck_title) S.deckTitle = j.result.deck_title;
+  log(`slide-uri scrise: ${n}/${items.length}, ${j.usage.input_tokens} tokeni, ${j.seconds} s`);
+  renderAll();
+  return { n, tokens: j.usage.input_tokens };
+}
+const cmsg = (t, bad) => { $('claudeMsg').textContent = t; $('claudeMsg').style.color = bad ? 'var(--warn)' : ''; };
+async function runClaude(auto) { const b = $('bClaude'); if (building || !S.cands.length) return false; b.disabled = true; const wasBusy = busy; busy = true;
+  try { const q = claudeRequest(); cmsg(`Claude citește: transcript, text de pe ecran, ${S.cands.length} planuri în ${q.images.length} foi…`); const t0 = now();
+    const r = await fetch('/api/select', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) }), j = await r.json();
+    if (!r.ok) throw new Error(j.error || 'server ' + r.status);
+    await applyClaude(j.result); log(`Claude (${j.model}): ${j.usage.input_tokens} tokeni intrare, ${j.usage.output_tokens} ieșire, ${j.seconds} s`);
+    cmsg(`${S.ch.length} capitole, ${S.frames.length} cadre · ${j.usage.input_tokens.toLocaleString('ro-RO')} tokeni citiți · ${((now() - t0) / 1000).toFixed(0)} s`);
+    let v = null; try { v = await verifyFrames(); } catch (e) { log('ℹ️ verificarea cadrelor nu a mers: ' + (e?.message || e)); }
+    let w = null; try { w = await writeSlides(); } catch (e) { log('ℹ️ scrierea slide-urilor nu a mers: ' + (e?.message || e)); }
+    cmsg(`${S.ch.length} capitole, ${w?.n ?? S.frames.length} slide-uri${v ? ` · ${v.rep} cadre înlocuite` : ''} · ${(j.usage.input_tokens + (v?.tokens || 0) + (w?.tokens || 0)).toLocaleString('ro-RO')} tokeni citiți · ${((now() - t0) / 1000).toFixed(0)} s`);
+    done(w ? `Prezentare gata: ${w.n} slide-uri în ${S.ch.length} capitole.` : `Claude a ales ${S.frames.length} cadre în ${S.ch.length} capitole.`); return true;
+  } catch (e) { cmsg(e.message.includes('Failed to fetch') ? 'Pornește serverul local (python3 ~/Downloads/cadru_server.py) sau folosește „Pachet pentru Claude”.' : e.message, true);
+    if (auto) log('ℹ️ structura rămâne cea locală'); return false; }
+  finally { b.disabled = false; busy = wasBusy; } }
+$('bClaude').onclick = () => { if (!busy) runClaude(false); };
+$('bPack').onclick = () => { const q = claudeRequest(), te = new TextEncoder();
+  const files = [{ name: 'cerere.md', data: te.encode(`# System\n${q.system}\n\n# Imagini (înaintea textului, în ordine)\n${q.images.map((_, i) => `foi/foaie_${String(i + 1).padStart(2, '0')}.jpg`).join('\n')}\n\n# Prompt\n${q.prompt}\n\n# Răspuns\nJSON după schema.json; încarcă-l în Cadru cu „Importă răspunsul”.\n`) },
+    { name: 'schema.json', data: te.encode(JSON.stringify(q.schema, null, 1)) }];
+  q.images.forEach((b64, i) => files.push({ name: `foi/foaie_${String(i + 1).padStart(2, '0')}.jpg`, data: Uint8Array.from(atob(b64), ch => ch.charCodeAt(0)) }));
+  download(makeZip(files), '_pentru_claude.zip'); cmsg(`pachet descărcat: cerere.md + ${q.images.length} foi`); };
+$('bImport').onclick = () => $('fImport').click();
+$('fImport').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f || busy) return;
+  try { await applyClaude(JSON.parse(await f.text())); cmsg(`răspuns importat: ${S.ch.length} capitole, ${S.frames.length} cadre`); } catch (er) { cmsg('nu pot citi răspunsul: ' + er.message, true); } };
+$('bCopyL').onclick = async () => { try { await navigator.clipboard.writeText(skeleton()); $('bCopyL').textContent = 'Copiat ✓'; } catch { $('bCopyL').textContent = 'Clipboard blocat'; } setTimeout(() => $('bCopyL').textContent = 'Copiază scheletul', 1600); };
+
+// ---------- fluxul ----------
+let busy = false;
+async function run(file, url) {
+  if (busy) return; busy = true;
+  if (location.protocol !== 'file:') try { const h = await (await fetch('/api/health')).json();
+    S.server = !!h.ok; S.ocr = !!h.ocr; S.asr = !!h.asr; S.claudeOK = !!h.claude;
+    setMode(); const o = $('struct').options[0]; o.disabled = !h.claude;
+    o.textContent = h.claude ? 'Claude, automat la final · recomandat (~0,25 $)' : 'Claude · indisponibil (fără cheie pe server)';
+    if (h.claude && $('struct').dataset.auto !== 'off') $('struct').value = 'claude';
+  } catch {} err(''); T0 = now(); for (const k in PRG) delete PRG[k];
+  Object.assign(S, { blocks: null, tocShot: null, skips: [], deckTitle: '', file, name: file.name, sig: null, det: null, dur: 0, tr: [], cands: [], gaps: [], ch: [], frames: [], sel: null, cardCh: null, claude: null }); $('claudeBar').hidden = true; cmsg(''); HI.clear(); TLC = null;
+  $('prog').hidden = false; $('spacer').hidden = true; $('fname').textContent = file.name; $('out').innerHTML = ''; $('strip').innerHTML = '';
+  try {
+    stage('parse', 10, 'citesc structura fișierului');
+    S.sig = await MP4.parse(file); S.dur = S.sig.duration; S.det = Detect.run(S.sig, { k: 3, maxCand: 700 });
+    stage('parse', 100); log(`${S.sig.n.toLocaleString('ro-RO')} cadre (${S.sig.codec}, ${fmt(S.dur)}) → ${S.det.events.length} tăieturi, ${((now() - T0) / 1000).toFixed(2)} s`);
+    $('start').hidden = true; $('work').hidden = false; ['bNew', 'bZip', 'bCopyL'].forEach(b => $(b).hidden = false);
+    USE_WC = false; vid.src = url; capv.src = url;
+    const playable = await new Promise(res => { if (capv.readyState >= 1) return res(true); const to = setTimeout(() => res(false), 8000); capv.onloadedmetadata = () => { clearTimeout(to); res(true); }; capv.onerror = () => { clearTimeout(to); res(false); }; });
+    if (!playable) { if (S.sig.wc && 'VideoDecoder' in window && (await VideoDecoder.isConfigSupported({ codec: S.sig.wc.codec, description: S.sig.wc.description }).catch(() => ({}))).supported) { USE_WC = true; log('ℹ️ playerul nu poate reda fișierul; decodez cadrele cu WebCodecs'); }
+      else throw new Error(`video-ul nu se poate decoda aici (codec ${S.sig.codec}). Convertește la H.264.`); }
+    drawTL();
+    const trP = transcribe(file).catch(e => { log('❌ transcriere: ' + (e?.message || e)); stage('asr', 100); return []; });
+    await scanCandidates(); drawTL(); renderStrip();
+    const ocrP = S.ocr ? runOCR().catch(e => log('ℹ️ textul de pe ecran nu s-a putut citi: ' + (e?.message || e))) : Promise.resolve();
+    const clipP = clipImages(), embP = getEmb().catch(() => {});   // nu au nevoie de transcript: pornesc acum
+    S.prov = true; await rebuild(); $('pt').textContent = 'cadre provizorii gata · transcriu și caut capitolele';
+    S.tr = await trP; await ocrP; await embP; S.prov = false; renderTranscript(); drawTL();
+    S.cardCh = S.ocr ? cardChapters() : null; if (S.cardCh) log('capitole anunțate pe ecran: ' + S.cardCh.map(c => `${fmt(c.start)} ${c.title}`).join(' · '));
+    stage('struct', 5, 'caut schimbările de subiect în transcript'); let tq = now();
+    try { await computeGaps(); log(`subiecte: ${(S.blocks || []).length} blocuri, ${((now() - tq) / 1000).toFixed(1)} s`); } catch (e) { console.warn(e); log('ℹ️ embeddings indisponibile (' + String(e?.message || e).slice(0, 100) + '); capitole egale în timp'); }
+    tq = now(); stage('struct', 35); await clipP; stage('struct', 100); log(`așteptat CLIP: ${((now() - tq) / 1000).toFixed(1)} s`);
+    tq = now(); await rebuild(); log(`capitole + cadre + titluri: ${((now() - tq) / 1000).toFixed(1)} s`);
+    done(`Gata: ${S.ch.length} capitole, ${S.frames.length} cadre${S.cardCh ? ' (capitolele de pe ecran)' : ''}. Ajustează cu mouse-ul.`);
+    $('claudeBar').hidden = false; $('bClaude').hidden = !S.server;
+    if ($('struct').value === 'claude' && S.claudeOK) await runClaude(true);   // structura locală a fost doar varianta de așteptare
+    else if (!S.claudeOK) { cmsg('Structură locală: titlurile sunt citate din transcript. Pentru capitole și slide-uri scrise, pune cheia în ~/Downloads/cadru_key.txt și repornește serverul.', true);
+      done(`Gata (doar local): ${S.ch.length} capitole, ${S.frames.length} cadre. Fără cheie Claude pe server.`); }
+  } catch (e) { console.error(e); const m = e?.message || String(e); err(m); $('pt').textContent = '❌ ' + m; if (!S.sig) { $('start').hidden = false; $('work').hidden = true; } }
+  finally { busy = false; }
+}
+const startFile = f => { S.ytJob = null; return run(f, URL.createObjectURL(f)); };
+const umsg = (t, bad) => { $('urlmsg').textContent = t; $('urlmsg').style.color = bad ? 'var(--warn)' : ''; };
+async function startUrl(u) {
+  const b = $('bUrl'); b.disabled = true;
+  try {
+    if (!S.server) { if (/youtu\.?be/.test(u)) throw new Error('Pentru YouTube pornește serverul local: python3 ~/Downloads/cadru_server.py, apoi deschide http://127.0.0.1:8765');
+      umsg('descarc…'); const r = await fetch(u); if (!r.ok) throw new Error('serverul a răspuns ' + r.status); const bl = await r.blob(); umsg('');
+      return await run(new File([bl], u.split('/').pop().split('?')[0] || 'video.mp4'), URL.createObjectURL(bl)); }
+    const r = await fetch('/api/fetch', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url: u }) }), j = await r.json(); if (!r.ok) throw new Error(j.error);
+    for (;;) { await new Promise(r => setTimeout(r, 600)); const s = await (await fetch('/api/job/' + j.id)).json();
+      if (s.state === 'error') throw new Error(s.error.includes('403') ? s.error + ' — yt-dlp e probabil vechi: rulează „brew upgrade yt-dlp”' : s.error);
+      umsg(`${s.title || 'video'} · ${s.stage} ${Math.round(s.pct)}% ${s.speed || ''}`);
+      if (s.state === 'done') { umsg(`${s.title} · aduc fișierul în pagină (${Math.round(s.size / 1e6)} MB)`); const bl = await (await fetch('/api/file/' + j.id)).blob(); umsg('');
+        S.ytJob = j.id; return await run(new File([bl], (s.title || 'video').replace(/[\\/:*?"<>|]/g, ' ') + '.mp4', { type: 'video/mp4' }), URL.createObjectURL(bl)); } }
+  } catch (e) { umsg(e.message.includes('Failed to fetch') ? 'Link-ul nu permite descărcarea din browser. Pornește server.py sau descarcă fișierul.' : e.message, true); }
+  finally { b.disabled = false; }
+}
+const drop = $('drop'); drop.onclick = () => $('fv').click(); $('fv').onchange = e => e.target.files[0] && startFile(e.target.files[0]);
+addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('over'); }); addEventListener('dragleave', () => drop.classList.remove('over'));
+addEventListener('drop', e => { e.preventDefault(); drop.classList.remove('over'); const f = e.dataTransfer.files[0]; if (f && !busy) startFile(f); });
+$('bUrl').onclick = () => $('url').value.trim() && startUrl($('url').value.trim()); $('url').onkeydown = e => e.key === 'Enter' && $('bUrl').click();
+$('bNew').onclick = () => { if (busy) return; vid.pause(); $('work').hidden = true; $('start').hidden = false; $('prog').hidden = true; $('spacer').hidden = false; $('fname').textContent = ''; ['bNew', 'bZip', 'bCopyL'].forEach(b => $(b).hidden = true); };
+addEventListener('error', e => log('❌ ' + (e.message || e))); addEventListener('unhandledrejection', e => log('❌ ' + (e.reason?.message || e.reason)));
+(async () => {
+  setMode();
+  if (location.protocol !== 'file:') try { const h = await (await fetch('/api/health')).json(); S.server = !!h.ok; S.ocr = !!h.ocr; S.asr = !!h.asr; S.claudeOK = !!h.claude; setMode();
+    if (!h.claude) { $('struct').value = 'local'; $('struct').options[0].textContent = 'Claude · indisponibil (fără cheie pe server)'; $('struct').options[0].disabled = true; } if ((h.version || 0) < 5) err('Serverul rulează o versiune veche, fără transcrierea rapidă. Oprește-l în Terminal (Ctrl+C) și pornește-l din nou.'); if (!h.ytdlp || !h.ffmpeg) umsg('Lipsește yt-dlp sau ffmpeg: brew install yt-dlp ffmpeg', true); } catch {}
+  if (!S.server) umsg('Link-urile YouTube merg doar cu serverul local pornit (python3 ~/Downloads/cadru_server.py). Fișierele locale merg oricum.');
+  const g = $('gpu'); if (!navigator.gpu) { g.textContent = 'fără WebGPU'; g.className = 'chip bad'; err('Browserul nu are WebGPU: tăieturile și cadrele merg, transcrierea și capitolele pe subiect nu. Folosește Chrome sau Edge recent.'); return; }
+  try { const a = await navigator.gpu.requestAdapter(); if (!a) throw 0; g.textContent = 'WebGPU ' + (a.info?.vendor || 'activ'); g.className = 'chip ok'; } catch { g.textContent = 'WebGPU oprit'; g.className = 'chip bad'; }
+})();
+window.APP = { S, M, run, rebuild, llmText, skeleton, deckHTML, verifyFrames, writeSlides, renderAll, check, pkg, addFrame, splitChapter, claudeRequest, applyClaude, cardChapters };
+</script>
+</body>
+</html>
