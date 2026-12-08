@@ -1,0 +1,2142 @@
+{
+  "snapshot_id": "20261208_224251_455579e596ce",
+  "run_id": "20261208_223508_v6_5-baseline_596f3c",
+  "e2e_run_dir": "/Users/mihai/.gemini/antigravity/scratch/video-deck-studio/runs/4a90c198_steve_vai_guitar_lesson/e2e_runs/20261208_223508_v6_5-baseline_596f3c",
+  "slug": "4a90c198_steve_vai_guitar_lesson",
+  "video_title": "Steve Vai Guitar Lesson",
+  "version_tag": "v6.5-baseline",
+  "created_at": "2026-12-08T22:42:51Z",
+  "judge_mode": "claude_sonnet",
+  "run_mode": "full_e2e",
+  "timings": {
+    "visual_brief": 0.0,
+    "style_preview": 39.54,
+    "gen_deck": 135.44,
+    "gen_infographic": 166.19,
+    "gen_charts": 74.33,
+    "eval_deck": 17.04,
+    "eval_infographic": 18.2,
+    "eval_charts": 12.81
+  },
+  "evaluated_verticals": [
+    "deck",
+    "infographic",
+    "charts"
+  ],
+  "scores": {
+    "deck": {
+      "content_score": 76.0,
+      "visual_score": 78.5,
+      "overall_score": 77.2
+    },
+    "infographic": {
+      "content_score": 73.5,
+      "visual_score": 82.5,
+      "overall_score": 78.0
+    },
+    "charts": {
+      "content_score": 68.0,
+      "visual_score": 83.0,
+      "overall_score": 75.5
+    }
+  },
+  "content_score": 72.5,
+  "visual_score": 81.3,
+  "overall_score": 76.9,
+  "style_ref_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+  "diagram_refs_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+  "artifact_urls": {
+    "deck": [
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_01.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_02.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_03.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_04.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_05.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_06.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_07.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_08.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_09.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_10.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_11.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_12.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_13.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_14.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_15.png"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/infographic/infographic.png"
+    ],
+    "charts": [
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/charts/chart_01_2x.png",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/charts/chart_02_2x.png"
+    ]
+  },
+  "eval_visual_urls": {
+    "charts": [
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_01.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_02.jpg"
+    ],
+    "deck": [
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_1.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_2.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_3.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_4.jpg"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_1.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_2.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_3.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_4.jpg",
+      "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_5.jpg"
+    ]
+  },
+  "eval_results": {
+    "deck": {
+      "ok": true,
+      "vertical": "deck",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 76.0,
+      "visual_score": 78.5,
+      "overall_score": 77.2,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 80.0,
+          "summary": "The deck covers the whole video in order, from the Guinness hook through the 14 chapters to a real ending on freedom of imagination, with no ad content. Most slides link to the next with a causal bridge. A few claims are shaky: the \"99%\" mental stat, the \"31 years\" figure, and the Zappa drum-machine story.",
+          "passed_checks": [
+            "Opening hook is covered (slide 1: Guinness record attempt, Berklee course).",
+            "Chapters I–XIV appear in order, with Q&A and Zappa merged on slide 14.",
+            "Real ending on slide 15 (freedom, no age cutoff, new album in LA) matches the final 3 minutes and does not recycle the intro.",
+            "No sponsor or ad contamination.",
+            "Nearly every slide has a 'Therefore' or 'But' bridge note."
+          ],
+          "failed_checks": [
+            "Some claims are not clearly supported by the transcript.",
+            "Some bridges are formulaic or weak.",
+            "Mid-video chapters are thinly covered (sections 3–4 and 9–11)."
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 7",
+              "issue": "The '99% mental' stat is not visible in the transcript excerpts. The slide itself admits it is a single remark, so it is padding that earns a whole slide.",
+              "fix": "Merge it into slide 6 or support it with a transcript quote."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 6",
+              "issue": "The claims 'At 20, Zappa told Vai he wasn't locking' and 'Zappa gave him a drum machine' are not supported by the excerpts. The transcript says only that he played for seven years before understanding groove. The Pandora drum machine on slide 5 is his own.",
+              "fix": "Ground the slide in the 18:29 quote about seven years, or verify the Zappa details."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 13",
+              "issue": "The '31 years in the music business' figure is not in the excerpts.",
+              "fix": "Cite the transcript timestamp or remove the figure."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 4 and 9",
+              "issue": "The bridge from clean chords to groove (slide 4) and from technique to scales to 'story' (slide 9) feels imposed. The 'Chords Tell Stories' framing on slide 10 is thinly supported.",
+              "fix": "Tie the bridges to specific transcript moments, such as the 30:15 'atmosphere of the chord' quote."
+            }
+          ],
+          "evidence": [
+            "Slide 1 covers the Guinness attempt and the Berklee course, matching 00:59–01:27.",
+            "Slide 15 covers the 'real freedom' quote (56:52–57:00), the no-cutoff answer (57:51) and the return to LA for a new record (58:41).",
+            "Slide 7 reads 'This is one spoken remark, not two statistics', which concedes the slide is thin.",
+            "Slide 14 merges Q&A and Zappa (chapters 12–13), so chapter order is preserved.",
+            "Bridge note on slide 3: 'Therefore the next step is making every chord ring cleanly.'"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The deck covers the whole video in order, from the Guinness hook through the 14 chapters to a real ending on freedom of imagination, with no ad content. Most slides link to the next with a causal bridge. A few claims are shaky: the \"99%\" mental stat, the \"31 years\" figure, and the Zappa drum-machine story.",
+              "passed_checks": [
+                "Opening hook is covered (slide 1: Guinness record attempt, Berklee course).",
+                "Chapters I–XIV appear in order, with Q&A and Zappa merged on slide 14.",
+                "Real ending on slide 15 (freedom, no age cutoff, new album in LA) matches the final 3 minutes and does not recycle the intro.",
+                "No sponsor or ad contamination.",
+                "Nearly every slide has a 'Therefore' or 'But' bridge note."
+              ],
+              "failed_checks": [
+                "Some claims are not clearly supported by the transcript.",
+                "Some bridges are formulaic or weak.",
+                "Mid-video chapters are thinly covered (sections 3–4 and 9–11)."
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 7",
+                  "issue": "The '99% mental' stat is not visible in the transcript excerpts. The slide itself admits it is a single remark, so it is padding that earns a whole slide.",
+                  "fix": "Merge it into slide 6 or support it with a transcript quote."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 6",
+                  "issue": "The claims 'At 20, Zappa told Vai he wasn't locking' and 'Zappa gave him a drum machine' are not supported by the excerpts. The transcript says only that he played for seven years before understanding groove. The Pandora drum machine on slide 5 is his own.",
+                  "fix": "Ground the slide in the 18:29 quote about seven years, or verify the Zappa details."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 13",
+                  "issue": "The '31 years in the music business' figure is not in the excerpts.",
+                  "fix": "Cite the transcript timestamp or remove the figure."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 4 and 9",
+                  "issue": "The bridge from clean chords to groove (slide 4) and from technique to scales to 'story' (slide 9) feels imposed. The 'Chords Tell Stories' framing on slide 10 is thinly supported.",
+                  "fix": "Tie the bridges to specific transcript moments, such as the 30:15 'atmosphere of the chord' quote."
+                }
+              ],
+              "evidence": [
+                "Slide 1 covers the Guinness attempt and the Berklee course, matching 00:59–01:27.",
+                "Slide 15 covers the 'real freedom' quote (56:52–57:00), the no-cutoff answer (57:51) and the return to LA for a new record (58:41).",
+                "Slide 7 reads 'This is one spoken remark, not two statistics', which concedes the slide is thin.",
+                "Slide 14 merges Q&A and Zappa (chapters 12–13), so chapter order is preserved.",
+                "Bridge note on slide 3: 'Therefore the next step is making every chord ring cleanly.'"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 11.14
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 11.25
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 78.0,
+          "summary": "The deck is mostly clean, with no real text collisions. Defects are mainly tiny, low-contrast captions, a few small SVG and label-placement issues, and some slides that are sparse or unevenly balanced. Slides 3, 4, 9, 10 and 14 are the main legibility concerns.",
+          "passed_checks": [
+            "No text-on-text overlap on any slide",
+            "Titles are legible and in a consistent hierarchy, with gold accents",
+            "No cut-off words; the title on slide 14 wraps cleanly",
+            "Cards and borders are intact; slide 1 fretboard bleeds off the right edge, which reads as deliberate",
+            "Flow arrows on slides 5, 6 and 12 are connected and well formed"
+          ],
+          "failed_checks": [
+            "Tiny low-contrast captions on slides 3, 4, 9 and 10",
+            "Slide 2 pick shape touches or overlaps the top edge of its card",
+            "Slide 14 has large empty card interiors and sparse content",
+            "Label placement is misaligned on slides 4, 8, 11 and 12"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 3 'Soft'/'Aggressive'/'String'/'shapes the attack'; Slide 4 'Each string, its own town'; Slide 9 'fingertips hover close to the strings'; Slide 10 'a chord'/'stretching notes'",
+              "issue": "Captions are very small and low-contrast grey on dark, so they are hard to read at presentation size.",
+              "fix": "Raise caption size to at least 14–16px and brighten the grey."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 2 left card",
+              "issue": "The pick shape pokes out past the top border of the card, so it looks like a clipped or overflowing element.",
+              "fix": "Keep the pick inside the card or reposition it."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 12 and 11",
+              "issue": "Labels sit awkwardly: they are top-right in the slide 12 boxes, and 'sharp' is detached from its icon on slide 11.",
+              "fix": "Align labels to the icon baselines and center them vertically in the boxes."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 13 'Natural', 'Excited' and 'Story' cards; Slide 14 cards",
+              "issue": "Text is small and sits at the top of tall cards, leaving large empty space below it. On slide 13 the cards also overlap the decorative swoosh.",
+              "fix": "Increase the body text size and vertically balance the card content."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 8 'Slow down' label",
+              "issue": "The label touches the stair graphic and is loosely placed relative to the arrow.",
+              "fix": "Add spacing between the label and the stair graphic."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 6 body text and slide 5 subtitle",
+              "issue": "The subtitle text is small and sits above a large empty band.",
+              "fix": "Increase the subtitle size and tighten the vertical layout."
+            }
+          ],
+          "evidence": [
+            "Slide 3: 'Soft', 'Aggressive', 'String' and 'shapes the attack' are tiny grey text.",
+            "Slide 2: the pick shape extends above the top border of the 'Resonates with you' card.",
+            "Slide 4: 'Each string, its own town' is a tiny caption.",
+            "Slide 14: the cards are tall with text only at the top, leaving empty lower halves.",
+            "Slide 12: the labels 'Slow, wide', 'Fast, subtle' and 'Mixed' are pushed to the top-right of the boxes."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 78.0,
+              "summary": "The deck is mostly clean, with no real text collisions. Defects are mainly tiny, low-contrast captions, a few small SVG and label-placement issues, and some slides that are sparse or unevenly balanced. Slides 3, 4, 9, 10 and 14 are the main legibility concerns.",
+              "passed_checks": [
+                "No text-on-text overlap on any slide",
+                "Titles are legible and in a consistent hierarchy, with gold accents",
+                "No cut-off words; the title on slide 14 wraps cleanly",
+                "Cards and borders are intact; slide 1 fretboard bleeds off the right edge, which reads as deliberate",
+                "Flow arrows on slides 5, 6 and 12 are connected and well formed"
+              ],
+              "failed_checks": [
+                "Tiny low-contrast captions on slides 3, 4, 9 and 10",
+                "Slide 2 pick shape touches or overlaps the top edge of its card",
+                "Slide 14 has large empty card interiors and sparse content",
+                "Label placement is misaligned on slides 4, 8, 11 and 12"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 3 'Soft'/'Aggressive'/'String'/'shapes the attack'; Slide 4 'Each string, its own town'; Slide 9 'fingertips hover close to the strings'; Slide 10 'a chord'/'stretching notes'",
+                  "issue": "Captions are very small and low-contrast grey on dark, so they are hard to read at presentation size.",
+                  "fix": "Raise caption size to at least 14–16px and brighten the grey."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 2 left card",
+                  "issue": "The pick shape pokes out past the top border of the card, so it looks like a clipped or overflowing element.",
+                  "fix": "Keep the pick inside the card or reposition it."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 12 and 11",
+                  "issue": "Labels sit awkwardly: they are top-right in the slide 12 boxes, and 'sharp' is detached from its icon on slide 11.",
+                  "fix": "Align labels to the icon baselines and center them vertically in the boxes."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 13 'Natural', 'Excited' and 'Story' cards; Slide 14 cards",
+                  "issue": "Text is small and sits at the top of tall cards, leaving large empty space below it. On slide 13 the cards also overlap the decorative swoosh.",
+                  "fix": "Increase the body text size and vertically balance the card content."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 8 'Slow down' label",
+                  "issue": "The label touches the stair graphic and is loosely placed relative to the arrow.",
+                  "fix": "Add spacing between the label and the stair graphic."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 6 body text and slide 5 subtitle",
+                  "issue": "The subtitle text is small and sits above a large empty band.",
+                  "fix": "Increase the subtitle size and tighten the vertical layout."
+                }
+              ],
+              "evidence": [
+                "Slide 3: 'Soft', 'Aggressive', 'String' and 'shapes the attack' are tiny grey text.",
+                "Slide 2: the pick shape extends above the top border of the 'Resonates with you' card.",
+                "Slide 4: 'Each string, its own town' is a tiny caption.",
+                "Slide 14: the cards are tall with text only at the top, leaving empty lower halves.",
+                "Slide 12: the labels 'Slow, wide', 'Fast, subtle' and 'Mixed' are pushed to the top-right of the boxes."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 13.7
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 13.81
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 72.0,
+          "summary": "The source frames are all live-action close-ups of a guitar with no diagrams, so I judged conceptual clarity, fit to the transcript and clean execution. The redrawn diagrams are clean, legible and mostly faithful to the transcript. A few relationships are invented or loosely supported, and some graphics are decorative or vague.",
+          "passed_checks": [
+            "Labels are legible, with consistent styling and good contrast",
+            "Arrows and flows have clear directions (slides 2, 5, 12, 13)",
+            "Slide 9 shows economy of motion with fingertips hovering close to the strings, which matches the transcript",
+            "Slide 10 maps chord to story and bent string accurately",
+            "Slide 12 shows slow, fast and mixed vibrato all feeding vocabulary, which matches the transcript",
+            "No fabricated numeric axes or curves; slide 7 caveats the 99% figure as a single spoken remark"
+          ],
+          "failed_checks": [
+            "Slide 11 pairs 'sharp' with the mosquito shake and 'in tune' with the wrist, which conflates two separate points; the transcript says sharp comes from pushing too hard",
+            "Slide 6 timeline steps such as 'Moves to California' and 'Studio with Zappa' are not supported by the provided transcript",
+            "Slide 13 chain Natural → Excited → Story is an invented causal sequence",
+            "Slide 15 traffic light and road-sign shapes with a squiggle are decorative and loosely connected to the content",
+            "Slide 5 strum-arrow fretboard has no clear meaning",
+            "Slide 4 chord diagram with house icons is decorative and has an arbitrary fingering"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 11",
+              "issue": "The sharp-versus-in-tune markers are tied to the mosquito and wrist columns, implying the mosquito shake causes sharpness.",
+              "fix": "Show the over-pushed bend producing a sharp note as a separate pairing from the vibrato comparison."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 6",
+              "issue": "The timeline includes 'Moves to California' and 'Studio with Zappa' steps that the transcript context does not support.",
+              "fix": "Use only transcript-supported steps: at 20, Zappa says he isn't locking; he gets a drum machine; focused practice fixes it."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 13",
+              "issue": "The chain Natural → Excited → Story is presented as causal, though these are separate remarks.",
+              "fix": "Present them as parallel points, not a sequence."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 3, 4, 5, 15",
+              "issue": "Decorative or vague graphics: the pick-angle triangle, the house icons, the strum arrows and the traffic light with road sign.",
+              "fix": "Replace them with labelled, transcript-grounded schematics."
+            }
+          ],
+          "evidence": [
+            "The diagram_refs_sheet shows only live-action close-ups of a white Ibanez-style guitar, with no diagrams or slides",
+            "Slide 11 puts the 'sharp' dot above the mosquito zigzag and 'in tune' above the wrist wave",
+            "Slide 6 boxes read Moves to California → Studio with Zappa → Drum machine at home → Got it",
+            "Slide 15 shows a traffic light and a diamond sign beside a squiggle leading to a guitar outline"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "The source frames are all live-action close-ups of a guitar with no diagrams, so I judged conceptual clarity, fit to the transcript and clean execution. The redrawn diagrams are clean, legible and mostly faithful to the transcript. A few relationships are invented or loosely supported, and some graphics are decorative or vague.",
+              "passed_checks": [
+                "Labels are legible, with consistent styling and good contrast",
+                "Arrows and flows have clear directions (slides 2, 5, 12, 13)",
+                "Slide 9 shows economy of motion with fingertips hovering close to the strings, which matches the transcript",
+                "Slide 10 maps chord to story and bent string accurately",
+                "Slide 12 shows slow, fast and mixed vibrato all feeding vocabulary, which matches the transcript",
+                "No fabricated numeric axes or curves; slide 7 caveats the 99% figure as a single spoken remark"
+              ],
+              "failed_checks": [
+                "Slide 11 pairs 'sharp' with the mosquito shake and 'in tune' with the wrist, which conflates two separate points; the transcript says sharp comes from pushing too hard",
+                "Slide 6 timeline steps such as 'Moves to California' and 'Studio with Zappa' are not supported by the provided transcript",
+                "Slide 13 chain Natural → Excited → Story is an invented causal sequence",
+                "Slide 15 traffic light and road-sign shapes with a squiggle are decorative and loosely connected to the content",
+                "Slide 5 strum-arrow fretboard has no clear meaning",
+                "Slide 4 chord diagram with house icons is decorative and has an arbitrary fingering"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 11",
+                  "issue": "The sharp-versus-in-tune markers are tied to the mosquito and wrist columns, implying the mosquito shake causes sharpness.",
+                  "fix": "Show the over-pushed bend producing a sharp note as a separate pairing from the vibrato comparison."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 6",
+                  "issue": "The timeline includes 'Moves to California' and 'Studio with Zappa' steps that the transcript context does not support.",
+                  "fix": "Use only transcript-supported steps: at 20, Zappa says he isn't locking; he gets a drum machine; focused practice fixes it."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 13",
+                  "issue": "The chain Natural → Excited → Story is presented as causal, though these are separate remarks.",
+                  "fix": "Present them as parallel points, not a sequence."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 3, 4, 5, 15",
+                  "issue": "Decorative or vague graphics: the pick-angle triangle, the house icons, the strum arrows and the traffic light with road sign.",
+                  "fix": "Replace them with labelled, transcript-grounded schematics."
+                }
+              ],
+              "evidence": [
+                "The diagram_refs_sheet shows only live-action close-ups of a white Ibanez-style guitar, with no diagrams or slides",
+                "Slide 11 puts the 'sharp' dot above the mosquito zigzag and 'in tune' above the wrist wave",
+                "Slide 6 boxes read Moves to California → Studio with Zappa → Drum machine at home → Got it",
+                "Slide 15 shows a traffic light and a diamond sign beside a squiggle leading to a guitar outline"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 16.39
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 16.51
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 79.0,
+          "summary": "The deck matches the reference's black, white-guitar, gold-and-rosewood palette. Its flat vector illustrations (fretboard, guitar body, wavy vine line) feel handmade rather than SaaS, and no timestamp pills or KPI tile grids appear. It loses points for repetitive card and outlined-box layouts, a few dashboard-like moments, and flatter, cleaner surfaces than the video's photographic feel.",
+          "passed_checks": [
+            "Palette of stage black, rosewood brown and gold, with ivory, echoes the black stage, rosewood fretboard, gold hardware and white Ibanez",
+            "Gold vine line recalls the inlay on the fretboard",
+            "Consistent bold display typography with gold keyword highlights",
+            "No monospace timestamp pills, icon-badge footer cards or KPI grids",
+            "Dark polarity preserved throughout",
+            "Custom guitar and fretboard illustrations give a playful ink-workshop feel"
+          ],
+          "failed_checks": [
+            "Repeated rounded outlined boxes (slides 3, 4, 9, 10, 11, 12, 14) read as a generic template",
+            "Slide 7's giant 99% stat and slide 13's '31 years' card are close to the KPI-metric tell",
+            "Small uppercase section pills (OPENING, I · THE GOAL) are mild template badges",
+            "Slide 15 has sparse empty areas and thin outline illustrations that feel less rich than the reference",
+            "Little of the video's photographic warmth or texture, so the deck feels cleaner and more vector-flat"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slides 3, 4, 9-12, 14",
+              "issue": "Repeated bordered dark-brown card frames around diagrams resemble dashboard panels and make the deck feel templated.",
+              "fix": "Let illustrations bleed into the background, use hand-inked edges, and vary the containers."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 7 and 13",
+              "issue": "The oversized '99%' and '31 years' stats echo KPI metric tiles.",
+              "fix": "Fold the figures into illustration or the headline rather than standalone stat blocks."
+            },
+            {
+              "severity": "low",
+              "location": "All slides",
+              "issue": "The pill eyebrow labels with roman numerals are a generic template device with no counterpart in the reference.",
+              "fix": "Remove them or restyle them as handwritten or ink-stamp labels."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 14 and 15",
+              "issue": "Slide 14's box content is sparse, and slide 15's thin white line art feels less cohesive with the filled rosewood and gold style.",
+              "fix": "Use filled rosewood and gold shapes consistent with the other slides."
+            }
+          ],
+          "evidence": [
+            "Reference sheet: black stage, white Ibanez guitar, rosewood fretboard with gold hardware and vine inlay",
+            "Slide 1: ivory guitar body, rosewood neck and gold wavy vine line on black",
+            "Slides 5 and 6: rounded flow boxes with arrows, rosewood and gold fills",
+            "Slide 7: giant 99% number",
+            "Slide 12: several outlined cards feeding a gold block"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 79.0,
+              "summary": "The deck matches the reference's black, white-guitar, gold-and-rosewood palette. Its flat vector illustrations (fretboard, guitar body, wavy vine line) feel handmade rather than SaaS, and no timestamp pills or KPI tile grids appear. It loses points for repetitive card and outlined-box layouts, a few dashboard-like moments, and flatter, cleaner surfaces than the video's photographic feel.",
+              "passed_checks": [
+                "Palette of stage black, rosewood brown and gold, with ivory, echoes the black stage, rosewood fretboard, gold hardware and white Ibanez",
+                "Gold vine line recalls the inlay on the fretboard",
+                "Consistent bold display typography with gold keyword highlights",
+                "No monospace timestamp pills, icon-badge footer cards or KPI grids",
+                "Dark polarity preserved throughout",
+                "Custom guitar and fretboard illustrations give a playful ink-workshop feel"
+              ],
+              "failed_checks": [
+                "Repeated rounded outlined boxes (slides 3, 4, 9, 10, 11, 12, 14) read as a generic template",
+                "Slide 7's giant 99% stat and slide 13's '31 years' card are close to the KPI-metric tell",
+                "Small uppercase section pills (OPENING, I · THE GOAL) are mild template badges",
+                "Slide 15 has sparse empty areas and thin outline illustrations that feel less rich than the reference",
+                "Little of the video's photographic warmth or texture, so the deck feels cleaner and more vector-flat"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slides 3, 4, 9-12, 14",
+                  "issue": "Repeated bordered dark-brown card frames around diagrams resemble dashboard panels and make the deck feel templated.",
+                  "fix": "Let illustrations bleed into the background, use hand-inked edges, and vary the containers."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 7 and 13",
+                  "issue": "The oversized '99%' and '31 years' stats echo KPI metric tiles.",
+                  "fix": "Fold the figures into illustration or the headline rather than standalone stat blocks."
+                },
+                {
+                  "severity": "low",
+                  "location": "All slides",
+                  "issue": "The pill eyebrow labels with roman numerals are a generic template device with no counterpart in the reference.",
+                  "fix": "Remove them or restyle them as handwritten or ink-stamp labels."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 14 and 15",
+                  "issue": "Slide 14's box content is sparse, and slide 15's thin white line art feels less cohesive with the filled rosewood and gold style.",
+                  "fix": "Use filled rosewood and gold shapes consistent with the other slides."
+                }
+              ],
+              "evidence": [
+                "Reference sheet: black stage, white Ibanez guitar, rosewood fretboard with gold hardware and vine inlay",
+                "Slide 1: ivory guitar body, rosewood neck and gold wavy vine line on black",
+                "Slides 5 and 6: rounded flow boxes with arrows, rosewood and gold fills",
+                "Slide 7: giant 99% number",
+                "Slide 12: several outlined cards feeding a gold block"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 14.19
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.3
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "medium",
+          "location": "Slide 7",
+          "issue": "The '99% mental' stat is not visible in the transcript excerpts. The slide itself admits it is a single remark, so it is padding that earns a whole slide.",
+          "fix": "Merge it into slide 6 or support it with a transcript quote.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 6",
+          "issue": "The claims 'At 20, Zappa told Vai he wasn't locking' and 'Zappa gave him a drum machine' are not supported by the excerpts. The transcript says only that he played for seven years before understanding groove. The Pandora drum machine on slide 5 is his own.",
+          "fix": "Ground the slide in the 18:29 quote about seven years, or verify the Zappa details.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 3 'Soft'/'Aggressive'/'String'/'shapes the attack'; Slide 4 'Each string, its own town'; Slide 9 'fingertips hover close to the strings'; Slide 10 'a chord'/'stretching notes'",
+          "issue": "Captions are very small and low-contrast grey on dark, so they are hard to read at presentation size.",
+          "fix": "Raise caption size to at least 14–16px and brighten the grey.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 2 left card",
+          "issue": "The pick shape pokes out past the top border of the card, so it looks like a clipped or overflowing element.",
+          "fix": "Keep the pick inside the card or reposition it.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 11",
+          "issue": "The sharp-versus-in-tune markers are tied to the mosquito and wrist columns, implying the mosquito shake causes sharpness.",
+          "fix": "Show the over-pushed bend producing a sharp note as a separate pairing from the vibrato comparison.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 6",
+          "issue": "The timeline includes 'Moves to California' and 'Studio with Zappa' steps that the transcript context does not support.",
+          "fix": "Use only transcript-supported steps: at 20, Zappa says he isn't locking; he gets a drum machine; focused practice fixes it.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 3, 4, 9-12, 14",
+          "issue": "Repeated bordered dark-brown card frames around diagrams resemble dashboard panels and make the deck feel templated.",
+          "fix": "Let illustrations bleed into the background, use hand-inked edges, and vary the containers.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 7 and 13",
+          "issue": "The oversized '99%' and '31 years' stats echo KPI metric tiles.",
+          "fix": "Fold the figures into illustration or the headline rather than standalone stat blocks.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 13",
+          "issue": "The '31 years in the music business' figure is not in the excerpts.",
+          "fix": "Cite the transcript timestamp or remove the figure.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 4 and 9",
+          "issue": "The bridge from clean chords to groove (slide 4) and from technique to scales to 'story' (slide 9) feels imposed. The 'Chords Tell Stories' framing on slide 10 is thinly supported.",
+          "fix": "Tie the bridges to specific transcript moments, such as the 30:15 'atmosphere of the chord' quote.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 12 and 11",
+          "issue": "Labels sit awkwardly: they are top-right in the slide 12 boxes, and 'sharp' is detached from its icon on slide 11.",
+          "fix": "Align labels to the icon baselines and center them vertically in the boxes.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 13 'Natural', 'Excited' and 'Story' cards; Slide 14 cards",
+          "issue": "Text is small and sits at the top of tall cards, leaving large empty space below it. On slide 13 the cards also overlap the decorative swoosh.",
+          "fix": "Increase the body text size and vertically balance the card content.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 8 'Slow down' label",
+          "issue": "The label touches the stair graphic and is loosely placed relative to the arrow.",
+          "fix": "Add spacing between the label and the stair graphic.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 6 body text and slide 5 subtitle",
+          "issue": "The subtitle text is small and sits above a large empty band.",
+          "fix": "Increase the subtitle size and tighten the vertical layout.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 13",
+          "issue": "The chain Natural → Excited → Story is presented as causal, though these are separate remarks.",
+          "fix": "Present them as parallel points, not a sequence.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 3, 4, 5, 15",
+          "issue": "Decorative or vague graphics: the pick-angle triangle, the house icons, the strum arrows and the traffic light with road sign.",
+          "fix": "Replace them with labelled, transcript-grounded schematics.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "All slides",
+          "issue": "The pill eyebrow labels with roman numerals are a generic template device with no counterpart in the reference.",
+          "fix": "Remove them or restyle them as handwritten or ink-stamp labels.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 14 and 15",
+          "issue": "Slide 14's box content is sparse, and slide 15's thin white line art feels less cohesive with the filled rosewood and gold style.",
+          "fix": "Use filled rosewood and gold shapes consistent with the other slides.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "deck",
+        "images": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_3.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_4.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_12.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_13.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_14.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_15.png"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_12.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_13.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_14.png",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/slides_png/slide_15.png"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_3.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/deck/slides_sheet_4.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+        "visible_text": "[SLIDE 1 | cover | OPENING] The Greatest Instrument in the World -- Hoped to be the largest live online guitar lesson ever | A Guinness record attempt promoting Vai's Berklee online course | Goal: encourage everyone to play, beginners and pros alike (Note: Vai opens with a world-record attempt and a bold claim: the guitar is the greatest instrument. Everything that follows is meant to get you playing.)\n[SLIDE 2 | chapter-opener | I · THE GOAL] Pick a Guitar, Then Pick a Goal -- Choose a guitar that resonates with you and feels nice | Vai's goal: play something cool he'd never heard, every day | Everything else came with that goal (Note: A goal steers everything. But a goal needs basics first, so Vai turns to tuning and tone.)\n[SLIDE 3 | split-insight | II · TONE] Tone Starts in the Picking Hand -- Guitar may be the most dynamic instrument: soft to aggressive | Vai's early tone was terrible because of how he picked | Memorize every basic chord from a chord chart (Note: Once you're tuned, tone comes from touch. Therefore the next step is making every chord ring cleanly.)\n[SLIDE 4 | diagram-explainer | III · CLEAN CHORDS] Every Note Gets Its Own Postcode -- Make every note in a chord ring clearly | Turn anything you can't do into an exercise | Control comes from relaxing, not pushing hard (Note: Clean chords need relaxation. But clean chords mean little without time feel, so Vai moves on to groove.)\n[SLIDE 5 | mechanism-flow | IV · GROOVE] Listen to the Beat First -- Locking into a groove feels like a comfortable bed | Vai always carries a pocket drum machine | Listen carefully to the beat before playing a note (Note: Groove is listening first. Therefore Vai explains the mental focus that groove demands.)\n[SLIDE 6 | timeline | V · FOCUS] Zappa Said: You're Not Locking -- Your best results come from focused attention | At 20, Zappa told Vai he wasn't locking with the groove | Zappa gave him a drum machine; focused practice fixed it (Note: Focus fixed his groove and shaped his style. So focus has to be pointed at a clear goal.)\n[SLIDE 7 | metric-spotlight | V · FOCUS] It's Almost All Mental -- Vai says it's '99%' mental: one remark about focus | Keep your mind on the technique you want to achieve (Note: This is one spoken remark, not two statistics. Therefore the next step is naming a goal.)\n[SLIDE 8 | split-insight | VI · START SLOW] Name the Goal, Then Back Up -- Your goal can be anything, including jazz | Always back up and start slow | Rush a solo exercise and you'll sound bad fast forever (Note: Goals plus patience. Therefore playing slowly and perfectly becomes the path to virtuosity.)\n[SLIDE 9 | diagram-explainer | VII · PRACTICE] Slow and Perfect Builds Virtuosity -- Economy of motion: keep finger movement minimal | Hold finger exercises for a minute; restart on mistakes | Scales are flavors; start with the pentatonic blues scale (Note: Technique is the tool. But scales only matter for the story they tell.)\n[SLIDE 10 | chapter-opener | VIII · THE STORY] Chords Tell Stories in Your Head -- Oceans of music have been written | What you hear in your head is the story | Jamming over E leads into stretching notes (Note: Hearing the story drives expression. Therefore Vai goes deeper into practicing bends.)\n[SLIDE 11 | comparison | IX · BENDS & VIBRATO] Bend in Tune, Vibrato From the Wrist -- Meditate on bends over a drum machine | Push too hard and the bent note goes sharp | Vibrato comes from the wrist, not a nervous mosquito shake (Note: Accurate pitch and a relaxed wrist. Therefore Vai shows how to control vibrato.)\n[SLIDE 12 | mechanism-flow | X · VOCABULARY] Vibrato Control Widens Your Vocabulary -- Practice vibrato very slowly; nothing is more sensual | Then try very fast and subtle | Control leads to riffs unique to you (Note: Unique riffs emerge. But being unique means setting aside others' expectations.)\n[SLIDE 13 | split-insight | XI · BEING NATURAL] Excel at What's Natural to You -- 31 years in the music business, and he likes it | You'll only be really good at what excites you | Recognition comes from creating a story (Note: This is career advice from someone with long experience. Therefore he opens up to viewer questions.)\n[SLIDE 14 | comparison | XII–XIII · Q&A AND ZAPPA] Lighten Up, Slow Down, Exaggerate Strengths -- To young Steve: don't take yourself too seriously | Speed comes from slow, accurate practice; sing melodies | Zappa: make your own music and keep your publishing | Find your strengths and exaggerate them (Note: His mentors' advice points back to authenticity. Therefore the final question asks what music means to him.)\n[SLIDE 15 | synthesis | XIV · FREEDOM] Music Is Real Freedom -- In a world full of rules, nobody can tell you what to imagine | No age cutoff, only your goal and your attitude | Vai heads to LA to record an album built on these ideas (Note: The payoff: focus, goals and control all serve freedom of imagination, at any age. Vai signs off to go record his new album.)",
+        "dom_hint": {
+          "passed": true,
+          "score": 10.0,
+          "violation_count": 0,
+          "failing_ids": [],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Stage Black & Rosewood Vine — Playful Ink Workshop",
+          "tier": "TIER_3_MINIMAL_CAMERA",
+          "slide_count": 15,
+          "titles": [
+            "Slide 1: The Greatest Instrument in the World",
+            "Slide 2: Pick a Guitar, Then Pick a Goal",
+            "Slide 3: Tone Starts in the Picking Hand",
+            "Slide 4: Every Note Gets Its Own Postcode",
+            "Slide 5: Listen to the Beat First",
+            "Slide 6: Zappa Said: You're Not Locking",
+            "Slide 7: It's Almost All Mental",
+            "Slide 8: Name the Goal, Then Back Up",
+            "Slide 9: Slow and Perfect Builds Virtuosity",
+            "Slide 10: Chords Tell Stories in Your Head",
+            "Slide 11: Bend in Tune, Vibrato From the Wrist",
+            "Slide 12: Vibrato Control Widens Your Vocabulary",
+            "Slide 13: Excel at What's Natural to You",
+            "Slide 14: Lighten Up, Slow Down, Exaggerate Strengths",
+            "Slide 15: Music Is Real Freedom"
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 17.04,
+      "errors": []
+    },
+    "infographic": {
+      "ok": true,
+      "vertical": "infographic",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 73.5,
+      "visual_score": 82.5,
+      "overall_score": 78.0,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 74.0,
+          "summary": "The infographic has a clear arc and a real ending drawn from the last 3 minutes (freedom, no age cutoff, new record). It uses but/therefore bridges and has no ad content. The middle is thin: the 59-minute video is covered by 5 sections, and the Q&A and career material is mostly missing. Some statistics are unsupported or imprecise.",
+          "passed_checks": [
+            "Real ending: the verdict slide is built from the final-3-minute content (freedom, no age cutoff, new album) and does not repeat the intro",
+            "Explicit BUT/THEREFORE bridges link sections (p2→p3, p3→p4, p5→verdict)",
+            "No sponsor or channel-promo contamination in the artifact",
+            "Opening framing as a livestream lesson for a world record matches the hook",
+            "Core themes of slow and perfect practice, goals and uniqueness are grounded in the transcript"
+          ],
+          "failed_checks": [
+            "Coverage of the middle chapters is thin. Q&A (Sections 12-13), Frank Zappa career and publishing advice, ear training, flutter exercises and chord switching are barely or never covered",
+            "Hero stats are not clearly grounded: '99%', '30 min' and '31 years' are not visible in the transcript excerpts",
+            "Some bridges are generic ('But goals need basics first', 'what's the verdict?')"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Hero stats (p_hero): 99% / 30 min / 31 years",
+              "issue": "The numbers are not supported by the provided transcript. The transcript has Vai saying he played 7 years before understanding groove. '99%' is only attributed to focus in the artifact's own quote, and '30 min' and '31 years' do not appear.",
+              "fix": "Use figures the transcript supports, or drop the unsupported stats."
+            },
+            {
+              "severity": "medium",
+              "location": "p2 'Zappa handed Vai a drum machine to fix his locking'",
+              "issue": "The transcript says Vai carries a Pandora drum machine and played 7 years before understanding groove. Attributing the drum machine to Zappa is not evidenced in the excerpts.",
+              "fix": "Ground the claim in what Vai says about his own drum machine and about locking with a groove."
+            },
+            {
+              "severity": "medium",
+              "location": "Sections 12-13 (46:20-54:45) coverage",
+              "issue": "The Q&A, ear development, working for Frank at 18, and keeping publishing are omitted, so about 9 minutes of material is missing.",
+              "fix": "Add a section on ear training and career lessons such as publishing and strengths."
+            },
+            {
+              "severity": "low",
+              "location": "p4 and p5 bridges",
+              "issue": "Therefore/But links such as 'Therefore — being unique means setting aside other people's expectations' and 'what's the verdict?' are weakly causal.",
+              "fix": "State the concrete consequence linking vibrato to individual voice, and link uniqueness to freedom."
+            }
+          ],
+          "evidence": [
+            "p_footer 'Music is real freedom... no age cutoff... new album' matches transcript 56:52-58:41",
+            "p3 'BUT scales only matter for the story they tell' and p4 'Therefore — being unique...'",
+            "p_hero stats '99%', '30 min', '31 years' lack transcript support",
+            "No sponsor content except the livestream framing; Berkeley is not mentioned as a promo"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 74.0,
+              "summary": "The infographic has a clear arc and a real ending drawn from the last 3 minutes (freedom, no age cutoff, new record). It uses but/therefore bridges and has no ad content. The middle is thin: the 59-minute video is covered by 5 sections, and the Q&A and career material is mostly missing. Some statistics are unsupported or imprecise.",
+              "passed_checks": [
+                "Real ending: the verdict slide is built from the final-3-minute content (freedom, no age cutoff, new album) and does not repeat the intro",
+                "Explicit BUT/THEREFORE bridges link sections (p2→p3, p3→p4, p5→verdict)",
+                "No sponsor or channel-promo contamination in the artifact",
+                "Opening framing as a livestream lesson for a world record matches the hook",
+                "Core themes of slow and perfect practice, goals and uniqueness are grounded in the transcript"
+              ],
+              "failed_checks": [
+                "Coverage of the middle chapters is thin. Q&A (Sections 12-13), Frank Zappa career and publishing advice, ear training, flutter exercises and chord switching are barely or never covered",
+                "Hero stats are not clearly grounded: '99%', '30 min' and '31 years' are not visible in the transcript excerpts",
+                "Some bridges are generic ('But goals need basics first', 'what's the verdict?')"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Hero stats (p_hero): 99% / 30 min / 31 years",
+                  "issue": "The numbers are not supported by the provided transcript. The transcript has Vai saying he played 7 years before understanding groove. '99%' is only attributed to focus in the artifact's own quote, and '30 min' and '31 years' do not appear.",
+                  "fix": "Use figures the transcript supports, or drop the unsupported stats."
+                },
+                {
+                  "severity": "medium",
+                  "location": "p2 'Zappa handed Vai a drum machine to fix his locking'",
+                  "issue": "The transcript says Vai carries a Pandora drum machine and played 7 years before understanding groove. Attributing the drum machine to Zappa is not evidenced in the excerpts.",
+                  "fix": "Ground the claim in what Vai says about his own drum machine and about locking with a groove."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Sections 12-13 (46:20-54:45) coverage",
+                  "issue": "The Q&A, ear development, working for Frank at 18, and keeping publishing are omitted, so about 9 minutes of material is missing.",
+                  "fix": "Add a section on ear training and career lessons such as publishing and strengths."
+                },
+                {
+                  "severity": "low",
+                  "location": "p4 and p5 bridges",
+                  "issue": "Therefore/But links such as 'Therefore — being unique means setting aside other people's expectations' and 'what's the verdict?' are weakly causal.",
+                  "fix": "State the concrete consequence linking vibrato to individual voice, and link uniqueness to freedom."
+                }
+              ],
+              "evidence": [
+                "p_footer 'Music is real freedom... no age cutoff... new album' matches transcript 56:52-58:41",
+                "p3 'BUT scales only matter for the story they tell' and p4 'Therefore — being unique...'",
+                "p_hero stats '99%', '30 min', '31 years' lack transcript support",
+                "No sponsor content except the livestream framing; Berkeley is not mentioned as a promo"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 12.95
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 13.07
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 80.0,
+          "summary": "Strong, legible dark infographic with clear hierarchy. A few localized issues: the \"31 years\" stat wraps, small captions are low in contrast, the Band 2 diagram has crowded labels and a misplaced arrow, a clipped guitar illustration at left, a stray line in the wrist diagram, and a misaligned right margin in the Band 3 cards.",
+          "passed_checks": [
+            "No text-on-text collisions in body copy or headings",
+            "Headlines high-contrast cream/gold on near-black",
+            "Step cards and takeaway list have clear hierarchy and spacing",
+            "Numbered takeaways in the verdict band are clean",
+            "Section headers are consistent and readable"
+          ],
+          "failed_checks": [
+            "Tiny low-contrast captions",
+            "Diagram label crowding in the groove panel",
+            "Arrow and label placement in the groove diagram",
+            "Left-edge clipping of the guitar body illustration",
+            "Unequal card widths and margin overflow in the Band 3 quote cards"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Band 2 groove diagram, DRIFTING/LOCKED pills and drum machine arrow",
+              "issue": "The LOCKED pill sits directly on the arrowhead. DRIFTING is not clearly tied to its wave. The labels are tiny monospace text, and the dashed ring arrow is loosely attached to the 'mind wandering' node.",
+              "fix": "Separate the pills from the arrow, align each pill with its wave, enlarge the labels, and connect the ring arrow to the node."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 1 stats row, '31 years'",
+              "issue": "The stat wraps to two lines while its siblings are on one line. The baselines and column heights are inconsistent, and the vertical divider rules are uneven.",
+              "fix": "Reduce the stat font size or widen the column so '31 years' stays on one line."
+            },
+            {
+              "severity": "low",
+              "location": "Band 1 step cards and Band 2 'soft/aggressive' captions",
+              "issue": "Small muted captions (e.g. 'Something new, daily', 'Fifth fret, next string') are close to the card border, with low contrast and little padding at the bottom.",
+              "fix": "Increase the caption size and brightness, and add bottom padding."
+            },
+            {
+              "severity": "low",
+              "location": "Band 1 bottom, guitar body illustration",
+              "issue": "The white guitar body is clipped at the left edge and crowds the step cards below it. Its fretboard also overhangs the right margin.",
+              "fix": "Contain the illustration within the margins and add spacing above the step cards."
+            },
+            {
+              "severity": "low",
+              "location": "Band 3 vibrato card 2, wrist diagram",
+              "issue": "A stray black line sits at the base of the wrist shape. The X mark overlaps the brown pill, and the grey 'no mosquito jitter' text is dim.",
+              "fix": "Remove the stray line, clean up the X mark, and brighten the caption."
+            },
+            {
+              "severity": "low",
+              "location": "Band 3 and Band 4 text sizes and margins",
+              "issue": "The quote cards at the bottom of Band 3 and the section titles in Band 4 use different left margins and wider card extents than the other sections. The right quote card pushes past the right margin.",
+              "fix": "Align every section to the same margin grid."
+            },
+            {
+              "severity": "low",
+              "location": "Band 4/5 legend, 'Red light' and 'Can't' labels",
+              "issue": "The legend labels are small, dim, and disconnected from the diagram.",
+              "fix": "Enlarge the labels and place them next to the relevant elements."
+            }
+          ],
+          "evidence": [
+            "Band 1: '31 years' wraps to two lines while '99%' and '30 min' stay on one.",
+            "Band 2: LOCKED pill overlaps the drum machine arrowhead; DRIFTING and LOCKED labels are tiny.",
+            "Band 3: the right quote card extends to x≈1085, beyond the right margin used by the other panels.",
+            "Band 3/4: the wrist-pivot X mark overlaps the pill shape; a stray black line sits under the wrist shape.",
+            "Band 5: the takeaway list and verdict card are clean and readable."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "Strong, legible dark infographic with clear hierarchy. A few localized issues: the \"31 years\" stat wraps, small captions are low in contrast, the Band 2 diagram has crowded labels and a misplaced arrow, a clipped guitar illustration at left, a stray line in the wrist diagram, and a misaligned right margin in the Band 3 cards.",
+              "passed_checks": [
+                "No text-on-text collisions in body copy or headings",
+                "Headlines high-contrast cream/gold on near-black",
+                "Step cards and takeaway list have clear hierarchy and spacing",
+                "Numbered takeaways in the verdict band are clean",
+                "Section headers are consistent and readable"
+              ],
+              "failed_checks": [
+                "Tiny low-contrast captions",
+                "Diagram label crowding in the groove panel",
+                "Arrow and label placement in the groove diagram",
+                "Left-edge clipping of the guitar body illustration",
+                "Unequal card widths and margin overflow in the Band 3 quote cards"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Band 2 groove diagram, DRIFTING/LOCKED pills and drum machine arrow",
+                  "issue": "The LOCKED pill sits directly on the arrowhead. DRIFTING is not clearly tied to its wave. The labels are tiny monospace text, and the dashed ring arrow is loosely attached to the 'mind wandering' node.",
+                  "fix": "Separate the pills from the arrow, align each pill with its wave, enlarge the labels, and connect the ring arrow to the node."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 1 stats row, '31 years'",
+                  "issue": "The stat wraps to two lines while its siblings are on one line. The baselines and column heights are inconsistent, and the vertical divider rules are uneven.",
+                  "fix": "Reduce the stat font size or widen the column so '31 years' stays on one line."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 1 step cards and Band 2 'soft/aggressive' captions",
+                  "issue": "Small muted captions (e.g. 'Something new, daily', 'Fifth fret, next string') are close to the card border, with low contrast and little padding at the bottom.",
+                  "fix": "Increase the caption size and brightness, and add bottom padding."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 1 bottom, guitar body illustration",
+                  "issue": "The white guitar body is clipped at the left edge and crowds the step cards below it. Its fretboard also overhangs the right margin.",
+                  "fix": "Contain the illustration within the margins and add spacing above the step cards."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 3 vibrato card 2, wrist diagram",
+                  "issue": "A stray black line sits at the base of the wrist shape. The X mark overlaps the brown pill, and the grey 'no mosquito jitter' text is dim.",
+                  "fix": "Remove the stray line, clean up the X mark, and brighten the caption."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 3 and Band 4 text sizes and margins",
+                  "issue": "The quote cards at the bottom of Band 3 and the section titles in Band 4 use different left margins and wider card extents than the other sections. The right quote card pushes past the right margin.",
+                  "fix": "Align every section to the same margin grid."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 4/5 legend, 'Red light' and 'Can't' labels",
+                  "issue": "The legend labels are small, dim, and disconnected from the diagram.",
+                  "fix": "Enlarge the labels and place them next to the relevant elements."
+                }
+              ],
+              "evidence": [
+                "Band 1: '31 years' wraps to two lines while '99%' and '30 min' stay on one.",
+                "Band 2: LOCKED pill overlaps the drum machine arrowhead; DRIFTING and LOCKED labels are tiny.",
+                "Band 3: the right quote card extends to x≈1085, beyond the right margin used by the other panels.",
+                "Band 3/4: the wrist-pivot X mark overlaps the pill shape; a stray black line sits under the wrist shape.",
+                "Band 5: the takeaway list and verdict card are clean and readable."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 15.59
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 15.71
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 73.0,
+          "summary": "The source frames show only live-action guitar footage and contain no diagrams. I therefore scored conceptual clarity and accuracy against the transcript, not copy fidelity. Most original diagrams are legible and consistent with the transcript: the Goal→Tune→Tone flow, the groove-lock/drifting waves, the slow-staircase versus rush arrow, the vibrato wrist pivot and the bend landing on pitch. A few diagrams are decorative or loosely supported. These are the Section V neck illustration with its dotted connectors, the Red light/\"Can't\" legend, the vocabulary connector lines, and the Zappa \"Keep your publishing\" claim.",
+          "passed_checks": [
+            "Source sheet is live-action only, so no penalty for not copying source diagrams",
+            "Goal→Tune→Tone step flow has correct arrow direction and legible labels",
+            "Slow-staircase vs RUSH dashed arrow correctly conveys 'play slow and perfect' and 'sound bad for life'",
+            "Drum machine locked vs drifting waveform concept matches the Zappa groove segment",
+            "Mind wanders / pull it back loop is coherent and readable",
+            "Vibrato wrist pivot and 'no mosquito jitter' concept is plausible and legible",
+            "Pentatonic box fretboard is a reasonable, non-fabricated representation"
+          ],
+          "failed_checks": [
+            "Section V diagram is abstract and decorative: dotted connectors from four Q&A boxes converge on a dashed box with a neck and squiggle, implying no clear relationship",
+            "Red light / 'Can't' legend icons are not tied to any visible diagram element",
+            "Vocabulary diagram: connector lines from four wave types to a single fretboard and 'sounds like you' are loosely mapped, and only 3 of 4 connectors reach the fretboard",
+            "Section numbering skips IV, and the vibrato section has no label",
+            "'30 min' hero stat and 'Keep your publishing' are weakly grounded in the excerpted transcript",
+            "Staircase 'sound bad…' callout arrow originates from the Start Slow step, which is slightly ambiguous"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Band 4-5, Section V illustration",
+              "issue": "Dashed box with neck, squiggle and fan of dotted connectors from the Q&A cards is decorative, with an unclear causal meaning.",
+              "fix": "Replace with a simple labeled graphic, or remove the connectors and use a clear 'strengths → exaggerate' visual."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 5, Red light / 'Can't' legend",
+              "issue": "Orphaned legend icons with no corresponding diagram element.",
+              "fix": "Tie them to a specific diagram element or delete them."
+            },
+            {
+              "severity": "low",
+              "location": "Band 4, vocabulary diagram",
+              "issue": "Connectors from the four wave types to one fretboard imply a mapping that is not meaningful.",
+              "fix": "Use a single bracket or arrow into 'sounds like you'."
+            },
+            {
+              "severity": "low",
+              "location": "Band 3, section labels",
+              "issue": "The vibrato section is missing a roman numeral label (it should be IV).",
+              "fix": "Add the 'IV · VIBRATO' pill."
+            }
+          ],
+          "evidence": [
+            "diagram_refs_sheet shows only the Livestream guitar close-ups, no diagrams",
+            "Band 2: DRUM MACHINE → LOCKED arrow, DRIFTING wave above, ZONE/mind wanders/pull it back loop",
+            "Band 3: NAME GOAL→START SLOW→PERFECT→SLIGHTLY FASTER staircase with red RUSH arrow to 'sound bad… for the rest of your life'",
+            "Band 4: Section V cards with dotted lines to a dashed box containing a neck and squiggle",
+            "Band 5: Red light and 'Can't' icons floating without a link to any diagram"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 73.0,
+              "summary": "The source frames show only live-action guitar footage and contain no diagrams. I therefore scored conceptual clarity and accuracy against the transcript, not copy fidelity. Most original diagrams are legible and consistent with the transcript: the Goal→Tune→Tone flow, the groove-lock/drifting waves, the slow-staircase versus rush arrow, the vibrato wrist pivot and the bend landing on pitch. A few diagrams are decorative or loosely supported. These are the Section V neck illustration with its dotted connectors, the Red light/\"Can't\" legend, the vocabulary connector lines, and the Zappa \"Keep your publishing\" claim.",
+              "passed_checks": [
+                "Source sheet is live-action only, so no penalty for not copying source diagrams",
+                "Goal→Tune→Tone step flow has correct arrow direction and legible labels",
+                "Slow-staircase vs RUSH dashed arrow correctly conveys 'play slow and perfect' and 'sound bad for life'",
+                "Drum machine locked vs drifting waveform concept matches the Zappa groove segment",
+                "Mind wanders / pull it back loop is coherent and readable",
+                "Vibrato wrist pivot and 'no mosquito jitter' concept is plausible and legible",
+                "Pentatonic box fretboard is a reasonable, non-fabricated representation"
+              ],
+              "failed_checks": [
+                "Section V diagram is abstract and decorative: dotted connectors from four Q&A boxes converge on a dashed box with a neck and squiggle, implying no clear relationship",
+                "Red light / 'Can't' legend icons are not tied to any visible diagram element",
+                "Vocabulary diagram: connector lines from four wave types to a single fretboard and 'sounds like you' are loosely mapped, and only 3 of 4 connectors reach the fretboard",
+                "Section numbering skips IV, and the vibrato section has no label",
+                "'30 min' hero stat and 'Keep your publishing' are weakly grounded in the excerpted transcript",
+                "Staircase 'sound bad…' callout arrow originates from the Start Slow step, which is slightly ambiguous"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Band 4-5, Section V illustration",
+                  "issue": "Dashed box with neck, squiggle and fan of dotted connectors from the Q&A cards is decorative, with an unclear causal meaning.",
+                  "fix": "Replace with a simple labeled graphic, or remove the connectors and use a clear 'strengths → exaggerate' visual."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 5, Red light / 'Can't' legend",
+                  "issue": "Orphaned legend icons with no corresponding diagram element.",
+                  "fix": "Tie them to a specific diagram element or delete them."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 4, vocabulary diagram",
+                  "issue": "Connectors from the four wave types to one fretboard imply a mapping that is not meaningful.",
+                  "fix": "Use a single bracket or arrow into 'sounds like you'."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 3, section labels",
+                  "issue": "The vibrato section is missing a roman numeral label (it should be IV).",
+                  "fix": "Add the 'IV · VIBRATO' pill."
+                }
+              ],
+              "evidence": [
+                "diagram_refs_sheet shows only the Livestream guitar close-ups, no diagrams",
+                "Band 2: DRUM MACHINE → LOCKED arrow, DRIFTING wave above, ZONE/mind wanders/pull it back loop",
+                "Band 3: NAME GOAL→START SLOW→PERFECT→SLIGHTLY FASTER staircase with red RUSH arrow to 'sound bad… for the rest of your life'",
+                "Band 4: Section V cards with dotted lines to a dashed box containing a neck and squiggle",
+                "Band 5: Red light and 'Can't' icons floating without a link to any diagram"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 17.68
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 17.8
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 85.0,
+          "summary": "The infographic reads as the same production team as the reference. It uses a stage-black base, rosewood-brown fretboard, gold vine inlay and a cream guitar, which match the white Ibanez with its vine inlay and the dark stage in the reference frames. The ink-workshop illustration language is consistent across all five bands. Slop tells are mild: a three-up stat row, rounded outlined cards and a few monospace labels.",
+          "passed_checks": [
+            "Palette of stage black, rosewood brown, gold and cream matches the reference frames",
+            "Dark polarity is maintained throughout, with no white-on-dark sterile boxes",
+            "Vine inlay motif and fretboard illustrations echo the Ibanez Jem vine inlay",
+            "Bold geometric display type with warm cream and gold accents is consistent",
+            "No KPI tile grids, timestamp pills or icon-badge footer cards",
+            "Hand-drawn arrows and wavy vine lines add illustrative character"
+          ],
+          "failed_checks": [
+            "Three-stat row (99%, 30 min, 31 years) approaches a KPI metric pattern",
+            "Repeated outlined rounded cards with offset shadows feel template-like",
+            "Monospace labels (STEP 1, DRIFTING, target pitch) lean toward a tech UI look",
+            "No photographic or camera texture carried over from the reference; the style is purely flat vector"
+          ],
+          "defects": [
+            {
+              "severity": "low",
+              "location": "Band 1, stat row",
+              "issue": "Three big-number columns with captions resemble a SaaS KPI strip.",
+              "fix": "Fold the numbers into the narrative or illustration, or set them as inked pull-quotes."
+            },
+            {
+              "severity": "low",
+              "location": "Bands 1-4, rounded outlined cards",
+              "issue": "The uniform white-outlined rounded boxes with drop shadows read as a template component.",
+              "fix": "Vary the card shapes and use hand-inked or rosewood-textured borders."
+            },
+            {
+              "severity": "low",
+              "location": "Monospace labels (STEP n, DRIFTING, target pitch)",
+              "issue": "The monospace type is a tech-UI tell and does not match the playful ink mood.",
+              "fix": "Replace it with the display or body typeface."
+            }
+          ],
+          "evidence": [
+            "Band 1 header: rosewood fretboard strip with a gold vine, on a black background",
+            "Band 3: the pentatonic box fretboard and the vibrato wave glyphs on rosewood",
+            "Reference sheet: a black stage, a white guitar with gold hardware and a vine inlay on a dark fretboard",
+            "Band 5: the numbered takeaways use gold numerals and thin rules, which feels editorial rather than SaaS"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 85.0,
+              "summary": "The infographic reads as the same production team as the reference. It uses a stage-black base, rosewood-brown fretboard, gold vine inlay and a cream guitar, which match the white Ibanez with its vine inlay and the dark stage in the reference frames. The ink-workshop illustration language is consistent across all five bands. Slop tells are mild: a three-up stat row, rounded outlined cards and a few monospace labels.",
+              "passed_checks": [
+                "Palette of stage black, rosewood brown, gold and cream matches the reference frames",
+                "Dark polarity is maintained throughout, with no white-on-dark sterile boxes",
+                "Vine inlay motif and fretboard illustrations echo the Ibanez Jem vine inlay",
+                "Bold geometric display type with warm cream and gold accents is consistent",
+                "No KPI tile grids, timestamp pills or icon-badge footer cards",
+                "Hand-drawn arrows and wavy vine lines add illustrative character"
+              ],
+              "failed_checks": [
+                "Three-stat row (99%, 30 min, 31 years) approaches a KPI metric pattern",
+                "Repeated outlined rounded cards with offset shadows feel template-like",
+                "Monospace labels (STEP 1, DRIFTING, target pitch) lean toward a tech UI look",
+                "No photographic or camera texture carried over from the reference; the style is purely flat vector"
+              ],
+              "defects": [
+                {
+                  "severity": "low",
+                  "location": "Band 1, stat row",
+                  "issue": "Three big-number columns with captions resemble a SaaS KPI strip.",
+                  "fix": "Fold the numbers into the narrative or illustration, or set them as inked pull-quotes."
+                },
+                {
+                  "severity": "low",
+                  "location": "Bands 1-4, rounded outlined cards",
+                  "issue": "The uniform white-outlined rounded boxes with drop shadows read as a template component.",
+                  "fix": "Vary the card shapes and use hand-inked or rosewood-textured borders."
+                },
+                {
+                  "severity": "low",
+                  "location": "Monospace labels (STEP n, DRIFTING, target pitch)",
+                  "issue": "The monospace type is a tech-UI tell and does not match the playful ink mood.",
+                  "fix": "Replace it with the display or body typeface."
+                }
+              ],
+              "evidence": [
+                "Band 1 header: rosewood fretboard strip with a gold vine, on a black background",
+                "Band 3: the pentatonic box fretboard and the vibrato wave glyphs on rosewood",
+                "Reference sheet: a black stage, a white guitar with gold hardware and a vine inlay on a dark fretboard",
+                "Band 5: the numbered takeaways use gold numerals and thin rules, which feels editorial rather than SaaS"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 13.08
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 13.2
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "medium",
+          "location": "Hero stats (p_hero): 99% / 30 min / 31 years",
+          "issue": "The numbers are not supported by the provided transcript. The transcript has Vai saying he played 7 years before understanding groove. '99%' is only attributed to focus in the artifact's own quote, and '30 min' and '31 years' do not appear.",
+          "fix": "Use figures the transcript supports, or drop the unsupported stats.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "p2 'Zappa handed Vai a drum machine to fix his locking'",
+          "issue": "The transcript says Vai carries a Pandora drum machine and played 7 years before understanding groove. Attributing the drum machine to Zappa is not evidenced in the excerpts.",
+          "fix": "Ground the claim in what Vai says about his own drum machine and about locking with a groove.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Sections 12-13 (46:20-54:45) coverage",
+          "issue": "The Q&A, ear development, working for Frank at 18, and keeping publishing are omitted, so about 9 minutes of material is missing.",
+          "fix": "Add a section on ear training and career lessons such as publishing and strengths.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 2 groove diagram, DRIFTING/LOCKED pills and drum machine arrow",
+          "issue": "The LOCKED pill sits directly on the arrowhead. DRIFTING is not clearly tied to its wave. The labels are tiny monospace text, and the dashed ring arrow is loosely attached to the 'mind wandering' node.",
+          "fix": "Separate the pills from the arrow, align each pill with its wave, enlarge the labels, and connect the ring arrow to the node.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1 stats row, '31 years'",
+          "issue": "The stat wraps to two lines while its siblings are on one line. The baselines and column heights are inconsistent, and the vertical divider rules are uneven.",
+          "fix": "Reduce the stat font size or widen the column so '31 years' stays on one line.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 4-5, Section V illustration",
+          "issue": "Dashed box with neck, squiggle and fan of dotted connectors from the Q&A cards is decorative, with an unclear causal meaning.",
+          "fix": "Replace with a simple labeled graphic, or remove the connectors and use a clear 'strengths → exaggerate' visual.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 5, Red light / 'Can't' legend",
+          "issue": "Orphaned legend icons with no corresponding diagram element.",
+          "fix": "Tie them to a specific diagram element or delete them.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "p4 and p5 bridges",
+          "issue": "Therefore/But links such as 'Therefore — being unique means setting aside other people's expectations' and 'what's the verdict?' are weakly causal.",
+          "fix": "State the concrete consequence linking vibrato to individual voice, and link uniqueness to freedom.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Band 1 step cards and Band 2 'soft/aggressive' captions",
+          "issue": "Small muted captions (e.g. 'Something new, daily', 'Fifth fret, next string') are close to the card border, with low contrast and little padding at the bottom.",
+          "fix": "Increase the caption size and brightness, and add bottom padding.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 1 bottom, guitar body illustration",
+          "issue": "The white guitar body is clipped at the left edge and crowds the step cards below it. Its fretboard also overhangs the right margin.",
+          "fix": "Contain the illustration within the margins and add spacing above the step cards.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 3 vibrato card 2, wrist diagram",
+          "issue": "A stray black line sits at the base of the wrist shape. The X mark overlaps the brown pill, and the grey 'no mosquito jitter' text is dim.",
+          "fix": "Remove the stray line, clean up the X mark, and brighten the caption.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 3 and Band 4 text sizes and margins",
+          "issue": "The quote cards at the bottom of Band 3 and the section titles in Band 4 use different left margins and wider card extents than the other sections. The right quote card pushes past the right margin.",
+          "fix": "Align every section to the same margin grid.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 4/5 legend, 'Red light' and 'Can't' labels",
+          "issue": "The legend labels are small, dim, and disconnected from the diagram.",
+          "fix": "Enlarge the labels and place them next to the relevant elements.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 4, vocabulary diagram",
+          "issue": "Connectors from the four wave types to one fretboard imply a mapping that is not meaningful.",
+          "fix": "Use a single bracket or arrow into 'sounds like you'.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Band 3, section labels",
+          "issue": "The vibrato section is missing a roman numeral label (it should be IV).",
+          "fix": "Add the 'IV · VIBRATO' pill.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Band 1, stat row",
+          "issue": "Three big-number columns with captions resemble a SaaS KPI strip.",
+          "fix": "Fold the numbers into the narrative or illustration, or set them as inked pull-quotes.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Bands 1-4, rounded outlined cards",
+          "issue": "The uniform white-outlined rounded boxes with drop shadows read as a template component.",
+          "fix": "Vary the card shapes and use hand-inked or rosewood-textured borders.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Monospace labels (STEP n, DRIFTING, target pitch)",
+          "issue": "The monospace type is a tech-UI tell and does not match the playful ink mood.",
+          "fix": "Replace it with the display or body typeface.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "infographic",
+        "images": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_5.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/infographic/band_5.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+        "visible_text": "[p_hero] Process Steve Vai: Focus, Slow Down, Play Free A livestream lesson for a world record, from first chord to personal vocabulary Point focused attention at a clear goal and practice slowly and perfectly, and a voice that is yours will emerge. 99% How much of progress Vai says comes from mental focus 30 min Practice span Vai cites in the goals segment 31 years Vai's time in the music business\n[p1] I · THE GOAL & THE TONE Pick a Guitar, Pick a Goal Vai's daily goal: play something cool he'd never heard. But goals need basics first. But clean chords mean little without time feel, so groove comes next.\n[p2] II · Groove & Focus Marry the Groove, Pull the Mind Back Groove happens inside you and shows on the outside. Zappa handed Vai a drum machine to fix his locking, and focus turns out to be mostly mental. “I don’t just listen to it… I marry it” Zappa’s drum machine fixed Vai’s groove Focus: “That’s really 99% of it” Therefore focus has to be pointed at a clear goal, practiced slowly.\n[p3] III · Slow & Perfect Play Slow and Perfect to Become a Virtuoso Name the goal, back up to a slow tempo, and let scales become flavors practiced with economy of motion. “Play slow and perfect, and make it sound good.” Too fast, and you’ll sound bad for life. But scales only matter for the story they tell\n[p4] Vibrato Changes Who You Are Chords tell stories in your head, and bends must land in tune. Control vibrato from the wrist and your riffs start to sound like you. Therefore — being unique means setting aside other people’s expectations.\n[p5] V · Be Natural, Play Free Exaggerate Your Strengths; Music Is Freedom After 31 years in the business, Vai's advice: compete with yourself, keep what's yours, lean into what's unique. Therefore: what's the verdict?\n[p_footer] The Verdict Music is real freedom. Vai's answer: nobody can tell you what to imagine, and there's no age cutoff, only your goal and attitude. He then signs off to go record a new album built on these ideas. Take these with you 1 Slow Is Fast Play slow and perfect, then get faster a little at a time. 2 Exaggerate Your Uniqueness Find the things in your playing you've never heard and amplify them. 3 No Age Cutoff Any age works if you have the goal and the attitude. Steve Vai: Focus, Slow Down, Play Free",
+        "dom_hint": {
+          "passed": true,
+          "score": 10.0,
+          "violation_count": 0,
+          "failing_ids": [],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Stage Black & Rosewood Vine — Playful Ink Workshop",
+          "style_tier": "TIER_3_MINIMAL_CAMERA",
+          "plate_count": 7
+        },
+        "warnings": []
+      },
+      "elapsed_s": 18.2,
+      "errors": []
+    },
+    "charts": {
+      "ok": true,
+      "vertical": "charts",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 68.0,
+      "visual_score": 83.0,
+      "overall_score": 75.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 70.0,
+          "summary": "Both charts fit the lesson's themes: fundamentals, a goal, slow practice, bends, vibrato, and music as freedom. But the roadmap's \"each skill rests on the one before it\" ordering is partly invented. chart_02 adds several unsupported \"Rush it\" claims, plus a vibrato row with no matching source row. No ad contamination or entity duplication.",
+          "passed_checks": [
+            "Topic matches Vai's lesson on guitar fundamentals, slow practice and expression",
+            "No sponsor/ad contamination",
+            "No entity duplication",
+            "Ending payoff (music as real freedom, own vocabulary) is reflected",
+            "Skill items in chart_01 are all grounded in the transcript"
+          ],
+          "failed_checks": [
+            "chart_02 'Rush it' column contains unsupported claims",
+            "chart_01 sequence framed as a causal ladder not stated by Vai",
+            "chart_02 manifest data rows don't match rendered content"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "chart_02 'Rush it' column (Vibrato, Goal, Outcome rows)",
+              "issue": "'Nervous finger shake', 'Vague' goal and 'Imitation' are not framed by Vai as the opposite of slow practice. Vai mentions nervous intonation only as an option, not as a result of rushing. 'Imitation' is never said. The 'from the wrist' vibrato detail is not in the transcript or the manifest rows.",
+              "fix": "Keep only contrasts the transcript supports (start slow vs. sloppy at speed). Drop or source the vibrato, goal and imitation rows."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01 takeaway / ladder structure",
+              "issue": "'Each skill rests on the one before it' is invented. The lesson order is chords, goal, slow practice, scales, bends, vibrato, but the chart omits scales and the pentatonic blues scale. The goal step (23:04) is not a technique prerequisite for bends.",
+              "fix": "Frame it as the order the lesson covers topics, not a dependency chain. Add the blues scale step."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02 manifest rows vs render",
+              "issue": "The 'No age cutoff' row (timestamp 36:39, actually ~57:51) is not shown in the render. The 'Sloppy speed' timestamp 36:39 is also questionable, since the quote is at ~25:13.",
+              "fix": "Correct the timestamps. Either render the age-cutoff point or remove it from the data."
+            }
+          ],
+          "evidence": [
+            "chart_01 renders 5 stages from Chords to Vibrato; the transcript covers chords (10:33), goal (21:04), slow practice (25:21), bends (33:43) and vibrato (36:54).",
+            "Transcript 25:13: 'if you try to play too fast... you'll sound bad' supports chart_02 'Sloppy playing at speed'.",
+            "Transcript 56:52-57:00: 'expression of your imagination, and that's free... real freedom' supports the freedom payoff.",
+            "chart_02 'Own vocabulary' ties to 40:44 'big vocabulary of riffs... unique to you', but 'Imitation' and 'from the wrist' have no transcript support."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 70.0,
+              "summary": "Both charts fit the lesson's themes: fundamentals, a goal, slow practice, bends, vibrato, and music as freedom. But the roadmap's \"each skill rests on the one before it\" ordering is partly invented. chart_02 adds several unsupported \"Rush it\" claims, plus a vibrato row with no matching source row. No ad contamination or entity duplication.",
+              "passed_checks": [
+                "Topic matches Vai's lesson on guitar fundamentals, slow practice and expression",
+                "No sponsor/ad contamination",
+                "No entity duplication",
+                "Ending payoff (music as real freedom, own vocabulary) is reflected",
+                "Skill items in chart_01 are all grounded in the transcript"
+              ],
+              "failed_checks": [
+                "chart_02 'Rush it' column contains unsupported claims",
+                "chart_01 sequence framed as a causal ladder not stated by Vai",
+                "chart_02 manifest data rows don't match rendered content"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "chart_02 'Rush it' column (Vibrato, Goal, Outcome rows)",
+                  "issue": "'Nervous finger shake', 'Vague' goal and 'Imitation' are not framed by Vai as the opposite of slow practice. Vai mentions nervous intonation only as an option, not as a result of rushing. 'Imitation' is never said. The 'from the wrist' vibrato detail is not in the transcript or the manifest rows.",
+                  "fix": "Keep only contrasts the transcript supports (start slow vs. sloppy at speed). Drop or source the vibrato, goal and imitation rows."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01 takeaway / ladder structure",
+                  "issue": "'Each skill rests on the one before it' is invented. The lesson order is chords, goal, slow practice, scales, bends, vibrato, but the chart omits scales and the pentatonic blues scale. The goal step (23:04) is not a technique prerequisite for bends.",
+                  "fix": "Frame it as the order the lesson covers topics, not a dependency chain. Add the blues scale step."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02 manifest rows vs render",
+                  "issue": "The 'No age cutoff' row (timestamp 36:39, actually ~57:51) is not shown in the render. The 'Sloppy speed' timestamp 36:39 is also questionable, since the quote is at ~25:13.",
+                  "fix": "Correct the timestamps. Either render the age-cutoff point or remove it from the data."
+                }
+              ],
+              "evidence": [
+                "chart_01 renders 5 stages from Chords to Vibrato; the transcript covers chords (10:33), goal (21:04), slow practice (25:21), bends (33:43) and vibrato (36:54).",
+                "Transcript 25:13: 'if you try to play too fast... you'll sound bad' supports chart_02 'Sloppy playing at speed'.",
+                "Transcript 56:52-57:00: 'expression of your imagination, and that's free... real freedom' supports the freedom payoff.",
+                "chart_02 'Own vocabulary' ties to 40:44 'big vocabulary of riffs... unique to you', but 'Imitation' and 'from the wrist' have no transcript support."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 11.76
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 11.9
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 86.0,
+          "summary": "Both charts are clean: no text overlaps, no clipped words, and the arrows are well formed. The remaining issues are minor legibility and layout items: dim gray body text in a few cards and the empty lower halves of the roadmap cards.",
+          "passed_checks": [
+            "No text collisions in either chart",
+            "No clipped words or card borders",
+            "Arrows in chart 1 are well-formed and aligned between cards",
+            "Strong hierarchy: bold titles, gold accents, clear columns",
+            "Chart 2 table rows are aligned and well spaced",
+            "Gold and white text is high contrast on the dark backgrounds"
+          ],
+          "failed_checks": [
+            "Muted gray body text has modest contrast on dark brown cards",
+            "Chart 1 cards have large empty lower areas"
+          ],
+          "defects": [
+            {
+              "severity": "low",
+              "location": "Chart 1, cards 1, 2 and 4 body text",
+              "issue": "The thin gray-beige body text (e.g. 'Memorize every basic chord', 'Identify with a goal') is lower contrast on dark brown than the card titles and the bright body text in cards 3 and 5.",
+              "fix": "Lighten the body text color and use a slightly heavier weight."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 1, lower halves of all cards",
+              "issue": "Cards are tall with text only in the top half, leaving large empty space.",
+              "fix": "Reduce the card heights or add supporting content."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 2, 'RUSH IT' column text and the header row",
+              "issue": "The 'Play fast too early', 'Vague' and similar cells use dim gray on dark brown, and the 'ASPECT' and 'RUSH IT' headers are muted. The dimming is probably intentional, but it lowers legibility.",
+              "fix": "Raise the text brightness a little."
+            }
+          ],
+          "evidence": [
+            "Chart 1: title, subtitle and '5 stages' do not collide with the cards.",
+            "Chart 1: the arrows between cards 1-2, 2-3, 3-4 and 4-5 are intact and centered in the gaps.",
+            "Chart 2: all row text sits inside its pill with padding, and the tagline 'Slow first. Speed comes after accuracy.' sits right-aligned in the header without touching the subtitle.",
+            "Chart 2: the 'SLOW AND PERFECT' pill header is not clipped."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 86.0,
+              "summary": "Both charts are clean: no text overlaps, no clipped words, and the arrows are well formed. The remaining issues are minor legibility and layout items: dim gray body text in a few cards and the empty lower halves of the roadmap cards.",
+              "passed_checks": [
+                "No text collisions in either chart",
+                "No clipped words or card borders",
+                "Arrows in chart 1 are well-formed and aligned between cards",
+                "Strong hierarchy: bold titles, gold accents, clear columns",
+                "Chart 2 table rows are aligned and well spaced",
+                "Gold and white text is high contrast on the dark backgrounds"
+              ],
+              "failed_checks": [
+                "Muted gray body text has modest contrast on dark brown cards",
+                "Chart 1 cards have large empty lower areas"
+              ],
+              "defects": [
+                {
+                  "severity": "low",
+                  "location": "Chart 1, cards 1, 2 and 4 body text",
+                  "issue": "The thin gray-beige body text (e.g. 'Memorize every basic chord', 'Identify with a goal') is lower contrast on dark brown than the card titles and the bright body text in cards 3 and 5.",
+                  "fix": "Lighten the body text color and use a slightly heavier weight."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 1, lower halves of all cards",
+                  "issue": "Cards are tall with text only in the top half, leaving large empty space.",
+                  "fix": "Reduce the card heights or add supporting content."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 2, 'RUSH IT' column text and the header row",
+                  "issue": "The 'Play fast too early', 'Vague' and similar cells use dim gray on dark brown, and the 'ASPECT' and 'RUSH IT' headers are muted. The dimming is probably intentional, but it lowers legibility.",
+                  "fix": "Raise the text brightness a little."
+                }
+              ],
+              "evidence": [
+                "Chart 1: title, subtitle and '5 stages' do not collide with the cards.",
+                "Chart 1: the arrows between cards 1-2, 2-3, 3-4 and 4-5 are intact and centered in the gaps.",
+                "Chart 2: all row text sits inside its pill with padding, and the tagline 'Slow first. Speed comes after accuracy.' sits right-aligned in the header without touching the subtitle.",
+                "Chart 2: the 'SLOW AND PERFECT' pill header is not clipped."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 9.66
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 9.8
+        },
+        "charts_substance": {
+          "axis": "charts_substance",
+          "label": "Charts Substance",
+          "title": "Substantive Data & Chart Validity",
+          "group": "content",
+          "score": 66.0,
+          "summary": "Both charts are substantive structured visuals (Mode B-like) rather than filler. Chart 1's five-stage ladder is grounded in timestamped transcript content. Chart 2's comparison grid has a few cells that are unsupported or invented, and some data rows are mismatched. Neither chart has numeric scale issues, but the sequencing and some comparison content are only partly grounded in the video.",
+          "passed_checks": [
+            "Not trivial or discourse-filler charts; they cover lesson content",
+            "No scientific-notation or unit formatting errors",
+            "Chart types (process ladder, comparison grid) suit the content",
+            "Chart 1 stages map to real timestamped transcript statements (chords, goal, slow practice, bends, half-fret stretch)",
+            "Chart 2 'Start slow' and 'Slow and perfect' cells match the transcript quotes at 23:13 and 25:21"
+          ],
+          "failed_checks": [
+            "Chart 2 'Rush it' column is partly invented: 'Nervous finger shake' and 'Vague' have no transcript support in the excerpt",
+            "Chart 2 'from the wrist' vibrato detail is not supported by the excerpt",
+            "Chart 1 presents a 'progression' that is the video's chronological order, not a stated hierarchy; the 'each skill rests on the one before' claim is overreach",
+            "Chart 2 data rows (e.g. 'No age cutoff') do not match the rendered rows (Tempo, Result, Vibrato, Goal, Outcome)",
+            "Reference sheet frames are generic guitar close-ups with no on-screen diagram, so the visual grounding is thin"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "chart_02 Rush It column",
+              "issue": "Cells like 'Nervous finger shake', 'Vague' and 'Imitation' are fabricated or inferred contrasts not stated by Vai in the transcript.",
+              "fix": "Limit the Rush-it cells to transcript-backed claims (e.g. 'screw it up, sound bad when fast'), or label the contrasts as inferred."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_02 data_rows vs render",
+              "issue": "The manifest rows (Start slow, Sloppy speed, No age cutoff) do not match the rendered grid rows, which weakens traceability.",
+              "fix": "Align the manifest rows with the rendered rows and attach timestamps to each."
+            },
+            {
+              "severity": "low",
+              "location": "chart_01 takeaway",
+              "issue": "The claim that each skill depends on the previous one, and the stage order, are inferred from video chronology (stage 2 at 23:04 comes after vibrato-related content at 36:39 in the data rows).",
+              "fix": "Retitle as 'Topics in lesson order' or cite Vai's explicit sequencing."
+            }
+          ],
+          "evidence": [
+            "chart_01: 5 stage cards with text matching data_rows display_text; the transcript supports chords (10:58), goal (21:04), slow (25:21), half-fret bends (33:43)",
+            "chart_02: grid of Tempo/Result/Vibrato/Goal/Outcome with Rush it vs Slow and perfect; 'Always back up and start slow' matches 23:13",
+            "Reference sheet shows only guitar-hand frames, with no diagrams to ground the structure"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "Both charts are substantive structured visuals (Mode B-like) rather than filler. Chart 1's five-stage ladder is grounded in timestamped transcript content. Chart 2's comparison grid has a few cells that are unsupported or invented, and some data rows are mismatched. Neither chart has numeric scale issues, but the sequencing and some comparison content are only partly grounded in the video.",
+              "passed_checks": [
+                "Not trivial or discourse-filler charts; they cover lesson content",
+                "No scientific-notation or unit formatting errors",
+                "Chart types (process ladder, comparison grid) suit the content",
+                "Chart 1 stages map to real timestamped transcript statements (chords, goal, slow practice, bends, half-fret stretch)",
+                "Chart 2 'Start slow' and 'Slow and perfect' cells match the transcript quotes at 23:13 and 25:21"
+              ],
+              "failed_checks": [
+                "Chart 2 'Rush it' column is partly invented: 'Nervous finger shake' and 'Vague' have no transcript support in the excerpt",
+                "Chart 2 'from the wrist' vibrato detail is not supported by the excerpt",
+                "Chart 1 presents a 'progression' that is the video's chronological order, not a stated hierarchy; the 'each skill rests on the one before' claim is overreach",
+                "Chart 2 data rows (e.g. 'No age cutoff') do not match the rendered rows (Tempo, Result, Vibrato, Goal, Outcome)",
+                "Reference sheet frames are generic guitar close-ups with no on-screen diagram, so the visual grounding is thin"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "chart_02 Rush It column",
+                  "issue": "Cells like 'Nervous finger shake', 'Vague' and 'Imitation' are fabricated or inferred contrasts not stated by Vai in the transcript.",
+                  "fix": "Limit the Rush-it cells to transcript-backed claims (e.g. 'screw it up, sound bad when fast'), or label the contrasts as inferred."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_02 data_rows vs render",
+                  "issue": "The manifest rows (Start slow, Sloppy speed, No age cutoff) do not match the rendered grid rows, which weakens traceability.",
+                  "fix": "Align the manifest rows with the rendered rows and attach timestamps to each."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_01 takeaway",
+                  "issue": "The claim that each skill depends on the previous one, and the stage order, are inferred from video chronology (stage 2 at 23:04 comes after vibrato-related content at 36:39 in the data rows).",
+                  "fix": "Retitle as 'Topics in lesson order' or cite Vai's explicit sequencing."
+                }
+              ],
+              "evidence": [
+                "chart_01: 5 stage cards with text matching data_rows display_text; the transcript supports chords (10:58), goal (21:04), slow (25:21), half-fret bends (33:43)",
+                "chart_02: grid of Tempo/Result/Vibrato/Goal/Outcome with Rush it vs Slow and perfect; 'Always back up and start slow' matches 23:13",
+                "Reference sheet shows only guitar-hand frames, with no diagrams to ground the structure"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 12.59
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 12.74
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 80.0,
+          "summary": "The charts use a black background with warm brown and gold accents. This fits the dark studio footage, the gold hardware on the guitar and the rosewood fretboard. The look is cohesive and mostly free of SaaS slop. The style reference is photographic, so the charts only match it in palette and polarity, not in texture or illustration language. Rounded cards and pills lean slightly toward UI-template styling.",
+          "passed_checks": [
+            "Dark polarity matches the black studio footage",
+            "Warm gold and brown palette echoes the guitar's gold hardware and rosewood fretboard",
+            "No KPI tile grids, monospace timestamp pills or icon-badge footer cards",
+            "Bold, warm editorial typography with a consistent two-chart system",
+            "Gold highlight used sparingly for emphasis"
+          ],
+          "failed_checks": [
+            "No photographic texture, grain or illustrative language carried over from the reference",
+            "Rounded-card and pill UI language feels somewhat template-like",
+            "The white-bordered rounded outer frame on chart_01 is a generic UI tell",
+            "The '5 stages' big-number callout is a mild dashboard-style stat"
+          ],
+          "defects": [
+            {
+              "severity": "low",
+              "location": "chart_01 big '5 stages' callout",
+              "issue": "A hero-number stat treatment reads as a dashboard tell.",
+              "fix": "Replace it with an editorial headline or drop it."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02 'SLOW AND PERFECT' pill and rounded row cards",
+              "issue": "The pill and rounded cards look like generic UI and have no texture linking them to the footage.",
+              "fix": "Use flatter editorial rules and add subtle grain or wood-tone texture."
+            },
+            {
+              "severity": "low",
+              "location": "Both charts, outer frame",
+              "issue": "The rounded outer frame (white-bordered on chart_01) is a generic UI tell.",
+              "fix": "Use a full-bleed dark canvas with no visible frame."
+            }
+          ],
+          "evidence": [
+            "chart_01: black canvas, brown step cards, gold highlighted card and gold arrows",
+            "chart_02: dark rows with brown and gold outlined answer pills, uppercase tracked headers",
+            "style_ref_sheet: black studio, white Ibanez guitar with gold hardware, rosewood fretboard"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The charts use a black background with warm brown and gold accents. This fits the dark studio footage, the gold hardware on the guitar and the rosewood fretboard. The look is cohesive and mostly free of SaaS slop. The style reference is photographic, so the charts only match it in palette and polarity, not in texture or illustration language. Rounded cards and pills lean slightly toward UI-template styling.",
+              "passed_checks": [
+                "Dark polarity matches the black studio footage",
+                "Warm gold and brown palette echoes the guitar's gold hardware and rosewood fretboard",
+                "No KPI tile grids, monospace timestamp pills or icon-badge footer cards",
+                "Bold, warm editorial typography with a consistent two-chart system",
+                "Gold highlight used sparingly for emphasis"
+              ],
+              "failed_checks": [
+                "No photographic texture, grain or illustrative language carried over from the reference",
+                "Rounded-card and pill UI language feels somewhat template-like",
+                "The white-bordered rounded outer frame on chart_01 is a generic UI tell",
+                "The '5 stages' big-number callout is a mild dashboard-style stat"
+              ],
+              "defects": [
+                {
+                  "severity": "low",
+                  "location": "chart_01 big '5 stages' callout",
+                  "issue": "A hero-number stat treatment reads as a dashboard tell.",
+                  "fix": "Replace it with an editorial headline or drop it."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02 'SLOW AND PERFECT' pill and rounded row cards",
+                  "issue": "The pill and rounded cards look like generic UI and have no texture linking them to the footage.",
+                  "fix": "Use flatter editorial rules and add subtle grain or wood-tone texture."
+                },
+                {
+                  "severity": "low",
+                  "location": "Both charts, outer frame",
+                  "issue": "The rounded outer frame (white-bordered on chart_01) is a generic UI tell.",
+                  "fix": "Use a full-bleed dark canvas with no visible frame."
+                }
+              ],
+              "evidence": [
+                "chart_01: black canvas, brown step cards, gold highlighted card and gold arrows",
+                "chart_02: dark rows with brown and gold outlined answer pills, uppercase tracked headers",
+                "style_ref_sheet: black studio, white Ibanez guitar with gold hardware, rosewood fretboard"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 10.9
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 11.05
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "medium",
+          "location": "chart_02 'Rush it' column (Vibrato, Goal, Outcome rows)",
+          "issue": "'Nervous finger shake', 'Vague' goal and 'Imitation' are not framed by Vai as the opposite of slow practice. Vai mentions nervous intonation only as an option, not as a result of rushing. 'Imitation' is never said. The 'from the wrist' vibrato detail is not in the transcript or the manifest rows.",
+          "fix": "Keep only contrasts the transcript supports (start slow vs. sloppy at speed). Drop or source the vibrato, goal and imitation rows.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01 takeaway / ladder structure",
+          "issue": "'Each skill rests on the one before it' is invented. The lesson order is chords, goal, slow practice, scales, bends, vibrato, but the chart omits scales and the pentatonic blues scale. The goal step (23:04) is not a technique prerequisite for bends.",
+          "fix": "Frame it as the order the lesson covers topics, not a dependency chain. Add the blues scale step.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_02 Rush It column",
+          "issue": "Cells like 'Nervous finger shake', 'Vague' and 'Imitation' are fabricated or inferred contrasts not stated by Vai in the transcript.",
+          "fix": "Limit the Rush-it cells to transcript-backed claims (e.g. 'screw it up, sound bad when fast'), or label the contrasts as inferred.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_02 data_rows vs render",
+          "issue": "The manifest rows (Start slow, Sloppy speed, No age cutoff) do not match the rendered grid rows, which weakens traceability.",
+          "fix": "Align the manifest rows with the rendered rows and attach timestamps to each.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02 manifest rows vs render",
+          "issue": "The 'No age cutoff' row (timestamp 36:39, actually ~57:51) is not shown in the render. The 'Sloppy speed' timestamp 36:39 is also questionable, since the quote is at ~25:13.",
+          "fix": "Correct the timestamps. Either render the age-cutoff point or remove it from the data.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 1, cards 1, 2 and 4 body text",
+          "issue": "The thin gray-beige body text (e.g. 'Memorize every basic chord', 'Identify with a goal') is lower contrast on dark brown than the card titles and the bright body text in cards 3 and 5.",
+          "fix": "Lighten the body text color and use a slightly heavier weight.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 1, lower halves of all cards",
+          "issue": "Cards are tall with text only in the top half, leaving large empty space.",
+          "fix": "Reduce the card heights or add supporting content.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 2, 'RUSH IT' column text and the header row",
+          "issue": "The 'Play fast too early', 'Vague' and similar cells use dim gray on dark brown, and the 'ASPECT' and 'RUSH IT' headers are muted. The dimming is probably intentional, but it lowers legibility.",
+          "fix": "Raise the text brightness a little.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01 takeaway",
+          "issue": "The claim that each skill depends on the previous one, and the stage order, are inferred from video chronology (stage 2 at 23:04 comes after vibrato-related content at 36:39 in the data rows).",
+          "fix": "Retitle as 'Topics in lesson order' or cite Vai's explicit sequencing.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01 big '5 stages' callout",
+          "issue": "A hero-number stat treatment reads as a dashboard tell.",
+          "fix": "Replace it with an editorial headline or drop it.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02 'SLOW AND PERFECT' pill and rounded row cards",
+          "issue": "The pill and rounded cards look like generic UI and have no texture linking them to the footage.",
+          "fix": "Use flatter editorial rules and add subtle grain or wood-tone texture.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Both charts, outer frame",
+          "issue": "The rounded outer frame (white-bordered on chart_01) is a generic UI tell.",
+          "fix": "Use a full-bleed dark canvas with no visible frame.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "charts",
+        "images": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_02.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_02.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_02.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_224251_455579e596ce/eval_visuals/charts/chart_02.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_224251_455579e596ce/session/diagram_refs_sheet.jpg",
+        "visible_text": "[chart_01 | html_svg/process_ladder] Skill Progression Roadmap — Each skill rests on the one before it. Together they lead to a personal vocabulary, and Vai ends by calling music real freedom for the imagination. | rows=[{\"label\": \"1 Chords\", \"value\": 1.0, \"unit\": \"\", \"display_text\": \"Memorize every basic chord\", \"timestamp\": \"07:41\"}, {\"label\": \"2 Goal\", \"value\": 2.0, \"unit\": \"\", \"display_text\": \"Identify with a goal\", \"timestamp\": \"23:04\"}, {\"label\": \"3 Slow practice\", \"value\": 3.0, \"unit\": \"\", \"display_text\": \"Play slow and perfect\", \"timestamp\": \"26:02\"}, {\"label\": \"4 Bends\", \"value\": 4.0, \"unit\": \"\", \"display_text\": \"Stretching a half fret, with accurate intonation\", \"timestamp\": \"33:24\"}, {\"label\": \"5 Vibrato\", \"value\": 5.0, \"unit\": \"\", \"display_text\": \"The most expressional aspect\", \"timestamp\": \"36:39\"}]\n[chart_02 | html_svg/comparison_grid] Fast vs. Slow Practice — Slow, accurate practice builds control and speed. It leaves each player free to find their own voice, which is the freedom Vai describes at the end. | rows=[{\"label\": \"Start slow\", \"value\": 1.0, \"unit\": \"\", \"display_text\": \"Always back up and start slow\", \"timestamp\": \"23:04\"}, {\"label\": \"Slow and perfect\", \"value\": 2.0, \"unit\": \"\", \"display_text\": \"Play slow and perfect, and make it sound good\", \"timestamp\": \"26:02\"}, {\"label\": \"Sloppy speed\", \"value\": 3.0, \"unit\": \"\", \"display_text\": \"Sloppy practice sounds sloppy when fast\", \"timestamp\": \"36:39\"}, {\"label\": \"No age cutoff\", \"value\": 4.0, \"unit\": \"\", \"display_text\": \"You can play anything your imagination can come up with, given the attitude\", \"timestamp\": \"36:39\"}]",
+        "dom_hint": null,
+        "manifest_summary": {
+          "tier": "T2",
+          "chart_strategy": "VISUAL_MATRICES_AND_STRUCTURES",
+          "data_policy": "standard",
+          "honest_notice": null,
+          "chart_count": 2,
+          "charts": [
+            {
+              "chart_id": "chart_01",
+              "title": "Skill Progression Roadmap",
+              "subtitle": "The order in which the lesson builds each skill",
+              "takeaway": "Each skill rests on the one before it. Together they lead to a personal vocabulary, and Vai ends by calling music real freedom for the imagination.",
+              "chart_kind": "process_ladder",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "1 Chords",
+                  "value": 1.0,
+                  "unit": "",
+                  "display_text": "Memorize every basic chord",
+                  "timestamp": "07:41"
+                },
+                {
+                  "label": "2 Goal",
+                  "value": 2.0,
+                  "unit": "",
+                  "display_text": "Identify with a goal",
+                  "timestamp": "23:04"
+                },
+                {
+                  "label": "3 Slow practice",
+                  "value": 3.0,
+                  "unit": "",
+                  "display_text": "Play slow and perfect",
+                  "timestamp": "26:02"
+                },
+                {
+                  "label": "4 Bends",
+                  "value": 4.0,
+                  "unit": "",
+                  "display_text": "Stretching a half fret, with accurate intonation",
+                  "timestamp": "33:24"
+                },
+                {
+                  "label": "5 Vibrato",
+                  "value": 5.0,
+                  "unit": "",
+                  "display_text": "The most expressional aspect",
+                  "timestamp": "36:39"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_02",
+              "title": "Fast vs. Slow Practice",
+              "subtitle": "Vai's contrast between rushing and slow, accurate practice",
+              "takeaway": "Slow, accurate practice builds control and speed. It leaves each player free to find their own voice, which is the freedom Vai describes at the end.",
+              "chart_kind": "comparison_grid",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Start slow",
+                  "value": 1.0,
+                  "unit": "",
+                  "display_text": "Always back up and start slow",
+                  "timestamp": "23:04"
+                },
+                {
+                  "label": "Slow and perfect",
+                  "value": 2.0,
+                  "unit": "",
+                  "display_text": "Play slow and perfect, and make it sound good",
+                  "timestamp": "26:02"
+                },
+                {
+                  "label": "Sloppy speed",
+                  "value": 3.0,
+                  "unit": "",
+                  "display_text": "Sloppy practice sounds sloppy when fast",
+                  "timestamp": "36:39"
+                },
+                {
+                  "label": "No age cutoff",
+                  "value": 4.0,
+                  "unit": "",
+                  "display_text": "You can play anything your imagination can come up with, given the attitude",
+                  "timestamp": "36:39"
+                }
+              ]
+            }
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 12.81,
+      "errors": []
+    }
+  }
+}

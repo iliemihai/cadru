@@ -1,0 +1,2594 @@
+{
+  "ok": true,
+  "status": "ok",
+  "tier": "T2",
+  "mode": "VISUAL_MATRICES_AND_STRUCTURES",
+  "slug": "8a86e049_relativity_is_so_much_weir",
+  "title": "Relativity Test: From Ticking Atoms to a Mountain Clock Comparison",
+  "summary": "Three structures: the cesium-to-ytterbium jump in ticking rate, the comb step that makes optical frequencies countable, and the precision ladder toward a 10 ppm test of relativity.",
+  "narrative_arc": "Better clock (ytterbium optical) -> countable signal (frequency comb) -> sharper test of Einstein (100 ppm to 10 ppm).",
+  "story_acts": [
+    "01 · THE CLOCK",
+    "02 · THE COUNT",
+    "03 · THE PAYOFF"
+  ],
+  "spec_hash": "2c9c6e147c11f093e9ff153d6ed1d9bce2e40ec0d24218ad3b019305cfedf393",
+  "kit_hash": "e723aaea0d1d9a9dc9cb81ee7911d3ccd674bfa8c51d9320e4cf0f983b5d9a4a",
+  "style_kit_used": true,
+  "archetype_id": "paper-diorama",
+  "data_policy": "standard",
+  "theme_family": "paper-diorama",
+  "style_tokens": {
+    "bg_canvas": "#f2e4df",
+    "surface": "#fcf4f1",
+    "surface_alt": "#f0e0d9",
+    "dark_panel": "#293363",
+    "ink_surface": "#241e1c",
+    "ink_muted": "#594e46",
+    "ink_dark": "#f7f3ec",
+    "line": "#d1c3bd",
+    "accent": "#9c4436",
+    "accent_fill": "#9c4436",
+    "metric_surface": "#9c4436",
+    "brand_mode": "VIDEO_ENHANCED",
+    "warm": "#6b5a5d",
+    "cool": "#7c3226",
+    "chart_grid": "#ded1cc",
+    "pos_green": "#0e6b4a",
+    "neg_red": "#a3281d",
+    "chart_categorical": [
+      "#9c4436",
+      "#7c3226",
+      "#6b5a5d",
+      "#475a7a",
+      "#a68100",
+      "#3d91b5"
+    ]
+  },
+  "fonts": {
+    "display": "Source Serif 4",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "dropped_fact_ids": [],
+  "key_figures": [
+    {
+      "fact_id": "F001",
+      "entity": "one observatory",
+      "period": "",
+      "display_text": "4,000 m",
+      "value": 4000.0,
+      "unit": "m",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 5.6,
+        "timecode": "00:06",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Scientists have put one atomic clock down in Boulder, Colorado, and one up in this observatory 4,000 meters above sea level, and they're gonna try and measure the difference in time dilation, accordin",
+        "speaker": null,
+        "label": "🎙 Spoken 00:06"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 5.6,
+          "quote": "Scientists have put one atomic clock down in Boulder, Colorado, and one up in this observatory 4,000 meters above sea level, and they're gonna try and measure the difference in time dilation, accordin",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F002",
+      "entity": "Mountain",
+      "period": "",
+      "display_text": "2.7 km",
+      "value": 2.7,
+      "unit": "km",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 67.8,
+        "timecode": "01:08",
+        "shot_id": "C01F2",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.5166,
+          0.5534,
+          0.1808,
+          0.1037
+        ],
+        "thumb": "thumbs/C01F2.jpg",
+        "quote": "Put one clock in Boulder and another 2.7 kilometers higher, and the mountain clock should gain about 25 billionths of a second every day. This effect of general relativity and time dilation has been p",
+        "label": "▤ Source slide 01:08"
+      },
+      "secondary_jump": {
+        "source": "spoken",
+        "t_s": 60.1,
+        "timecode": "01:00",
+        "quote": "Put one clock in Boulder and another 2.7 kilometers higher, and the mountain clock should gain about 25 billionths of a second every day. This effect of general relativity and time dilation has been p",
+        "speaker": null,
+        "label": "🎙 01:00"
+      },
+      "anchors": {
+        "visual": {
+          "t_s": 67.8,
+          "shot_id": "C01F2",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.5166,
+            0.5534,
+            0.1808,
+            0.1037
+          ],
+          "thumb": "thumbs/C01F2.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": {
+          "t_s": 60.1,
+          "quote": "Put one clock in Boulder and another 2.7 kilometers higher, and the mountain clock should gain about 25 billionths of a second every day. This effect of general relativity and time dilation has been p",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F003",
+      "entity": "connect clocks",
+      "period": "",
+      "display_text": "400 km",
+      "value": 400.0,
+      "unit": "km",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 203.8,
+        "timecode": "03:24",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "They even connect to clocks that are 400 kilometers off the Earth's surface on the International Space Station through this little dome.",
+        "speaker": null,
+        "label": "🎙 Spoken 03:24"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 203.8,
+          "quote": "They even connect to clocks that are 400 kilometers off the Earth's surface on the International Space Station through this little dome.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F004",
+      "entity": "error",
+      "period": "",
+      "display_text": "1%",
+      "value": 1.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "lower_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 211.4,
+        "timecode": "03:31",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Now, you might think that an atomic clock runs on radioactivity, because after all, we use radioactive decay in the half life of elements to date things that happened billions of years ago, and we can",
+        "speaker": null,
+        "label": "🎙 Spoken 03:31"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 211.4,
+          "quote": "Now, you might think that an atomic clock runs on radioactivity, because after all, we use radioactive decay in the half life of elements to date things that happened billions of years ago, and we can",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F005",
+      "entity": "Count",
+      "period": "",
+      "display_text": "9.19 billion",
+      "value": 9192000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 304.2,
+        "timecode": "05:04",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Count to 9,192 million, 631,770.",
+        "speaker": null,
+        "label": "🎙 Spoken 05:04"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 304.2,
+          "quote": "Count to 9,192 million, 631,770.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F006",
+      "entity": "you've counted exactly",
+      "period": "",
+      "display_text": "1 s",
+      "value": 1.0,
+      "unit": "s",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 308.8,
+        "timecode": "05:09",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "And after you've counted that high, you've counted exactly one second.",
+        "speaker": null,
+        "label": "🎙 Spoken 05:09"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 308.8,
+          "quote": "And after you've counted that high, you've counted exactly one second.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F007",
+      "entity": "past detector official definition",
+      "period": "",
+      "display_text": "1 s",
+      "value": 1.0,
+      "unit": "s",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 322.0,
+        "timecode": "05:22",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Now, since 1967, the time it takes for this exact number of cesium 133 oscillations to get past your detector has been the official definition of one second. Keeping clocks synchronized with each othe",
+        "speaker": null,
+        "label": "🎙 Spoken 05:22"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 322.0,
+          "quote": "Now, since 1967, the time it takes for this exact number of cesium 133 oscillations to get past your detector has been the official definition of one second. Keeping clocks synchronized with each othe",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F008",
+      "entity": "37",
+      "period": "24",
+      "display_text": "42",
+      "value": 42.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.5969,
+          0.4083,
+          0.0211,
+          0.025
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.5969,
+            0.4083,
+            0.0211,
+            0.025
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F009",
+      "entity": "37",
+      "period": "",
+      "display_text": "43",
+      "value": 43.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7078,
+          0.4097,
+          0.0211,
+          0.025
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7078,
+            0.4097,
+            0.0211,
+            0.025
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F010",
+      "entity": "",
+      "period": "",
+      "display_text": "72",
+      "value": 72.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.3758,
+          0.6028,
+          0.0195,
+          0.0264
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.3758,
+            0.6028,
+            0.0195,
+            0.0264
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F011",
+      "entity": "",
+      "period": "23",
+      "display_text": "73",
+      "value": 73.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.4852,
+          0.6042,
+          0.0203,
+          0.0264
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.4852,
+            0.6042,
+            0.0203,
+            0.0264
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F012",
+      "entity": "",
+      "period": "24",
+      "display_text": "74",
+      "value": 74.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.5969,
+          0.6056,
+          0.0203,
+          0.0264
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.5969,
+            0.6056,
+            0.0203,
+            0.0264
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F013",
+      "entity": "",
+      "period": "26",
+      "display_text": "76",
+      "value": 76.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.8203,
+          0.6083,
+          0.0203,
+          0.0264
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.8203,
+            0.6083,
+            0.0203,
+            0.0264
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F014",
+      "entity": "",
+      "period": "27",
+      "display_text": "77",
+      "value": 77.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 359.2,
+        "timecode": "05:59",
+        "shot_id": "S091",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.932,
+          0.6097,
+          0.0211,
+          0.025
+        ],
+        "thumb": "thumbs/S091.jpg",
+        "quote": "",
+        "label": "⊞ Source table 05:59"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 359.2,
+          "shot_id": "S091",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.932,
+            0.6097,
+            0.0211,
+            0.025
+          ],
+          "thumb": "thumbs/S091.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F015",
+      "entity": "",
+      "period": "42",
+      "display_text": "74",
+      "value": 74.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 372.9,
+        "timecode": "06:13",
+        "shot_id": "S094",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.3453,
+          0.5389,
+          0.0102,
+          0.0125
+        ],
+        "thumb": "thumbs/S094.jpg",
+        "quote": "",
+        "label": "⊞ Source table 06:13"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 372.9,
+          "shot_id": "S094",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.3453,
+            0.5389,
+            0.0102,
+            0.0125
+          ],
+          "thumb": "thumbs/S094.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F016",
+      "entity": "",
+      "period": "",
+      "display_text": "76",
+      "value": 76.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 372.9,
+        "timecode": "06:13",
+        "shot_id": "S094",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.457,
+          0.5361,
+          0.0102,
+          0.0139
+        ],
+        "thumb": "thumbs/S094.jpg",
+        "quote": "",
+        "label": "⊞ Source table 06:13"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 372.9,
+          "shot_id": "S094",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.457,
+            0.5361,
+            0.0102,
+            0.0139
+          ],
+          "thumb": "thumbs/S094.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F017",
+      "entity": "",
+      "period": "",
+      "display_text": "83",
+      "value": 83.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 372.9,
+        "timecode": "06:13",
+        "shot_id": "S094",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.8516,
+          0.5306,
+          0.0102,
+          0.0139
+        ],
+        "thumb": "thumbs/S094.jpg",
+        "quote": "",
+        "label": "⊞ Source table 06:13"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 372.9,
+          "shot_id": "S094",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.8516,
+            0.5306,
+            0.0102,
+            0.0139
+          ],
+          "thumb": "thumbs/S094.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F018",
+      "entity": "best cesium atomic clocks",
+      "period": "",
+      "display_text": "50 billion",
+      "value": 50000000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 397.2,
+        "timecode": "06:37",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Now, the best cesium atomic clocks are over 50 billion times more accurate than the quartz crystal in your wristwatch.",
+        "speaker": null,
+        "label": "🎙 Spoken 06:37"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 397.2,
+          "quote": "Now, the best cesium atomic clocks are over 50 billion times more accurate than the quartz crystal in your wristwatch.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F019",
+      "entity": "course maybe tens millions",
+      "period": "",
+      "display_text": "100 million years",
+      "value": 100000000.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 427.9,
+        "timecode": "07:08",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "So, over the course of maybe tens of millions or 100 million years, it would only lose a order a second.",
+        "speaker": null,
+        "label": "🎙 Spoken 07:08"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 427.9,
+          "quote": "So, over the course of maybe tens of millions or 100 million years, it would only lose a order a second.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F020",
+      "entity": "equates",
+      "period": "",
+      "display_text": "518 trillion",
+      "value": 518000000000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 476.5,
+        "timecode": "07:56",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "This equates to 518 trillion oscillations every second, and that allows for accuracies of one part intent to the power of 18.",
+        "speaker": null,
+        "label": "🎙 Spoken 07:56"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 476.5,
+          "quote": "This equates to 518 trillion oscillations every second, and that allows for accuracies of one part intent to the power of 18.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F021",
+      "entity": "atoms traveling around",
+      "period": "",
+      "display_text": "300 m/s",
+      "value": 300.0,
+      "unit": "m/s",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 530.8,
+        "timecode": "08:51",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "But now these atoms are traveling at around 300 meters per second, which causes a different problem.",
+        "speaker": null,
+        "label": "🎙 Spoken 08:51"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 530.8,
+          "quote": "But now these atoms are traveling at around 300 meters per second, which causes a different problem.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F022",
+      "entity": "O",
+      "period": "",
+      "display_text": "297,000",
+      "value": 297000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 574.4,
+        "timecode": "09:34",
+        "shot_id": "S146",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.8484,
+          0.8986,
+          0.0891,
+          0.0528
+        ],
+        "thumb": "thumbs/S146.jpg",
+        "quote": "",
+        "label": "▤ Source slide 09:34"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 574.4,
+          "shot_id": "S146",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.8484,
+            0.8986,
+            0.0891,
+            0.0528
+          ],
+          "thumb": "thumbs/S146.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F023",
+      "entity": "Oven",
+      "period": "",
+      "display_text": "0.045 s",
+      "value": 0.045,
+      "unit": "s",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 581.5,
+        "timecode": "09:42",
+        "shot_id": "C02F4",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.0514,
+          0.8838,
+          0.2254,
+          0.0686
+        ],
+        "thumb": "thumbs/C02F4.jpg",
+        "quote": "",
+        "label": "▤ Source slide 09:42"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 581.5,
+          "shot_id": "C02F4",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.0514,
+            0.8838,
+            0.2254,
+            0.0686
+          ],
+          "thumb": "thumbs/C02F4.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F024",
+      "entity": "Oven",
+      "period": "",
+      "display_text": "137,000",
+      "value": 137000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 581.5,
+        "timecode": "09:42",
+        "shot_id": "C02F4",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.8484,
+          0.8944,
+          0.0906,
+          0.0611
+        ],
+        "thumb": "thumbs/C02F4.jpg",
+        "quote": "",
+        "label": "▤ Source slide 09:42"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 581.5,
+          "shot_id": "C02F4",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.8484,
+            0.8944,
+            0.0906,
+            0.0611
+          ],
+          "thumb": "thumbs/C02F4.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F025",
+      "entity": "across",
+      "period": "",
+      "display_text": "300 nm",
+      "value": 300.0,
+      "unit": "nm",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 765.5,
+        "timecode": "12:46",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Now, the atoms are trapped in antinodes, just 300 nanometers across, and their movement is so limited that it no longer impacts the measurement, and at last, the clock's frequency can be read out.",
+        "speaker": null,
+        "label": "🎙 Spoken 12:46"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 765.5,
+          "quote": "Now, the atoms are trapped in antinodes, just 300 nanometers across, and their movement is so limited that it no longer impacts the measurement, and at last, the clock's frequency can be read out.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F026",
+      "entity": "them",
+      "period": "",
+      "display_text": "518 trillion",
+      "value": 518000000000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 801.5,
+        "timecode": "13:22",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Count its oscillations, about 518 trillion of them, and that's a second.",
+        "speaker": null,
+        "label": "🎙 Spoken 13:22"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 801.5,
+          "quote": "Count its oscillations, about 518 trillion of them, and that's a second.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F027",
+      "entity": "means climbing",
+      "period": "",
+      "display_text": "4,326 m",
+      "value": 4326.0,
+      "unit": "m",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 827.2,
+        "timecode": "13:47",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "To measure the effect of gravity on time, the clock needs to run at different elevations, and that means climbing to 4,326 meters above sea level to the top of Mount Blue Sky. Oh, is that the observat",
+        "speaker": null,
+        "label": "🎙 Spoken 13:47"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 827.2,
+          "quote": "To measure the effect of gravity on time, the clock needs to run at different elevations, and that means climbing to 4,326 meters above sea level to the top of Mount Blue Sky. Oh, is that the observat",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F028",
+      "entity": "",
+      "period": "",
+      "display_text": "14,000 ft",
+      "value": 14000.0,
+      "unit": "ft",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 871.3,
+        "timecode": "14:31",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Well, they were at 14,000 feet. We're stranded out here in the desert.",
+        "speaker": null,
+        "label": "🎙 Spoken 14:31"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 871.3,
+          "quote": "Well, they were at 14,000 feet. We're stranded out here in the desert.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F029",
+      "entity": "clock",
+      "period": "",
+      "display_text": "60 s",
+      "value": 60.0,
+      "unit": "s",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 878.5,
+        "timecode": "14:38",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Got 60 seconds on the clock?",
+        "speaker": null,
+        "label": "🎙 Spoken 14:38"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 878.5,
+          "quote": "Got 60 seconds on the clock?",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F030",
+      "entity": "It's",
+      "period": "",
+      "display_text": "10 cm",
+      "value": 10.0,
+      "unit": "cm",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1055.0,
+        "timecode": "17:35",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "It's about 10 centimeters going out the door.",
+        "speaker": null,
+        "label": "🎙 Spoken 17:35"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1055.0,
+          "quote": "It's about 10 centimeters going out the door.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F031",
+      "entity": "",
+      "period": "",
+      "display_text": "80 km",
+      "value": 80.0,
+      "unit": "km",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1063.6,
+        "timecode": "17:44",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "It is about 80 kilometers.",
+        "speaker": null,
+        "label": "🎙 Spoken 17:44"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1063.6,
+          "quote": "It is about 80 kilometers.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F032",
+      "entity": "it's moving",
+      "period": "",
+      "display_text": "600 Hz",
+      "value": 600.0,
+      "unit": "Hz",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1307.0,
+        "timecode": "21:47",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "So it's moving at about 600 hertz, so 600 times a second, is the rate that it can move?",
+        "speaker": null,
+        "label": "🎙 Spoken 21:47"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1307.0,
+          "quote": "So it's moving at about 600 hertz, so 600 times a second, is the rate that it can move?",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F033",
+      "entity": "each other",
+      "period": "",
+      "display_text": "5 MHz",
+      "value": 5.0,
+      "unit": "MHz",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1418.0,
+        "timecode": "23:38",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "At optical, there's so much extra extra bandwidth that's available, but we still need to be within, I don't know, 5 megahertz of each other.",
+        "speaker": null,
+        "label": "🎙 Spoken 23:38"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1418.0,
+          "quote": "At optical, there's so much extra extra bandwidth that's available, but we still need to be within, I don't know, 5 megahertz of each other.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F034",
+      "entity": "match within few parts",
+      "period": "",
+      "display_text": "100 million",
+      "value": 100000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1439.9,
+        "timecode": "24:00",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "But these lasers have to match within a few parts in 100 million.",
+        "speaker": null,
+        "label": "🎙 Spoken 24:00"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1439.9,
+          "quote": "But these lasers have to match within a few parts in 100 million.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F035",
+      "entity": "oscillations coming through",
+      "period": "",
+      "display_text": "518 trillion",
+      "value": 518000000000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1509.2,
+        "timecode": "25:09",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "But there's one final problem, and that's because even if the link is established successfully, there are still 518 trillion oscillations coming through those electronic every second.",
+        "speaker": null,
+        "label": "🎙 Spoken 25:09"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1509.2,
+          "quote": "But there's one final problem, and that's because even if the link is established successfully, there are still 518 trillion oscillations coming through those electronic every second.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F036",
+      "entity": "times second",
+      "period": "",
+      "display_text": "10 billion",
+      "value": 10000000000.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1528.9,
+        "timecode": "25:29",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Even some of the fastest transistors can only switch on and off, about 10 billion times a second, and that's still 50,000 times too slow.",
+        "speaker": null,
+        "label": "🎙 Spoken 25:29"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1528.9,
+          "quote": "Even some of the fastest transistors can only switch on and off, about 10 billion times a second, and that's still 50,000 times too slow.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F037",
+      "entity": "they're both",
+      "period": "",
+      "display_text": "440 Hz",
+      "value": 440.0,
+      "unit": "Hz",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1575.1,
+        "timecode": "26:15",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Okay, so I have two tuning forks here, and they're both at 440 hertz.",
+        "speaker": null,
+        "label": "🎙 Spoken 26:15"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1575.1,
+          "quote": "Okay, so I have two tuning forks here, and they're both at 440 hertz.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F038",
+      "entity": "spectrum alone spans around",
+      "period": "",
+      "display_text": "400,000 GHz",
+      "value": 400000.0,
+      "unit": "GHz",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1635.3,
+        "timecode": "27:15",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "But there's a problem, the visible spectrum alone spans around 400,000 gigahertz.",
+        "speaker": null,
+        "label": "🎙 Spoken 27:15"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1635.3,
+          "quote": "But there's a problem, the visible spectrum alone spans around 400,000 gigahertz.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F039",
+      "entity": "times power negative",
+      "period": "",
+      "display_text": "13 s",
+      "value": 13.0,
+      "unit": "s",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1883.3,
+        "timecode": "31:23",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "If Einstein is right, these two clocks should differ by 2.885 times 10 to the power of negative 13 seconds every second.",
+        "speaker": null,
+        "label": "🎙 Spoken 31:23"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1883.3,
+          "quote": "If Einstein is right, these two clocks should differ by 2.885 times 10 to the power of negative 13 seconds every second.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F040",
+      "entity": "",
+      "period": "",
+      "display_text": "0%",
+      "value": 0.0001,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1948.4,
+        "timecode": "32:28",
+        "shot_id": "C06F4",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.3074,
+          0.7019,
+          0.165,
+          0.0767
+        ],
+        "thumb": "thumbs/C06F4.jpg",
+        "quote": "",
+        "label": "▤ Source slide 32:28"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 1948.4,
+          "shot_id": "C06F4",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.3074,
+            0.7019,
+            0.165,
+            0.0767
+          ],
+          "thumb": "thumbs/C06F4.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F041",
+      "entity": "",
+      "period": "",
+      "display_text": "2.89 × 10⁻¹³",
+      "value": 2.885e-13,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1948.4,
+        "timecode": "32:28",
+        "shot_id": "C06F4",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.6922,
+          0.7358,
+          0.1094,
+          0.0368
+        ],
+        "thumb": "thumbs/C06F4.jpg",
+        "quote": "",
+        "label": "▤ Source slide 32:28"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 1948.4,
+          "shot_id": "C06F4",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.6922,
+            0.7358,
+            0.1094,
+            0.0368
+          ],
+          "thumb": "thumbs/C06F4.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    }
+  ],
+  "seconds": 85.8,
+  "charts": [
+    {
+      "chart_id": "chart_01",
+      "title": "Cesium vs Ytterbium: What Ticks a Second",
+      "subtitle": "Microwave standard against optical standard",
+      "takeaway": "Optical ticking at about 518 trillion per second is what makes 10^-18 accuracy reachable.",
+      "chart_kind": "comparison_grid",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "13:26",
+      "timestamp_s": 805.8,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 805.8,
+        "timecode": "13:26",
+        "shot_id": "C02F7",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Equation / plot: LASER · 518,295,836,590,863.6 = 1 second · *Officially, a second is still 9,192,631,770 oscil... (13:26)",
+        "label": "◫ Source overlay 13:26"
+      },
+      "source_quote": "Officially, a second is still 9,192,631,770 oscillations of cesium-133 (for now!)",
+      "svg_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_01.svg?v=1796770895408",
+      "png_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_01_2x.png?v=1796770895408",
+      "csv_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_01.csv?v=1796770895408",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" font-family=\"Plus Jakarta Sans\" xmlns=\"http://www.w3.org/2000/svg\"><defs><style><![CDATA[\n:root{--bg-canvas:#9c4436;--surface:#7c3226;--surface-alt:#6b5a5d;--ink:#f4ecd6;--ink-muted:#e3cdb8;--vb-bg:#9c4436;--vb-ink:#f4ecd6;--vb-accent:#e2b23c;--navy:#475a7a;--teal:#4a9cb8;--sun:#e2b23c;--lime:#d6e04e;--violet:#7b6aa8;--orange:#d9702e;--cream:#ece3c4;--dark:#2a2224;--font-display:'Source Serif 4', 'STIX Two Math', Georgia, 'Noto Sans Symbols 2', serif;--font-body:'Plus Jakarta Sans', 'Noto Sans Symbols 2', 'STIX Two Math', sans-serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--paper-shadow:drop-shadow(0 10px 14px rgba(40,14,10,.45));}\n.slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--vb-bg);color:var(--vb-ink);font-family:var(--font-body);}\n.vb-plate,.vb-chart{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--font-body);}\n.paper{filter:var(--paper-shadow);}\n.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;}\n.vb-title{font-family:var(--font-display);font-weight:600;line-height:1.08;color:var(--ink);text-shadow:0 3px 8px rgba(40,14,10,.35);margin:0;}\n.vb-pill{display:inline-block;font-family:var(--font-body);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:20px;padding:10px 22px;background:var(--sun);color:var(--dark);border-radius:4px;box-shadow:0 6px 10px rgba(40,14,10,.4);}\n.vb-body{font-size:30px;line-height:1.5;color:var(--ink-muted);}\n.vb-cue{cursor:pointer;border-bottom:3px solid var(--sun);}\n.ink-line{fill:none;stroke:#2a2224;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;}\n]]></style></defs><defs><filter id=\"xs\"><feDropShadow dx=\"0\" dy=\"4\" stdDeviation=\"4\" flood-color=\"#2a0e0a\" flood-opacity=\".5\"/></filter></defs><rect width=\"760\" height=\"420\" fill=\"#9c4436\"/><text x=\"24\" y=\"38\" font-family=\"Source Serif 4\" font-size=\"26\" font-weight=\"600\" fill=\"#f4ecd6\">Cesium vs Ytterbium: What Ticks a Second</text><text x=\"24\" y=\"64\" font-size=\"14\" fill=\"#e3cdb8\">Microwave standard against optical standard</text><text x=\"24\" y=\"128\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e3cdb8\">PROPERTY</text><text x=\"212\" y=\"128\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e3cdb8\">CESIUM-133</text><text x=\"490\" y=\"128\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e2b23c\">YTTERBIUM-171</text><g filter=\"url(#xs)\"><g data-t=\"558.5\" data-fact-id=\"F026\"><rect x=\"24\" y=\"140\" width=\"146\" height=\"48\" fill=\"#7c3226\"/><rect x=\"198\" y=\"140\" width=\"250\" height=\"48\" fill=\"#6b5a5d\"/><rect x=\"476\" y=\"140\" width=\"260\" height=\"48\" fill=\"#475a7a\" stroke=\"#e2b23c\" stroke-width=\"2\"/><text x=\"36\" y=\"169\" font-size=\"14\" font-weight=\"700\" fill=\"#f4ecd6\">Spectrum band</text><text x=\"212\" y=\"169\" font-size=\"15\" fill=\"#f4ecd6\">Microwave</text><text x=\"490\" y=\"169\" font-size=\"15\" font-weight=\"700\" fill=\"#f4ecd6\">Visible light (optical)</text></g><g data-t=\"805.8\" data-fact-id=\"F005\"><rect x=\"24\" y=\"194\" width=\"146\" height=\"48\" fill=\"#7c3226\"/><rect x=\"198\" y=\"194\" width=\"250\" height=\"48\" fill=\"#6b5a5d\"/><rect x=\"476\" y=\"194\" width=\"260\" height=\"48\" fill=\"#475a7a\" stroke=\"#e2b23c\" stroke-width=\"2\"/><text x=\"36\" y=\"223\" font-size=\"14\" font-weight=\"700\" fill=\"#f4ecd6\">Ticks per second</text><text x=\"212\" y=\"223\" font-size=\"15\" fill=\"#f4ecd6\">9,192,631,770</text><text x=\"490\" y=\"223\" font-size=\"15\" font-weight=\"700\" fill=\"#f4ecd6\">About 518 trillion</text></g><g data-t=\"805.8\" data-fact-id=\"F020\"><rect x=\"24\" y=\"248\" width=\"146\" height=\"48\" fill=\"#7c3226\"/><rect x=\"198\" y=\"248\" width=\"250\" height=\"48\" fill=\"#6b5a5d\"/><rect x=\"476\" y=\"248\" width=\"260\" height=\"48\" fill=\"#475a7a\" stroke=\"#e2b23c\" stroke-width=\"2\"/><text x=\"36\" y=\"277\" font-size=\"14\" font-weight=\"700\" fill=\"#f4ecd6\">Accuracy</text><text x=\"212\" y=\"277\" font-size=\"15\" fill=\"#f4ecd6\">About 10⁻¹⁶</text><text x=\"490\" y=\"277\" font-size=\"15\" font-weight=\"700\" fill=\"#e2b23c\">About 10⁻¹⁸</text></g><g data-t=\"805.8\" data-fact-id=\"F020\"><rect x=\"24\" y=\"302\" width=\"146\" height=\"48\" fill=\"#7c3226\"/><rect x=\"198\" y=\"302\" width=\"250\" height=\"48\" fill=\"#6b5a5d\"/><rect x=\"476\" y=\"302\" width=\"260\" height=\"48\" fill=\"#475a7a\" stroke=\"#e2b23c\" stroke-width=\"2\"/><text x=\"36\" y=\"331\" font-size=\"14\" font-weight=\"700\" fill=\"#f4ecd6\">Status</text><text x=\"212\" y=\"331\" font-size=\"15\" fill=\"#f4ecd6\">Official second definition</text><text x=\"490\" y=\"331\" font-size=\"15\" font-weight=\"700\" fill=\"#f4ecd6\">Candidate redefinition</text></g></g><rect x=\"24\" y=\"364\" width=\"290\" height=\"32\" rx=\"4\" fill=\"#e2b23c\"/><text x=\"169\" y=\"385\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#2a2224\">ACCURACY GAIN 10⁻¹⁶ → 10⁻¹⁸</text></svg>",
+      "data_rows": [
+        {
+          "label": "Cesium: official second",
+          "fact_id": "F005",
+          "fact_ids": [
+            "F005"
+          ],
+          "formula": "",
+          "value": 9192.0,
+          "unit": "",
+          "display_text": "9,192,631,770 oscillations",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 805.8,
+            "timecode": "13:26",
+            "shot_id": "C02F7",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: LASER · 518,295,836,590,863.6 = 1 second · *Officially, a second is still 9,192,631,770 oscil... (13:26)",
+            "label": "◫ Source overlay 13:26"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 805.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "13:26",
+          "t_s": 805.8
+        },
+        {
+          "label": "Ytterbium resonance",
+          "fact_id": "F020",
+          "fact_ids": [
+            "F020"
+          ],
+          "formula": "",
+          "value": 518295.0,
+          "unit": "",
+          "display_text": "518,295,836,590,863.6 ticks = 1 second",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 805.8,
+            "timecode": "13:26",
+            "shot_id": "C02F7",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: LASER · 518,295,836,590,863.6 = 1 second · *Officially, a second is still 9,192,631,770 oscil... (13:26)",
+            "label": "◫ Source overlay 13:26"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 805.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "13:26",
+          "t_s": 805.8
+        },
+        {
+          "label": "Ytterbium resonant frequency",
+          "fact_id": "F026",
+          "fact_ids": [
+            "F026"
+          ],
+          "formula": "",
+          "value": 518.0,
+          "unit": "",
+          "display_text": "About 518 trillion Hz",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 558.5,
+            "timecode": "09:19",
+            "shot_id": "C02F4",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: Resonant Frequency: · 518,29?,000,000,000.000 HZ (09:19)",
+            "label": "◫ Source overlay 09:19"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 558.5,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "09:18",
+          "t_s": 558.5
+        }
+      ],
+      "table_card": null,
+      "story_step": 1,
+      "act_label": "01 · THE CLOCK",
+      "key_stat": "10^-16 to 10^-18",
+      "key_stat_label": "accuracy gain",
+      "narrative_bridge": "A better clock is only useful if its ticks can be counted.",
+      "highlight_label": "Ytterbium-171",
+      "polarity_dir": "higher_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Property",
+        "Cesium-133",
+        "Ytterbium-171"
+      ],
+      "matrix_rows": [
+        [
+          "Spectrum band",
+          "Microwave",
+          "Visible light (optical)"
+        ],
+        [
+          "Ticks per second",
+          "9,192,631,770",
+          "About 518 trillion"
+        ],
+        [
+          "Accuracy",
+          "About 10^-16",
+          "About 10^-18"
+        ],
+        [
+          "Status",
+          "Official second definition",
+          "Candidate redefinition"
+        ]
+      ],
+      "html_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_01.html?v=1796770895408"
+    },
+    {
+      "chart_id": "chart_02",
+      "title": "Frequency Comb: Counting the Uncountable",
+      "subtitle": "How light is tied to electronics",
+      "takeaway": "The comb equation links optical and microwave frequencies so the mountain link can lock.",
+      "chart_kind": "process_ladder",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "19:46",
+      "timestamp_s": 1186.5,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1186.5,
+        "timecode": "19:46",
+        "shot_id": "C05F5",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Equation / plot: THE ELECTROMAGNETIC SPECTRUM · FREQUENCY · 1016 Hz · 1020 Hz · 101 Hz · 1 THz · 100 kHz · 10... (19:46)",
+        "label": "◫ Source overlay 19:46"
+      },
+      "source_quote": "f(O) = n * f_rep + f_beat",
+      "svg_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_02.svg?v=1796770895408",
+      "png_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_02_2x.png?v=1796770895408",
+      "csv_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_02.csv?v=1796770895408",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" font-family=\"Plus Jakarta Sans\" xmlns=\"http://www.w3.org/2000/svg\"><defs><style><![CDATA[\n:root{--bg-canvas:#9c4436;--surface:#7c3226;--surface-alt:#6b5a5d;--ink:#f4ecd6;--ink-muted:#e3cdb8;--vb-bg:#9c4436;--vb-ink:#f4ecd6;--vb-accent:#e2b23c;--navy:#475a7a;--teal:#4a9cb8;--sun:#e2b23c;--lime:#d6e04e;--violet:#7b6aa8;--orange:#d9702e;--cream:#ece3c4;--dark:#2a2224;--font-display:'Source Serif 4', 'STIX Two Math', Georgia, 'Noto Sans Symbols 2', serif;--font-body:'Plus Jakarta Sans', 'Noto Sans Symbols 2', 'STIX Two Math', sans-serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--paper-shadow:drop-shadow(0 10px 14px rgba(40,14,10,.45));}\n.slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--vb-bg);color:var(--vb-ink);font-family:var(--font-body);}\n.vb-plate,.vb-chart{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--font-body);}\n.paper{filter:var(--paper-shadow);}\n.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;}\n.vb-title{font-family:var(--font-display);font-weight:600;line-height:1.08;color:var(--ink);text-shadow:0 3px 8px rgba(40,14,10,.35);margin:0;}\n.vb-pill{display:inline-block;font-family:var(--font-body);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:20px;padding:10px 22px;background:var(--sun);color:var(--dark);border-radius:4px;box-shadow:0 6px 10px rgba(40,14,10,.4);}\n.vb-body{font-size:30px;line-height:1.5;color:var(--ink-muted);}\n.vb-cue{cursor:pointer;border-bottom:3px solid var(--sun);}\n.ink-line{fill:none;stroke:#2a2224;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;}\n]]></style></defs><defs><filter id=\"fs\"><feDropShadow dx=\"0\" dy=\"5\" stdDeviation=\"4\" flood-color=\"#2a0e0a\" flood-opacity=\".5\"/></filter></defs><rect width=\"760\" height=\"420\" fill=\"#9c4436\"/><text x=\"24\" y=\"44\" font-family=\"Source Serif 4\" font-size=\"27\" font-weight=\"600\" fill=\"#f4ecd6\">Frequency Comb: Counting the Uncountable</text><text x=\"24\" y=\"68\" font-size=\"15\" fill=\"#e3cdb8\">How light is tied to electronics</text><text x=\"48\" y=\"118\" font-size=\"12\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e3cdb8\">STEP</text><text x=\"100\" y=\"118\" font-size=\"12\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e3cdb8\">WHAT HAPPENS</text><g filter=\"url(#fs)\"><g data-t=\"1186.5\" data-fact-id=\"VF_C05F5_01\"><rect x=\"24\" y=\"128\" width=\"712\" height=\"56\" rx=\"4\" fill=\"#475a7a\"/><circle cx=\"52\" cy=\"156\" r=\"16\" fill=\"#e2b23c\"/><text x=\"52\" y=\"162\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#2a2224\">1</text><text x=\"84\" y=\"161\" font-size=\"16\" fill=\"#f4ecd6\">Optical frequencies are too fast for electronics</text></g><g data-t=\"1786.8\" data-fact-id=\"VF_S456_02\"><rect x=\"84\" y=\"192\" width=\"652\" height=\"56\" rx=\"4\" fill=\"#4a9cb8\"/><circle cx=\"112\" cy=\"220\" r=\"16\" fill=\"#e2b23c\"/><text x=\"112\" y=\"226\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#2a2224\">2</text><text x=\"144\" y=\"225\" font-size=\"16\" fill=\"#2a2224\">Comb teeth are evenly spaced at f_rep</text></g><g data-t=\"1819.0\" data-fact-id=\"VF_C06F5_03\"><rect x=\"144\" y=\"256\" width=\"592\" height=\"56\" rx=\"4\" fill=\"#6b5a5d\"/><circle cx=\"172\" cy=\"284\" r=\"16\" fill=\"#e2b23c\"/><text x=\"172\" y=\"290\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#2a2224\">3</text><text x=\"204\" y=\"289\" font-size=\"16\" fill=\"#f4ecd6\">Beat note f_beat links a tooth to the laser</text><rect x=\"610\" y=\"270\" width=\"112\" height=\"28\" rx=\"4\" fill=\"#e2b23c\"/><text x=\"666\" y=\"289\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" letter-spacing=\"1\" fill=\"#2a2224\">BEAT NOTE</text></g><g data-t=\"1819.0\" data-fact-id=\"VF_C06F5_03\"><rect x=\"204\" y=\"320\" width=\"532\" height=\"56\" rx=\"4\" fill=\"#e2b23c\"/><circle cx=\"232\" cy=\"348\" r=\"16\" fill=\"#2a2224\"/><text x=\"232\" y=\"354\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#e2b23c\">4</text><text x=\"264\" y=\"353\" font-family=\"JetBrains Mono\" font-size=\"15\" font-weight=\"700\" fill=\"#2a2224\">f(O) = n*f_rep + f_beat</text><text x=\"264\" y=\"368\" font-size=\"11\" fill=\"#2a2224\">gives the optical frequency</text></g></g><path d=\"M52 186v4M112 250v4M172 314v4\" stroke=\"#f4ecd6\" stroke-width=\"2\"/><text x=\"24\" y=\"398\" font-size=\"13\" fill=\"#e3cdb8\">Comb paper, 2000: a direct link between microwave and optical frequencies.</text></svg>",
+      "data_rows": [
+        {
+          "label": "Optical vs radio spectrum",
+          "fact_id": "VF_C05F5_01",
+          "fact_ids": [
+            "VF_C05F5_01"
+          ],
+          "formula": "",
+          "value": 1.0,
+          "unit": "",
+          "display_text": "Optical frequencies far above electronics",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1186.5,
+            "timecode": "19:46",
+            "shot_id": "C05F5",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: THE ELECTROMAGNETIC SPECTRUM · FREQUENCY · 1016 Hz · 1020 Hz · 101 Hz · 1 THz · 100 kHz · 10... (19:46)",
+            "label": "◫ Source overlay 19:46"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1186.5,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "19:46",
+          "t_s": 1186.5
+        },
+        {
+          "label": "Comb paper, 2000",
+          "fact_id": "VF_S456_02",
+          "fact_ids": [
+            "VF_S456_02"
+          ],
+          "formula": "",
+          "value": 2.0,
+          "unit": "",
+          "display_text": "Direct link between microwave and optical frequencies",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1786.8,
+            "timecode": "29:47",
+            "shot_id": "S456",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: VoLUME 84, NuMBER 22 · PHYSICAL REVIEW LETTERS · 29 MAY 2000 · Direct Link between Microwave... (29:47)",
+            "label": "◫ Source overlay 29:47"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1786.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "29:47",
+          "t_s": 1786.8
+        },
+        {
+          "label": "Comb equation",
+          "fact_id": "VF_C06F5_03",
+          "fact_ids": [
+            "VF_C06F5_03"
+          ],
+          "formula": "",
+          "value": 3.0,
+          "unit": "",
+          "display_text": "f(O) = n*f_rep + f_beat",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1819.0,
+            "timecode": "30:19",
+            "shot_id": "C06F5",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: fo) = (n. frep) + fbeat · INTENSITy · + · + · + · f(R) FREQUENCY F(O) · *carrier-envelope off... (30:19)",
+            "label": "◫ Source overlay 30:19"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1819.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "30:19",
+          "t_s": 1819.0
+        }
+      ],
+      "table_card": null,
+      "story_step": 2,
+      "act_label": "02 · THE COUNT",
+      "key_stat": "f(O) = n*f_rep + f_beat",
+      "key_stat_label": "comb equation",
+      "narrative_bridge": "Once countable, the offset slope can be measured.",
+      "highlight_label": "Beat note",
+      "polarity_dir": "higher_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Step",
+        "What happens"
+      ],
+      "matrix_rows": [
+        [
+          "1",
+          "Optical frequencies are too fast for electronics"
+        ],
+        [
+          "2",
+          "Comb teeth are evenly spaced at f_rep"
+        ],
+        [
+          "3",
+          "Beat note f_beat links a tooth to the laser"
+        ],
+        [
+          "4",
+          "f(O) = n*f_rep + f_beat gives the optical frequency"
+        ]
+      ],
+      "html_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_02.html?v=1796770895408"
+    },
+    {
+      "chart_id": "chart_03",
+      "title": "Precision Ladder: 100 ppm to 10 ppm",
+      "subtitle": "Test of the predicted 2.885x10^-13 s/s slope",
+      "takeaway": "The link locks and the offset ramps as predicted; Einstein holds so far, and a 10 ppm test would be about ten times better than today's best Earth-based 100 ppm, with space next.",
+      "chart_kind": "proportional_ladder",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "31:26",
+      "timestamp_s": 1886.4,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1886.4,
+        "timecode": "31:26",
+        "shot_id": "C06F6",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Equation / plot: log10(normaliz · 200 · 100 · Timing error (s] (xle-15) · -100 · -200 · Picoseconds · 5 ns · 5... (31:26)",
+        "label": "◫ Source overlay 31:26"
+      },
+      "source_quote": "we have no evidence that says no",
+      "svg_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_03.svg?v=1796770895408",
+      "png_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_03_2x.png?v=1796770895408",
+      "csv_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_03.csv?v=1796770895408",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" font-family=\"Plus Jakarta Sans\" xmlns=\"http://www.w3.org/2000/svg\"><defs><style><![CDATA[\n:root{--bg-canvas:#9c4436;--surface:#7c3226;--surface-alt:#6b5a5d;--ink:#f4ecd6;--ink-muted:#e3cdb8;--vb-bg:#9c4436;--vb-ink:#f4ecd6;--vb-accent:#e2b23c;--navy:#475a7a;--teal:#4a9cb8;--sun:#e2b23c;--lime:#d6e04e;--violet:#7b6aa8;--orange:#d9702e;--cream:#ece3c4;--dark:#2a2224;--font-display:'Source Serif 4', 'STIX Two Math', Georgia, 'Noto Sans Symbols 2', serif;--font-body:'Plus Jakarta Sans', 'Noto Sans Symbols 2', 'STIX Two Math', sans-serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--paper-shadow:drop-shadow(0 10px 14px rgba(40,14,10,.45));}\n.slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:var(--vb-bg);color:var(--vb-ink);font-family:var(--font-body);}\n.vb-plate,.vb-chart{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--font-body);}\n.paper{filter:var(--paper-shadow);}\n.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;}\n.vb-title{font-family:var(--font-display);font-weight:600;line-height:1.08;color:var(--ink);text-shadow:0 3px 8px rgba(40,14,10,.35);margin:0;}\n.vb-pill{display:inline-block;font-family:var(--font-body);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:20px;padding:10px 22px;background:var(--sun);color:var(--dark);border-radius:4px;box-shadow:0 6px 10px rgba(40,14,10,.4);}\n.vb-body{font-size:30px;line-height:1.5;color:var(--ink-muted);}\n.vb-cue{cursor:pointer;border-bottom:3px solid var(--sun);}\n.ink-line{fill:none;stroke:#2a2224;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;}\n]]></style></defs><defs><filter id=\"ps\"><feDropShadow dx=\"0\" dy=\"6\" stdDeviation=\"5\" flood-color=\"#2a0e0a\" flood-opacity=\".5\"/></filter></defs><rect width=\"760\" height=\"420\" fill=\"#9c4436\"/><text x=\"32\" y=\"40\" font-family=\"Source Serif 4\" font-size=\"28\" font-weight=\"600\" fill=\"#f4ecd6\">Precision Ladder: 100 ppm to 10 ppm</text><text x=\"32\" y=\"66\" font-size=\"15\" fill=\"#e3cdb8\">Test of the predicted 2.885 × 10⁻¹³ s/s slope</text><text x=\"32\" y=\"124\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e3cdb8\">LEVEL</text><text x=\"728\" y=\"124\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"2\" fill=\"#e3cdb8\">PRECISION (PPM)</text><path d=\"M32 134H728\" stroke=\"#f4ecd6\" stroke-width=\"2\"/><g data-t=\"1886.4\" data-fact-id=\"F041\"><text x=\"32\" y=\"164\" font-size=\"18\" font-weight=\"700\" fill=\"#f4ecd6\">Best Earth-based test so far</text><g filter=\"url(#ps)\"><rect x=\"32\" y=\"176\" width=\"540\" height=\"52\" fill=\"#475a7a\"/></g><text x=\"728\" y=\"210\" text-anchor=\"end\" font-family=\"Source Serif 4\" font-size=\"26\" font-weight=\"700\" fill=\"#f4ecd6\">About 100 ppm</text></g><g data-t=\"1886.4\" data-fact-id=\"F002\"><text x=\"32\" y=\"266\" font-size=\"18\" font-weight=\"700\" fill=\"#f4ecd6\">Team target</text><g filter=\"url(#ps)\"><rect x=\"32\" y=\"278\" width=\"54\" height=\"52\" fill=\"#e2b23c\"/></g><text x=\"728\" y=\"312\" text-anchor=\"end\" font-family=\"Source Serif 4\" font-size=\"26\" font-weight=\"700\" fill=\"#e2b23c\">About 10 ppm</text></g><rect x=\"108\" y=\"283\" width=\"150\" height=\"42\" rx=\"4\" fill=\"#7c3226\"/><text x=\"183\" y=\"310\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"#f4ecd6\">10× tighter</text><text x=\"32\" y=\"372\" font-size=\"14\" fill=\"#e3cdb8\">Bars drawn to scale in ppm. Lower is better: 10 ppm target.</text><path d=\"M32 346H728\" stroke=\"#f4ecd6\" stroke-width=\"1\" opacity=\".4\"/></svg>",
+      "data_rows": [
+        {
+          "label": "Best Earth-based test so far",
+          "fact_id": "F041",
+          "fact_ids": [
+            "F041"
+          ],
+          "formula": "",
+          "value": 100.0,
+          "unit": "",
+          "display_text": "About 100 ppm",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1886.4,
+            "timecode": "31:26",
+            "shot_id": "C06F6",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: log10(normaliz · 200 · 100 · Timing error (s] (xle-15) · -100 · -200 · Picoseconds · 5 ns · 5... (31:26)",
+            "label": "◫ Source overlay 31:26"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1886.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "31:26",
+          "t_s": 1886.4
+        },
+        {
+          "label": "Team target",
+          "fact_id": "F002",
+          "fact_ids": [
+            "F002"
+          ],
+          "formula": "",
+          "value": 10.0,
+          "unit": "",
+          "display_text": "About 10 ppm",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1886.4,
+            "timecode": "31:26",
+            "shot_id": "C06F6",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: log10(normaliz · 200 · 100 · Timing error (s] (xle-15) · -100 · -200 · Picoseconds · 5 ns · 5... (31:26)",
+            "label": "◫ Source overlay 31:26"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1886.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "31:26",
+          "t_s": 1886.4
+        }
+      ],
+      "table_card": null,
+      "story_step": 3,
+      "act_label": "03 · THE PAYOFF",
+      "key_stat": "10 ppm",
+      "key_stat_label": "target precision",
+      "narrative_bridge": "The final digits stay secret until the groups compare.",
+      "highlight_label": "10 ppm target",
+      "polarity_dir": "lower_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Level",
+        "Precision (ppm)"
+      ],
+      "matrix_rows": [
+        [
+          "Best Earth-based test so far",
+          "100"
+        ],
+        [
+          "Team target",
+          "10"
+        ]
+      ],
+      "html_url": "/runs/8a86e049_relativity_is_so_much_weir/charts/chart_03.html?v=1796770895408"
+    }
+  ],
+  "chart_strategy": "VISUAL_MATRICES_AND_STRUCTURES",
+  "video_brief_used": true,
+  "visual_facts_used": true
+}

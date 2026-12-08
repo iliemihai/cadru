@@ -1,0 +1,758 @@
+{
+  "ok": true,
+  "status": "ok",
+  "tier": "T0",
+  "mode": "VISUAL_MATRICES_AND_STRUCTURES",
+  "slug": "3f446da1_jacob_tsimerman_some_new_r",
+  "title": "Reading Each Other's Code: From Löb to Bounded Agents",
+  "summary": "Three structures: the Prisoner's Dilemma payoffs, the modal-bot outcomes under Löb's theorem, and the bounded-agent padding argument.",
+  "narrative_arc": "Problem (defection pays 3 vs 2) -> modal bots that use Löb to cooperate safely -> bounded agents, where a stronger agent pads proofs to outmaneuver a weaker one.",
+  "story_acts": [
+    "01 · MOTIVATION",
+    "02 · MODAL AGENTS",
+    "03 · BOUNDED AGENTS"
+  ],
+  "spec_hash": "c8d9d15934699f90700c57e8c9672af8075af3d0f8b73900abae9bd5de417648",
+  "kit_hash": "f2d0862662f5198b298908c40118a737fb54ad99c82a7562f6600e97047a6cd6",
+  "style_kit_used": true,
+  "archetype_id": "blackboard-theater",
+  "data_policy": "standard",
+  "theme_family": "blackboard-theater",
+  "style_tokens": {
+    "bg_canvas": "#10161a",
+    "surface": "#182228",
+    "surface_alt": "#202d35",
+    "dark_panel": "#0d1216",
+    "ink_surface": "#f3f5f0",
+    "ink_muted": "#adbaad",
+    "ink_dark": "#f5f7f2",
+    "line": "#354650",
+    "accent": "#d8b65a",
+    "accent_fill": "#f6f2e9",
+    "metric_surface": "#f6f2e9",
+    "brand_mode": "ACCENT_INJECT",
+    "warm": "#fdfbf7",
+    "cool": "#ede7da",
+    "chart_grid": "#2c3c45",
+    "pos_green": "#3cd49b",
+    "neg_red": "#ff8070",
+    "chart_categorical": [
+      "#f6f2e9",
+      "#ede7da",
+      "#fdfbf7",
+      "#e9e4d6",
+      "#3aa6f5",
+      "#f56a38"
+    ]
+  },
+  "fonts": {
+    "display": "Source Serif 4",
+    "body": "STIX Two Math",
+    "mono": "JetBrains Mono"
+  },
+  "dropped_fact_ids": [],
+  "key_figures": [
+    {
+      "fact_id": "F001",
+      "entity": "research time field past",
+      "period": "",
+      "display_text": "6 months",
+      "value": 6.0,
+      "unit": "months",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 7.9,
+        "timecode": "00:08",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I've been spending sort of my research time on the field in the past 6 months that I've been around for much longer, and I'm really excited to see all the work being done.",
+        "speaker": null,
+        "label": "🎙 Spoken 00:08"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 7.9,
+          "quote": "I've been spending sort of my research time on the field in the past 6 months that I've been around for much longer, and I'm really excited to see all the work being done.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F002",
+      "entity": "instead two",
+      "period": "",
+      "display_text": "3 points",
+      "value": 3.0,
+      "unit": "points",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 152.4,
+        "timecode": "02:32",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "And if you take the other person's lunch, that's really good, they naively trust you, and you betray them, the fact they cooperate, you get three points instead of two.",
+        "speaker": null,
+        "label": "🎙 Spoken 02:32"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 152.4,
+          "quote": "And if you take the other person's lunch, that's really good, they naively trust you, and you betray them, the fact they cooperate, you get three points instead of two.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F003",
+      "entity": "k1000 m k1000",
+      "period": "",
+      "display_text": "6,115 m",
+      "value": 6115.0,
+      "unit": "m",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 3084.1,
+        "timecode": "51:24",
+        "shot_id": "C03F4",
+        "frame_kind": "frame_overlay",
+        "bbox": [
+          0.1958,
+          0.0958,
+          0.3333,
+          0.0972
+        ],
+        "thumb": "thumbs/C03F4.jpg",
+        "quote": "",
+        "label": "◫ Source overlay 51:24"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 3084.1,
+          "shot_id": "C03F4",
+          "frame_kind": "frame_overlay",
+          "bbox": [
+            0.1958,
+            0.0958,
+            0.3333,
+            0.0972
+          ],
+          "thumb": "thumbs/C03F4.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    }
+  ],
+  "seconds": 107.8,
+  "charts": [
+    {
+      "chart_id": "chart_01",
+      "title": "Prisoner's Dilemma: why cooperation is hard",
+      "subtitle": "Row player's payoffs as written on the board",
+      "takeaway": "Defecting earns 3 instead of 2, so agents need a way to model each other. That motivates reading source code.",
+      "chart_kind": "payoff_matrix",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "04:31",
+      "timestamp_s": 270.9,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 270.9,
+        "timecode": "04:31",
+        "shot_id": "C01F3",
+        "frame_kind": "frame_table",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Multi-agent co-operation: Prisoner's dilemma",
+        "label": "⊞ Source table 04:31"
+      },
+      "source_quote": "Co-operation is hard!",
+      "svg_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_01.svg?v=1796769245309",
+      "png_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_01_2x.png?v=1796769245309",
+      "csv_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_01.csv?v=1796769245309",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" font-family=\"Source Serif 4\" xmlns=\"http://www.w3.org/2000/svg\"><defs><style><![CDATA[\n:root{--bg-canvas:#f6f2e9;--bg-grad-end:#ede7da;--surface:#fdfbf7;--surface-alt:#efe9dc;--ink:#18202c;--ink-muted:#4b5563;--line:#d3cab9;--slate:#2b2d2a;--slate-deep:#15161b;--chalk:#e9e4d6;--chalk-dim:#a9a598;--teal:#25485b;--brick:#8f2d1e;--walnut:#694c37;--gold:#c9a227;--vb-bg:#f6f2e9;--vb-ink:#18202c;--vb-accent:#8f2d1e;--font-display:'Source Serif 4', 'STIX Two Math', 'Noto Sans Symbols 2', serif;--font-body:'Source Serif 4', 'STIX Two Math', 'Noto Sans Symbols 2', serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--font-math:'STIX Two Math','Noto Sans Symbols 2',serif;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--shadow-cast:2px 4px 10px rgba(24,32,44,.12),10px 18px 40px rgba(24,32,44,.10);}\n.slide,.vb-plate,.vb-chart{background:linear-gradient(160deg,var(--bg-canvas),var(--bg-grad-end));color:var(--ink);font-family:var(--font-body);box-sizing:border-box}\n.vb-grain{position:absolute;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(rgba(105,76,55,.10) 1px,transparent 1.2px),radial-gradient(rgba(24,32,44,.06) 1px,transparent 1.4px);background-size:5px 5px,9px 9px;background-position:0 0,3px 4px;mix-blend-mode:multiply}\n.vb-slate{position:absolute;background:radial-gradient(ellipse at 30% 25%,#3a3c38 0%,var(--slate) 45%,var(--slate-deep) 100%);border:14px solid var(--walnut);border-radius:2px;box-shadow:var(--shadow-cast),inset 0 0 80px rgba(0,0,0,.55);color:var(--chalk)}\n.vb-slate::after{content:\"\";position:absolute;inset:0;background:radial-gradient(ellipse at 65% 70%,rgba(233,228,214,.07),transparent 55%),radial-gradient(ellipse at 20% 80%,rgba(233,228,214,.05),transparent 40%);pointer-events:none}\n.vb-chalk{font-family:var(--font-math);color:var(--chalk);text-shadow:0 0 1px rgba(233,228,214,.6)}\n.vb-label{font-family:var(--font-display);font-variant:small-caps;letter-spacing:.18em;font-weight:600;color:var(--brick);text-transform:lowercase}\n.vb-pill{display:inline-block;padding:8px 22px;border:1.5px solid var(--brick);border-radius:2px;font-variant:small-caps;letter-spacing:.16em;color:var(--brick);font-weight:600;background:rgba(253,251,247,.6)}\n.vb-display{font-family:var(--font-display);font-weight:700;line-height:1.02;letter-spacing:-.01em;color:var(--ink)}\n.vb-rule{height:2px;background:var(--ink);opacity:.85}\n.vb-theorem{border-left:4px solid var(--teal);padding:10px 0 10px 24px;font-style:italic}\n.vb-theorem b{font-style:normal;font-variant:small-caps;letter-spacing:.08em;color:var(--teal)}\n.vb-math{font-family:var(--font-math)}\n[data-t]{cursor:pointer}\n.vb-chart{background:linear-gradient(160deg,#f6f2e9,#ede7da);color:#18202c;font-family:'Source Serif 4','STIX Two Math','Noto Sans Symbols 2',serif;box-sizing:border-box}[data-t]{cursor:pointer}\n]]></style></defs><text x=\"40\" y=\"26\" font-size=\"13\" font-weight=\"600\" fill=\"#8f2d1e\" letter-spacing=\"2.5\">PAYOFF MATRIX</text><text x=\"40\" y=\"58\" font-size=\"27\" font-weight=\"700\" fill=\"#18202c\">Prisoner's Dilemma</text><text x=\"40\" y=\"82\" font-size=\"15\" font-style=\"italic\" fill=\"#4b5563\">Row player's payoffs as written on the board</text><line x1=\"40\" y1=\"94\" x2=\"720\" y2=\"94\" stroke=\"#18202c\" stroke-width=\"1.5\"/><text x=\"315\" y=\"128\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"600\" fill=\"#25485b\">Opp: C</text><text x=\"573\" y=\"128\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"600\" fill=\"#25485b\">Opp: D</text><text x=\"150\" y=\"196\" text-anchor=\"end\" font-size=\"18\" font-weight=\"600\" fill=\"#25485b\">Me: C</text><text x=\"150\" y=\"302\" text-anchor=\"end\" font-size=\"18\" font-weight=\"600\" fill=\"#25485b\">Me: D</text><g data-t=\"270.9\" data-fact-id=\"F002\"><rect x=\"200\" y=\"146\" width=\"230\" height=\"90\" fill=\"#2b2d2a\" stroke=\"#694c37\" stroke-width=\"4\"/><text x=\"315\" y=\"198\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"700\" fill=\"#e9e4d6\">2</text><text x=\"315\" y=\"222\" text-anchor=\"middle\" font-size=\"15\" font-style=\"italic\" fill=\"#a9a598\">reward</text></g><g data-t=\"270.9\" data-fact-id=\"F002\"><rect x=\"458\" y=\"146\" width=\"230\" height=\"90\" fill=\"#2b2d2a\" stroke=\"#694c37\" stroke-width=\"4\"/><text x=\"573\" y=\"204\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"700\" fill=\"#e9e4d6\">0</text></g><g data-t=\"270.9\" data-fact-id=\"F002\"><rect x=\"200\" y=\"252\" width=\"230\" height=\"90\" fill=\"#15161b\" stroke=\"#8f2d1e\" stroke-width=\"5\"/><text x=\"315\" y=\"310\" text-anchor=\"middle\" font-size=\"44\" font-weight=\"700\" fill=\"#c9a227\">3</text></g><g data-t=\"270.9\" data-fact-id=\"F002\"><rect x=\"458\" y=\"252\" width=\"230\" height=\"90\" fill=\"#2b2d2a\" stroke=\"#694c37\" stroke-width=\"4\"/><text x=\"573\" y=\"310\" text-anchor=\"middle\" font-size=\"40\" font-weight=\"700\" fill=\"#e9e4d6\">1</text></g><rect x=\"255\" y=\"352\" width=\"120\" height=\"26\" rx=\"2\" fill=\"#fdfbf7\" stroke=\"#8f2d1e\" stroke-width=\"1.5\"/><text x=\"315\" y=\"370\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"600\" fill=\"#8f2d1e\">D vs C: 3</text><text x=\"40\" y=\"401\" font-size=\"13\" font-style=\"italic\" fill=\"#4b5563\">Against a cooperator, defecting pays 3 and cooperating pays 2.</text></svg>",
+      "data_rows": [
+        {
+          "label": "Payoff matrix",
+          "fact_id": "F002",
+          "fact_ids": [
+            "F002"
+          ],
+          "formula": "",
+          "value": 2.0,
+          "unit": "",
+          "display_text": "C/C 2, C/D 0, D/C 3, D/D 1",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 270.9,
+            "timecode": "04:31",
+            "shot_id": "C01F3",
+            "frame_kind": "frame_table",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Multi-agent co-operation: Prisoner's dilemma",
+            "label": "⊞ Source table 04:31"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 270.9,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "04:31",
+          "t_s": 270.9
+        }
+      ],
+      "table_card": null,
+      "story_step": 1,
+      "act_label": "01 · MOTIVATION",
+      "key_stat": "3 vs 2",
+      "key_stat_label": "Defect vs cooperate payoff against",
+      "narrative_bridge": "Matching exact code is brittle, so the talk turns to agents that reason about their opponent.",
+      "highlight_label": "D vs C: 3",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": true,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Opp: C",
+        "Opp: D"
+      ],
+      "matrix_rows": [
+        [
+          "Me: C",
+          "2 (reward)",
+          "0"
+        ],
+        [
+          "Me: D",
+          "3",
+          "1"
+        ]
+      ],
+      "html_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_01.html?v=1796769245309"
+    },
+    {
+      "chart_id": "chart_02",
+      "title": "Modal bots and Löb's theorem",
+      "subtitle": "Self-play and exploitation outcomes from the board",
+      "takeaway": "Löb's theorem lets DUPOC cooperate with itself, while CUPOD defects against itself.",
+      "chart_kind": "comparison_grid",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "19:34",
+      "timestamp_s": 1174.4,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1174.4,
+        "timecode": "19:34",
+        "shot_id": "C02F4",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Equation / plot: Rename. · FB as DePOC ( Defect unlers · Proof of · (x) · (r-operat on · (X) · Thm · (e) (19:34)",
+        "label": "◫ Source overlay 19:34"
+      },
+      "source_quote": "DUPOC: defect unless there is a proof of cooperation",
+      "svg_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_02.svg?v=1796769245309",
+      "png_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_02_2x.png?v=1796769245309",
+      "csv_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_02.csv?v=1796769245309",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Source Serif 4\"><defs><style><![CDATA[\n:root{--bg-canvas:#f6f2e9;--bg-grad-end:#ede7da;--surface:#fdfbf7;--surface-alt:#efe9dc;--ink:#18202c;--ink-muted:#4b5563;--line:#d3cab9;--slate:#2b2d2a;--slate-deep:#15161b;--chalk:#e9e4d6;--chalk-dim:#a9a598;--teal:#25485b;--brick:#8f2d1e;--walnut:#694c37;--gold:#c9a227;--vb-bg:#f6f2e9;--vb-ink:#18202c;--vb-accent:#8f2d1e;--font-display:'Source Serif 4', 'STIX Two Math', 'Noto Sans Symbols 2', serif;--font-body:'Source Serif 4', 'STIX Two Math', 'Noto Sans Symbols 2', serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--font-math:'STIX Two Math','Noto Sans Symbols 2',serif;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--shadow-cast:2px 4px 10px rgba(24,32,44,.12),10px 18px 40px rgba(24,32,44,.10);}\n.slide,.vb-plate,.vb-chart{background:linear-gradient(160deg,var(--bg-canvas),var(--bg-grad-end));color:var(--ink);font-family:var(--font-body);box-sizing:border-box}\n.vb-grain{position:absolute;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(rgba(105,76,55,.10) 1px,transparent 1.2px),radial-gradient(rgba(24,32,44,.06) 1px,transparent 1.4px);background-size:5px 5px,9px 9px;background-position:0 0,3px 4px;mix-blend-mode:multiply}\n.vb-slate{position:absolute;background:radial-gradient(ellipse at 30% 25%,#3a3c38 0%,var(--slate) 45%,var(--slate-deep) 100%);border:14px solid var(--walnut);border-radius:2px;box-shadow:var(--shadow-cast),inset 0 0 80px rgba(0,0,0,.55);color:var(--chalk)}\n.vb-slate::after{content:\"\";position:absolute;inset:0;background:radial-gradient(ellipse at 65% 70%,rgba(233,228,214,.07),transparent 55%),radial-gradient(ellipse at 20% 80%,rgba(233,228,214,.05),transparent 40%);pointer-events:none}\n.vb-chalk{font-family:var(--font-math);color:var(--chalk);text-shadow:0 0 1px rgba(233,228,214,.6)}\n.vb-label{font-family:var(--font-display);font-variant:small-caps;letter-spacing:.18em;font-weight:600;color:var(--brick);text-transform:lowercase}\n.vb-pill{display:inline-block;padding:8px 22px;border:1.5px solid var(--brick);border-radius:2px;font-variant:small-caps;letter-spacing:.16em;color:var(--brick);font-weight:600;background:rgba(253,251,247,.6)}\n.vb-display{font-family:var(--font-display);font-weight:700;line-height:1.02;letter-spacing:-.01em;color:var(--ink)}\n.vb-rule{height:2px;background:var(--ink);opacity:.85}\n.vb-theorem{border-left:4px solid var(--teal);padding:10px 0 10px 24px;font-style:italic}\n.vb-theorem b{font-style:normal;font-variant:small-caps;letter-spacing:.08em;color:var(--teal)}\n.vb-math{font-family:var(--font-math)}\n[data-t]{cursor:pointer}\n.vb-chart{background:linear-gradient(160deg,#f6f2e9,#ede7da);color:#18202c;font-family:'Source Serif 4','STIX Two Math','Noto Sans Symbols 2',serif;box-sizing:border-box}[data-t]{cursor:pointer}\n]]></style></defs><text x=\"32\" y=\"24\" font-size=\"13\" font-weight=\"600\" fill=\"#8f2d1e\" letter-spacing=\"2.5\">MODAL BOTS · BOARD</text><text x=\"32\" y=\"62\" font-size=\"28\" font-weight=\"700\" fill=\"#18202c\">Modal bots and Löb's theorem</text><text x=\"32\" y=\"90\" font-size=\"14\" font-style=\"italic\" fill=\"#4b5563\">Self-play outcomes</text><text x=\"32\" y=\"124\" font-size=\"14\" font-weight=\"600\" fill=\"#25485b\" letter-spacing=\"2\">BOT</text><text x=\"200\" y=\"124\" font-size=\"14\" font-weight=\"600\" fill=\"#25485b\" letter-spacing=\"2\">RULE</text><text x=\"500\" y=\"124\" font-size=\"14\" font-weight=\"600\" fill=\"#25485b\" letter-spacing=\"2\">SELF-PLAY</text><line x1=\"24\" y1=\"132\" x2=\"736\" y2=\"132\" stroke=\"#18202c\" stroke-width=\"1.5\"/><g data-t=\"560.4\" data-fact-id=\"VF_C02F2_01\"><rect x=\"24\" y=\"138\" width=\"712\" height=\"40\" fill=\"#fdfbf7\"/><text x=\"32\" y=\"163\" font-size=\"16\" font-weight=\"700\" fill=\"#18202c\">CooperateBot</text><text x=\"200\" y=\"163\" font-size=\"14\" fill=\"#4b5563\">Always cooperates</text><text x=\"500\" y=\"163\" font-size=\"14\" fill=\"#18202c\">Cooperates</text></g><g data-t=\"560.4\" data-fact-id=\"VF_C02F2_01\"><rect x=\"24\" y=\"182\" width=\"712\" height=\"40\" fill=\"#efe9dc\"/><text x=\"32\" y=\"207\" font-size=\"16\" font-weight=\"700\" fill=\"#18202c\">DefectBot</text><text x=\"200\" y=\"207\" font-size=\"14\" fill=\"#4b5563\">Always defects</text><text x=\"500\" y=\"207\" font-size=\"14\" fill=\"#18202c\">Defects</text></g><g data-t=\"1174.4\" data-fact-id=\"VF_C02F4_02\"><rect x=\"24\" y=\"226\" width=\"712\" height=\"40\" fill=\"#2b2d2a\" stroke=\"#694c37\" stroke-width=\"3\"/><text x=\"32\" y=\"251\" font-size=\"16\" font-weight=\"700\" fill=\"#e9e4d6\">DUPOC</text><text x=\"200\" y=\"251\" font-size=\"14\" fill=\"#e9e4d6\">Defect unless proof of cooperation</text><text x=\"500\" y=\"251\" font-size=\"14\" font-weight=\"700\" fill=\"#e9e4d6\">Cooperates (via Löb)</text></g><g data-t=\"1174.4\" data-fact-id=\"VF_C02F4_02\"><rect x=\"24\" y=\"270\" width=\"712\" height=\"40\" fill=\"#efe9dc\"/><text x=\"32\" y=\"295\" font-size=\"16\" font-weight=\"700\" fill=\"#18202c\">CUPOD</text><text x=\"200\" y=\"295\" font-size=\"14\" fill=\"#4b5563\">Cooperate unless proof of defection</text><text x=\"500\" y=\"295\" font-size=\"14\" fill=\"#18202c\">Defects</text></g><g data-t=\"1905.8\" data-fact-id=\"VF_S362_04\"><rect x=\"24\" y=\"314\" width=\"712\" height=\"44\" fill=\"#fdfbf7\"/><text x=\"32\" y=\"341\" font-size=\"16\" font-weight=\"700\" fill=\"#18202c\">PrudentBot</text><text x=\"200\" y=\"332\" font-size=\"14\" fill=\"#4b5563\">Cooperate if proof opponent</text><text x=\"200\" y=\"349\" font-size=\"14\" fill=\"#4b5563\">cooperates with it</text><text x=\"500\" y=\"332\" font-size=\"14\" fill=\"#18202c\">Cooperates; punishes</text><text x=\"500\" y=\"349\" font-size=\"14\" fill=\"#18202c\">CooperateBot</text></g><line x1=\"24\" y1=\"358\" x2=\"736\" y2=\"358\" stroke=\"#18202c\" stroke-width=\"1.5\"/><g data-t=\"1521.1\" data-fact-id=\"VF_C02F5_03\"><rect x=\"24\" y=\"368\" width=\"4\" height=\"26\" fill=\"#25485b\"/><text x=\"40\" y=\"386\" font-size=\"15\" font-style=\"italic\" fill=\"#25485b\"><tspan font-weight=\"700\" font-style=\"normal\">Löb: </tspan><tspan font-family=\"STIX Two Math\">If ⊢ □P→P then ⊢ P</tspan></text></g><text x=\"736\" y=\"386\" font-size=\"13\" text-anchor=\"end\" fill=\"#4b5563\">PB(X)=C if proof X(PB)=C</text></svg>",
+      "data_rows": [
+        {
+          "label": "Bot definitions",
+          "fact_id": "VF_C02F2_01",
+          "fact_ids": [
+            "VF_C02F2_01"
+          ],
+          "formula": "",
+          "value": 1.0,
+          "unit": "",
+          "display_text": "CooperateBot and DefectBot",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 560.4,
+            "timecode": "09:20",
+            "shot_id": "C02F2",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: Modal agents (BoTS) · CB (X)=C · (u-operate BuT · boT · DB(X) = D · Defect · Fairbot (09:20)",
+            "label": "◫ Source overlay 09:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 560.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "09:20",
+          "t_s": 560.4
+        },
+        {
+          "label": "DUPOC renamed",
+          "fact_id": "VF_C02F4_02",
+          "fact_ids": [
+            "VF_C02F4_02"
+          ],
+          "formula": "",
+          "value": 2.0,
+          "unit": "",
+          "display_text": "FairBot renamed DUPOC",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1174.4,
+            "timecode": "19:34",
+            "shot_id": "C02F4",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: Rename. · FB as DePOC ( Defect unlers · Proof of · (x) · (r-operat on · (X) · Thm · (e) (19:34)",
+            "label": "◫ Source overlay 19:34"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1174.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "19:34",
+          "t_s": 1174.4
+        },
+        {
+          "label": "Löb statement",
+          "fact_id": "VF_C02F5_03",
+          "fact_ids": [
+            "VF_C02F5_03"
+          ],
+          "formula": "",
+          "value": 3.0,
+          "unit": "",
+          "display_text": "If ⊢ □P→P then ⊢ P",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1521.1,
+            "timecode": "25:21",
+            "shot_id": "C02F5",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: A · • Godell Assumita PA is Consistent · PAt Falre · Not · \"4\" = Not · then PA ADL · \" L\" = F... (25:21)",
+            "label": "◫ Source overlay 25:21"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1521.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "25:21",
+          "t_s": 1521.1
+        },
+        {
+          "label": "PrudentBot",
+          "fact_id": "VF_S362_04",
+          "fact_ids": [
+            "VF_S362_04"
+          ],
+          "formula": "",
+          "value": 4.0,
+          "unit": "",
+          "display_text": "PB(X)=C if proof X(PB)=C",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1905.8,
+            "timecode": "31:46",
+            "shot_id": "S362",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Provability logic blackboard with periodic table poster",
+            "label": "◫ Source overlay 31:46"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1905.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "31:46",
+          "t_s": 1905.8
+        }
+      ],
+      "table_card": null,
+      "story_step": 2,
+      "act_label": "02 · MODAL AGENTS",
+      "key_stat": "DUPOC vs DUPOC: C",
+      "key_stat_label": "Self-play result via Löb",
+      "narrative_bridge": "Unbounded proof search may never terminate, so the analysis moves to proof-length bounds.",
+      "highlight_label": "DUPOC",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": true,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Bot",
+        "Rule",
+        "Self-play"
+      ],
+      "matrix_rows": [
+        [
+          "CooperateBot",
+          "Always cooperates",
+          "Cooperates"
+        ],
+        [
+          "DefectBot",
+          "Always defects",
+          "Defects"
+        ],
+        [
+          "DUPOC",
+          "Defect unless proof of cooperation",
+          "Cooperates"
+        ],
+        [
+          "CUPOD",
+          "Cooperate unless proof of defection",
+          "Defects"
+        ],
+        [
+          "PrudentBot",
+          "Cooperate if proof opponent cooperates with it",
+          "Cooperates; punishes CooperateBot"
+        ]
+      ],
+      "html_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_02.html?v=1796769245309"
+    },
+    {
+      "chart_id": "chart_03",
+      "title": "Bounded Löb and the padding argument",
+      "subtitle": "From bounded agents to exploitation when M > K",
+      "takeaway": "Because M > K, the stronger agent pads any length-K proof into a length-M proof and goes one step further. About log K headroom is needed. This is a new phenomenon specific to bounded agents.",
+      "chart_kind": "process_ladder",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "37:47",
+      "timestamp_s": 2266.7,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 2266.7,
+        "timecode": "37:47",
+        "shot_id": "C03F1",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Equation / plot: Bounded agents (Critch) · of lebath < k · ¿ DK$ <> 3 Proof · of · iff · CUPOOK (XI = · He co-... (37:47)",
+        "label": "◫ Source overlay 37:47"
+      },
+      "source_quote": "m > k + log k",
+      "svg_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_03.svg?v=1796769245309",
+      "png_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_03_2x.png?v=1796769245309",
+      "csv_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_03.csv?v=1796769245309",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Source Serif 4\"><defs><style><![CDATA[\n:root{--bg-canvas:#f6f2e9;--bg-grad-end:#ede7da;--surface:#fdfbf7;--surface-alt:#efe9dc;--ink:#18202c;--ink-muted:#4b5563;--line:#d3cab9;--slate:#2b2d2a;--slate-deep:#15161b;--chalk:#e9e4d6;--chalk-dim:#a9a598;--teal:#25485b;--brick:#8f2d1e;--walnut:#694c37;--gold:#c9a227;--vb-bg:#f6f2e9;--vb-ink:#18202c;--vb-accent:#8f2d1e;--font-display:'Source Serif 4', 'STIX Two Math', 'Noto Sans Symbols 2', serif;--font-body:'Source Serif 4', 'STIX Two Math', 'Noto Sans Symbols 2', serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--font-math:'STIX Two Math','Noto Sans Symbols 2',serif;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--shadow-cast:2px 4px 10px rgba(24,32,44,.12),10px 18px 40px rgba(24,32,44,.10);}\n.slide,.vb-plate,.vb-chart{background:linear-gradient(160deg,var(--bg-canvas),var(--bg-grad-end));color:var(--ink);font-family:var(--font-body);box-sizing:border-box}\n.vb-grain{position:absolute;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(rgba(105,76,55,.10) 1px,transparent 1.2px),radial-gradient(rgba(24,32,44,.06) 1px,transparent 1.4px);background-size:5px 5px,9px 9px;background-position:0 0,3px 4px;mix-blend-mode:multiply}\n.vb-slate{position:absolute;background:radial-gradient(ellipse at 30% 25%,#3a3c38 0%,var(--slate) 45%,var(--slate-deep) 100%);border:14px solid var(--walnut);border-radius:2px;box-shadow:var(--shadow-cast),inset 0 0 80px rgba(0,0,0,.55);color:var(--chalk)}\n.vb-slate::after{content:\"\";position:absolute;inset:0;background:radial-gradient(ellipse at 65% 70%,rgba(233,228,214,.07),transparent 55%),radial-gradient(ellipse at 20% 80%,rgba(233,228,214,.05),transparent 40%);pointer-events:none}\n.vb-chalk{font-family:var(--font-math);color:var(--chalk);text-shadow:0 0 1px rgba(233,228,214,.6)}\n.vb-label{font-family:var(--font-display);font-variant:small-caps;letter-spacing:.18em;font-weight:600;color:var(--brick);text-transform:lowercase}\n.vb-pill{display:inline-block;padding:8px 22px;border:1.5px solid var(--brick);border-radius:2px;font-variant:small-caps;letter-spacing:.16em;color:var(--brick);font-weight:600;background:rgba(253,251,247,.6)}\n.vb-display{font-family:var(--font-display);font-weight:700;line-height:1.02;letter-spacing:-.01em;color:var(--ink)}\n.vb-rule{height:2px;background:var(--ink);opacity:.85}\n.vb-theorem{border-left:4px solid var(--teal);padding:10px 0 10px 24px;font-style:italic}\n.vb-theorem b{font-style:normal;font-variant:small-caps;letter-spacing:.08em;color:var(--teal)}\n.vb-math{font-family:var(--font-math)}\n[data-t]{cursor:pointer}\n.vb-chart{background:linear-gradient(160deg,#f6f2e9,#ede7da);color:#18202c;font-family:'Source Serif 4','STIX Two Math','Noto Sans Symbols 2',serif;box-sizing:border-box}[data-t]{cursor:pointer}\n]]></style></defs>\n<text x=\"48\" y=\"28\" font-size=\"13\" letter-spacing=\"2.2\" fill=\"#8f2d1e\" font-weight=\"600\">BOUNDED AGENTS · PROCESS</text>\n<text x=\"48\" y=\"66\" font-size=\"26\" font-weight=\"700\" fill=\"#18202c\">Löb and padding</text>\n<text x=\"48\" y=\"92\" font-size=\"14\" font-style=\"italic\" fill=\"#4b5563\">From bounded agents to exploitation when M &gt; K</text>\n<line x1=\"48\" y1=\"336\" x2=\"712\" y2=\"336\" stroke=\"#18202c\" stroke-width=\"1.5\"/>\n<g data-t=\"2266.7\" data-fact-id=\"VF_C03F1_01\">\n<rect x=\"48\" y=\"240\" width=\"200\" height=\"96\" fill=\"#fdfbf7\" stroke=\"#d3cab9\" stroke-width=\"1.5\"/>\n<rect x=\"48\" y=\"240\" width=\"200\" height=\"6\" fill=\"#25485b\"/>\n<circle cx=\"74\" cy=\"272\" r=\"14\" fill=\"#25485b\"/>\n<text x=\"74\" y=\"278\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fdfbf7\">1</text>\n<text x=\"98\" y=\"277\" font-size=\"16\" font-weight=\"700\" fill=\"#18202c\">Bound the search</text>\n<text x=\"62\" y=\"308\" font-size=\"15\" fill=\"#4b5563\" font-family=\"STIX Two Math\">Proofs of length ≤ K</text>\n</g>\n<g data-t=\"2679.3\" data-fact-id=\"F003\">\n<rect x=\"280\" y=\"195\" width=\"200\" height=\"141\" fill=\"#fdfbf7\" stroke=\"#d3cab9\" stroke-width=\"1.5\"/>\n<rect x=\"280\" y=\"195\" width=\"200\" height=\"6\" fill=\"#25485b\"/>\n<circle cx=\"306\" cy=\"227\" r=\"14\" fill=\"#25485b\"/>\n<text x=\"306\" y=\"233\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#fdfbf7\">2</text>\n<text x=\"330\" y=\"232\" font-size=\"16\" font-weight=\"700\" fill=\"#18202c\">Bounded Löb</text>\n<text x=\"294\" y=\"266\" font-size=\"15\" fill=\"#4b5563\">Proof-length version</text>\n<text x=\"294\" y=\"286\" font-size=\"15\" fill=\"#4b5563\">of Löb</text>\n</g>\n<g data-t=\"3084.1\" data-fact-id=\"VF_C03F4_03\">\n<rect x=\"512\" y=\"150\" width=\"200\" height=\"186\" fill=\"#2b2d2a\" stroke=\"#694c37\" stroke-width=\"6\"/>\n<circle cx=\"542\" cy=\"186\" r=\"14\" fill=\"#8f2d1e\"/>\n<text x=\"542\" y=\"192\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#e9e4d6\">3</text>\n<text x=\"566\" y=\"191\" font-size=\"16\" font-weight=\"700\" fill=\"#e9e4d6\">Pad proofs</text>\n<text x=\"530\" y=\"236\" font-size=\"15\" fill=\"#e9e4d6\" font-family=\"STIX Two Math\">M &gt; K lets length-K</text>\n<text x=\"530\" y=\"257\" font-size=\"15\" fill=\"#e9e4d6\" font-family=\"STIX Two Math\">proofs be padded</text>\n<text x=\"530\" y=\"300\" font-size=\"22\" font-weight=\"700\" fill=\"#c9a227\" font-family=\"STIX Two Math\">M ≫ K</text>\n</g>\n<g fill=\"none\" stroke=\"#8f2d1e\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M258 288 L268 298 L258 308\"/>\n<path d=\"M490 266 L500 276 L490 286\"/>\n</g>\n<rect x=\"512\" y=\"108\" width=\"200\" height=\"30\" rx=\"2\" fill=\"#fdfbf7\" stroke=\"#8f2d1e\" stroke-width=\"1.5\"/>\n<text x=\"612\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" letter-spacing=\"1\" font-weight=\"600\" fill=\"#8f2d1e\">Pad and exploit</text>\n<text x=\"48\" y=\"376\" font-size=\"15\" font-style=\"italic\" fill=\"#4b5563\">Key figure: M ≫ K — the stronger agent exploits the weaker.</text>\n</svg>",
+      "data_rows": [
+        {
+          "label": "1. Bound the search",
+          "fact_id": "VF_C03F1_01",
+          "fact_ids": [
+            "VF_C03F1_01"
+          ],
+          "formula": "",
+          "value": 1.0,
+          "unit": "",
+          "display_text": "Proofs of length ≤ K",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2266.7,
+            "timecode": "37:47",
+            "shot_id": "C03F1",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: Bounded agents (Critch) · of lebath < k · ¿ DK$ <> 3 Proof · of · iff · CUPOOK (XI = · He co-... (37:47)",
+            "label": "◫ Source overlay 37:47"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2266.7,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "37:47",
+          "t_s": 2266.7
+        },
+        {
+          "label": "2. Bounded Löb",
+          "fact_id": "F003",
+          "fact_ids": [
+            "F003"
+          ],
+          "formula": "",
+          "value": 2.0,
+          "unit": "",
+          "display_text": "Proof-length version of Löb",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2679.3,
+            "timecode": "44:39",
+            "shot_id": "C03F2",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: mih (k,m) → maxla(k, · and · k 1) = D · Idea. Bunded Lob 7X→x= x · Q Coper · elation\" · Y6>70mX (44:39)",
+            "label": "◫ Source overlay 44:39"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2679.3,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "44:39",
+          "t_s": 2679.3
+        },
+        {
+          "label": "3. Pad proofs",
+          "fact_id": "VF_C03F4_03",
+          "fact_ids": [
+            "VF_C03F4_03"
+          ],
+          "formula": "",
+          "value": 3.0,
+          "unit": "",
+          "display_text": "M > K lets length-K proofs be padded",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 3084.1,
+            "timecode": "51:24",
+            "shot_id": "C03F4",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Equation / plot: 6115 m>k1000 · - (CROOM COLD) = D · PF 1) Z= (4 →x) · F=m-K- (454 · Clath · 2 17X→11 · Pride (51:24)",
+            "label": "◫ Source overlay 51:24"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 3084.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "51:24",
+          "t_s": 3084.1
+        }
+      ],
+      "table_card": null,
+      "story_step": 3,
+      "act_label": "03 · BOUNDED AGENTS",
+      "key_stat": "M ≫ K",
+      "key_stat_label": "Stronger agent exploits weaker",
+      "narrative_bridge": "Open direction: multi-agent versions of these bots and their evolutionary dynamics.",
+      "highlight_label": "Pad and exploit",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": true,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Step",
+        "Content"
+      ],
+      "html_url": "/runs/3f446da1_jacob_tsimerman_some_new_r/charts/chart_03.html?v=1796769245309"
+    }
+  ],
+  "chart_strategy": "VISUAL_MATRICES_AND_STRUCTURES",
+  "video_brief_used": true,
+  "visual_facts_used": true
+}

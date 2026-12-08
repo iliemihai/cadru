@@ -1,0 +1,49 @@
+{
+  "videos": {
+    "2c037db8_f1_classics_1995_european_": {
+      "slug": "2c037db8_f1_classics_1995_european_",
+      "title": "f1-classics-1995-european-grand-prix-at-the-nurburgring-full-race-1080p-ytmp4.savetube.vip",
+      "genre": "Sports Broadcast",
+      "tier": "Tier 2 · Sports Broadcast",
+      "duration_s": 7330.16,
+      "source_type": "session",
+      "source_ref": "f1-classics-1995-european-grand-prix-at-the-nurburgring-full-race-1080p-ytmp4.savetube.vip.mp4",
+      "added_at": "2026-12-08T18:14:40Z"
+    },
+    "3f446da1_jacob_tsimerman_some_new_r": {
+      "slug": "3f446da1_jacob_tsimerman_some_new_r",
+      "title": "Jacob Tsimerman - Some new results in Open Source Game Theory - IPAM at UCLA - Institute for Pure & Applied Mathematics (IPAM) (1080p)",
+      "genre": "Chalkboard Math / Game Theory",
+      "tier": "Tier 2 · Chalkboard Math / Game Theory",
+      "duration_s": 3182.21,
+      "source_type": "session",
+      "source_ref": "Jacob Tsimerman - Some new results in Open Source Game Theory - IPAM at UCLA - Institute for Pure & Applied Mathematics (IPAM) (1080p).mp4",
+      "added_at": "2026-12-08T18:14:40Z"
+    },
+    "8a86e049_relativity_is_so_much_weir": {
+      "slug": "8a86e049_relativity_is_so_much_weir",
+      "title": "Relativity is so much weirder than we thought... - Veritasium (1080p)",
+      "genre": "Science Explainer",
+      "tier": "Tier 1 · Science Explainer",
+      "duration_s": 2067.4,
+      "source_type": "session",
+      "source_ref": "Relativity is so much weirder than we thought... - Veritasium (1080p).mp4",
+      "added_at": "2026-12-08T18:14:40Z"
+    },
+    "4a90c198_steve_vai_guitar_lesson": {
+      "slug": "4a90c198_steve_vai_guitar_lesson",
+      "title": "Steve Vai Guitar Lesson",
+      "genre": "Science Explainer",
+      "tier": "TEXT_LED",
+      "duration_s": 3538.11,
+      "source_type": "local_file",
+      "source_ref": "Steve_Vai_Guitar_Lesson.mp4",
+      "added_at": "2026-12-08T19:25:55Z",
+      "updated_at": "2026-12-08T19:25:55Z"
+    }
+  },
+  "removed_slugs": [
+    "a247cada_f1_classics_1995_european_gr",
+    "b06595a5_steve_vai_guitar_lesson"
+  ]
+}

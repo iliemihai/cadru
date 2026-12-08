@@ -21,11 +21,13 @@ Transform any video (YouTube URL or local MP4/MOV/MKV/WebM up to 2 GB) into **th
 
 ## Benchmark Progression (`v6.3-baseline` → `v6.5-baseline`)
 
-Evaluated with `Claude Sonnet 5.5 (low)` across 3 distinct video genres (0 critical defects across all 9 verticals):
+Evaluated with `Claude Sonnet 5.5 (low)` across 4 distinct video genres (all snapshots + 12 blind human Arena votes included in `runs/_eval/` so `/eval` works out-of-the-box after clone):
 
 - **Chalkboard Math / Game Theory** *(Jacob Tsimerman — 53m)*: `67.0` → **`81.2`** (`+14.2` · Deck `81.0`, Infographic `80.0`, Charts `82.5`)
 - **Science Explainer** *(Veritasium Relativity — 34m)*: `63.2` → **`78.2`** (`+15.0` · Deck `81.0`, Infographic `79.5`, Charts `74.2`)
 - **Dark Live-Action Lesson (T0)** *(Steve Vai Guitar Lesson — 59m)*: `46.0` → **`76.9`** (`+30.9` · Deck `77.2`, Infographic `78.0`, Charts `75.5`)
+- **Sports Broadcast (Visual-Only, 0 ASR)** *(1995 F1 European GP — 2h 02m)*: `71.7` → **`74.6`** (`+2.9` · Deck `73.2`, Infographic `75.0`, Charts `75.5`)
+- **Blind Human Arena (12 votes):** `v6.5-baseline` **`7W–4L–1T` (`62.5%` win rate, Elo `1544` vs `1456`)** — Infographic `87.5%` (`3W–0L–1T`), Deck `75.0%` (`3W–1L`).
 
 ---
 

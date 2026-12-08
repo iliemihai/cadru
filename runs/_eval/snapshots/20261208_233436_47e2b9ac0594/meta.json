@@ -1,0 +1,2242 @@
+{
+  "snapshot_id": "20261208_233436_47e2b9ac0594",
+  "run_id": "20261208_232635_v6_3-baseline_b62a68",
+  "e2e_run_dir": "/Users/mihai/.gemini/antigravity/scratch/video-deck-studio/runs/2c037db8_f1_classics_1995_european_/e2e_runs/20261208_232635_v6_3-baseline_b62a68",
+  "slug": "2c037db8_f1_classics_1995_european_",
+  "video_title": "f1-classics-1995-european-grand-prix-at-the-nurburgring-full-race-1080p-ytmp4.savetube.vip",
+  "version_tag": "v6.3-baseline",
+  "created_at": "2026-12-08T23:34:36Z",
+  "judge_mode": "claude_sonnet",
+  "run_mode": "full_e2e",
+  "timings": {
+    "visual_brief": 0.0,
+    "gen_deck": 150.88,
+    "gen_infographic": 127.51,
+    "gen_charts": 139.2,
+    "eval_deck": 20.03,
+    "eval_infographic": 20.19,
+    "eval_charts": 22.59
+  },
+  "evaluated_verticals": [
+    "deck",
+    "infographic",
+    "charts"
+  ],
+  "scores": {
+    "deck": {
+      "content_score": 71.0,
+      "visual_score": 72.0,
+      "overall_score": 71.5
+    },
+    "infographic": {
+      "content_score": 72.0,
+      "visual_score": 78.0,
+      "overall_score": 75.0
+    },
+    "charts": {
+      "content_score": 61.0,
+      "visual_score": 76.0,
+      "overall_score": 68.5
+    }
+  },
+  "content_score": 68.0,
+  "visual_score": 75.3,
+  "overall_score": 71.7,
+  "style_ref_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+  "diagram_refs_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+  "artifact_urls": {
+    "deck": [
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_01.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_02.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_03.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_04.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_05.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_06.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_07.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_08.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_09.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_10.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_11.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_12.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_13.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_14.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_15.png"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/infographic/infographic.png"
+    ],
+    "charts": [
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/charts/chart_01_2x.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/charts/chart_02_2x.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/charts/chart_03_2x.png",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/charts/chart_04_2x.png"
+    ]
+  },
+  "eval_visual_urls": {
+    "charts": [
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_01.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_02.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_03.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_04.jpg"
+    ],
+    "deck": [
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_1.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_2.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_3.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_4.jpg"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_1.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_2.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_3.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_4.jpg",
+      "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_5.jpg"
+    ]
+  },
+  "eval_results": {
+    "deck": {
+      "ok": true,
+      "vertical": "deck",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 71.0,
+      "visual_score": 72.0,
+      "overall_score": 71.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 70.0,
+          "summary": "The deck has a clear arc: hook, grid, start, Alesi's escape, the hunt, the flag. It ends on a real classification and payoff, and no ad content appears. Weaknesses: the cover gives away the result, the transcript is absent so many claims can't be verified, and the pivotal middle (Alesi vs Schumacher, 25:20-1:51) is thin, with the actual pass never shown. Some claims are inconsistent or inferred, and the final slide partly recycles the hook.",
+          "passed_checks": [
+            "Chapters appear in order: grid, start, Alesi escape, hunt, flag",
+            "Real ending: classification table (slide 14) with 2.684s margin, 35.38s Coulthard, laps down",
+            "Speaker notes supply but/therefore bridges between slides",
+            "No sponsor or channel promo content",
+            "Slide 14 adds new information beyond the hook"
+          ],
+          "failed_checks": [
+            "Closing slide 15 largely repeats the hook (30s lead vs 2.684s)",
+            "Hunt chapter (slides 9-12) lacks the actual pass or lap-by-lap evidence",
+            "Claims not grounded in a transcript",
+            "Cover reveals the outcome, weakening the narrative tension"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 1 / Slide 15",
+              "issue": "The closing synthesis restates the opening hook (30s down, 2.684s ahead). The 'about 30 seconds' lead is framed as a headline, while slide 8 says 32.083s.",
+              "fix": "Close on a new takeaway, such as when and how the pass happened and what it cost Alesi, and use consistent figures."
+            }
+          ],
+          "evidence": [
+            "Slide 11: 'He chips away lap after lap with fast race pace and strategy' is an inferred cause with no pit-stop or pass detail",
+            "Slide 8 note: 'Schumacher's pace and strategy start closing the gap' is unsupported",
+            "Slide 10: '1:21 into the video' puts Schumacher on Alesi's tail, yet the chapters place the middle stages at 25:20-1:10:00, so the timestamp is likely a misread",
+            "Slide 5: timing figures '1,746' and '17,886' are unclear OCR-like values with weak narrative meaning",
+            "Slide 12: the fastest lap 1:21.180 is claimed as the moment he takes the lead, which is unsupported",
+            "Slide 14: the classification table matches the stated ending"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 70.0,
+              "summary": "The deck has a clear arc: hook, grid, start, Alesi's escape, the hunt, the flag. It ends on a real classification and payoff, and no ad content appears. Weaknesses: the cover gives away the result, the transcript is absent so many claims can't be verified, and the pivotal middle (Alesi vs Schumacher, 25:20-1:51) is thin, with the actual pass never shown. Some claims are inconsistent or inferred, and the final slide partly recycles the hook.",
+              "passed_checks": [
+                "Chapters appear in order: grid, start, Alesi escape, hunt, flag",
+                "Real ending: classification table (slide 14) with 2.684s margin, 35.38s Coulthard, laps down",
+                "Speaker notes supply but/therefore bridges between slides",
+                "No sponsor or channel promo content",
+                "Slide 14 adds new information beyond the hook"
+              ],
+              "failed_checks": [
+                "Closing slide 15 largely repeats the hook (30s lead vs 2.684s)",
+                "Hunt chapter (slides 9-12) lacks the actual pass or lap-by-lap evidence",
+                "Claims not grounded in a transcript",
+                "Cover reveals the outcome, weakening the narrative tension"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 1 / Slide 15",
+                  "issue": "The closing synthesis restates the opening hook (30s down, 2.684s ahead). The 'about 30 seconds' lead is framed as a headline, while slide 8 says 32.083s.",
+                  "fix": "Close on a new takeaway, such as when and how the pass happened and what it cost Alesi, and use consistent figures."
+                }
+              ],
+              "evidence": [
+                "Slide 11: 'He chips away lap after lap with fast race pace and strategy' is an inferred cause with no pit-stop or pass detail",
+                "Slide 8 note: 'Schumacher's pace and strategy start closing the gap' is unsupported",
+                "Slide 10: '1:21 into the video' puts Schumacher on Alesi's tail, yet the chapters place the middle stages at 25:20-1:10:00, so the timestamp is likely a misread",
+                "Slide 5: timing figures '1,746' and '17,886' are unclear OCR-like values with weak narrative meaning",
+                "Slide 12: the fastest lap 1:21.180 is claimed as the moment he takes the lead, which is unsupported",
+                "Slide 14: the classification table matches the stated ending"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 19.44
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 19.56
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 66.0,
+          "summary": "The deck has a strong, consistent typographic identity. Several slides have real overlap, clipping and legibility defects: slide 6 body text collides with the chart, slide 11 body text sits on the road curve, slide 12 has ghost text behind the title, and slide 15 has road overlap and tiny captions. Tiny kicker labels recur across the deck.",
+          "passed_checks": [
+            "Headlines are large, high-contrast and consistent across slides",
+            "Slides 3, 4, 5, 8, 9, 10 and 14 have no collisions",
+            "Slide 14 table is dense but legible and aligned",
+            "Chart labels and values are clear in the timing bars on slides 5, 7 and 8"
+          ],
+          "failed_checks": [
+            "Text overlaps on slides 6, 11 and 12",
+            "Clipping at card edges on slides 6 and 15",
+            "Tiny captions and kickers",
+            "Background texture interfering with text on slides 11, 12 and 15"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Slide 6 body paragraph",
+              "issue": "The paragraph runs into the chart panel. 'Schumacher 4th' is clipped or touching the panel edge at the right of the text column.",
+              "fix": "Narrow the text column or add a gutter so the paragraph wraps before the panel."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 11 bottom caption",
+              "issue": "The 'By lap 20 he is third...' text is struck through by the white road curve, and the road also cuts the right card.",
+              "fix": "Move the caption onto a clear dark area or move the road decoration below it."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 12 title band",
+              "issue": "The 'Agip' ghost text sits behind 'FASTEST LAP OF THE RACE' and reduces title clarity. The road line also cuts the lower-left corner of the lap card.",
+              "fix": "Remove the watermark or move it away from the title. Keep the road clear of the card."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 15 cards",
+              "issue": "The road curve cuts through the cards behind the captions. 'Lap 20 gap readout' and 'Coulthard third' are tiny and low-contrast.",
+              "fix": "Put the cards on solid backgrounds and enlarge the captions."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 5-13 kicker labels",
+              "issue": "The section kicker tags are tiny, about 8px, and hard to read.",
+              "fix": "Increase the kicker font size."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 8 right card",
+              "issue": "The yellow right and bottom border is offset from the card and looks misaligned. Slide 4's '+10s' label sits tight against the clock.",
+              "fix": "Align the border and add spacing."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 10 finish-line readout",
+              "issue": "The '13.173 (12.717)' readout is cramped and sits close to the driver labels.",
+              "fix": "Add spacing around the readout."
+            }
+          ],
+          "evidence": [
+            "Slide 6: 'Schumacher 4th' runs into the chart panel edge",
+            "Slide 11: caption struck through by the road line",
+            "Slide 12: 'Agip' ghost text behind the title",
+            "Slide 15: road curve across the cards; tiny gray captions",
+            "Slides 5-13: tiny kicker tags"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "The deck has a strong, consistent typographic identity. Several slides have real overlap, clipping and legibility defects: slide 6 body text collides with the chart, slide 11 body text sits on the road curve, slide 12 has ghost text behind the title, and slide 15 has road overlap and tiny captions. Tiny kicker labels recur across the deck.",
+              "passed_checks": [
+                "Headlines are large, high-contrast and consistent across slides",
+                "Slides 3, 4, 5, 8, 9, 10 and 14 have no collisions",
+                "Slide 14 table is dense but legible and aligned",
+                "Chart labels and values are clear in the timing bars on slides 5, 7 and 8"
+              ],
+              "failed_checks": [
+                "Text overlaps on slides 6, 11 and 12",
+                "Clipping at card edges on slides 6 and 15",
+                "Tiny captions and kickers",
+                "Background texture interfering with text on slides 11, 12 and 15"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Slide 6 body paragraph",
+                  "issue": "The paragraph runs into the chart panel. 'Schumacher 4th' is clipped or touching the panel edge at the right of the text column.",
+                  "fix": "Narrow the text column or add a gutter so the paragraph wraps before the panel."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 11 bottom caption",
+                  "issue": "The 'By lap 20 he is third...' text is struck through by the white road curve, and the road also cuts the right card.",
+                  "fix": "Move the caption onto a clear dark area or move the road decoration below it."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 12 title band",
+                  "issue": "The 'Agip' ghost text sits behind 'FASTEST LAP OF THE RACE' and reduces title clarity. The road line also cuts the lower-left corner of the lap card.",
+                  "fix": "Remove the watermark or move it away from the title. Keep the road clear of the card."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 15 cards",
+                  "issue": "The road curve cuts through the cards behind the captions. 'Lap 20 gap readout' and 'Coulthard third' are tiny and low-contrast.",
+                  "fix": "Put the cards on solid backgrounds and enlarge the captions."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 5-13 kicker labels",
+                  "issue": "The section kicker tags are tiny, about 8px, and hard to read.",
+                  "fix": "Increase the kicker font size."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 8 right card",
+                  "issue": "The yellow right and bottom border is offset from the card and looks misaligned. Slide 4's '+10s' label sits tight against the clock.",
+                  "fix": "Align the border and add spacing."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 10 finish-line readout",
+                  "issue": "The '13.173 (12.717)' readout is cramped and sits close to the driver labels.",
+                  "fix": "Add spacing around the readout."
+                }
+              ],
+              "evidence": [
+                "Slide 6: 'Schumacher 4th' runs into the chart panel edge",
+                "Slide 11: caption struck through by the road line",
+                "Slide 12: 'Agip' ghost text behind the title",
+                "Slide 15: road curve across the cards; tiny gray captions",
+                "Slides 5-13: tiny kicker tags"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 12.7
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 12.81
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 72.0,
+          "summary": "Most redraws faithfully rebuild the broadcast timing graphics (timing towers, lap-gap bars, jump-start penalty, winner caption, finish-line readout) with numbers that match the source frames. Several diagrams are invented rather than redrawn: the slide 2 grid layout, the slide 4 clock, the slide 10 track scene and the slide 3 bars. There are also some legibility and overlap defects.",
+          "passed_checks": [
+            "Slides 5-8 timing towers match the source numbers (Coulthard 8 Laps, Schumacher 1.746, Alesi 15.000, Irvine 14.918, 14 Laps 15.594/17.271, 20 Laps 29.871/32.986/33.725)",
+            "Slide 10 finish-line readout reproduces 1 ALESI, 13.173 (12.717), 2 SCHUMACHER",
+            "Slide 13 winner caption and slide 14 classification are consistent with the source",
+            "Bar lengths on slides 6-7 are roughly proportional to the gap values",
+            "Slide 11 flow arrows run in a correct causal order"
+          ],
+          "failed_checks": [
+            "Slide 2 grid is an invented spatial arrangement of team boxes that does not match the source starting-grid photo",
+            "Slide 3 duplicates 'Schumacher' for two different gaps, and the bars are a decorative reading of unclear graphics",
+            "Slide 4 clock graphic with '+10s' is invented decoration and does not copy the source penalty lights",
+            "Slide 10 track scene with two cyan rectangles is generic and drops the source's gradient position bars",
+            "Slide 12 ghost 'Agip' text overlaps the title and clutters it",
+            "Slide 6 body text runs under the chart panel and is clipped",
+            "Slide 15 bar comparing 32.083 with +2.684 mixes a lap-20 gap with the final margin and is labelled 'about 30 seconds'"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 2",
+              "issue": "The team-box grid is an invented spatial layout and implies grid positions that were not in the source.",
+              "fix": "Redraw the actual two-column staggered grid with real car positions, or use a plain list."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 3",
+              "issue": "Two rows are both labelled SCHUMACHER with different gaps, and the bars are not clearly sourced.",
+              "fix": "Label each row from the source timing graphic and drop bars that have no clear source."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 10",
+              "issue": "The track scene is generic and omits the source's gradient bars. The ring graphic on slide 9 reads as ambiguous.",
+              "fix": "Mirror the source broadcast bar with its gradient indicators."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 4",
+              "issue": "The decorative clock and '+10s' do not exist in the source frame.",
+              "fix": "Replace it with the red/green penalty light graphic from the source."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 12",
+              "issue": "The ghost 'Agip' text collides with the title.",
+              "fix": "Remove the ghost text or move it away from the title."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 6",
+              "issue": "The body paragraph is clipped by the chart panel.",
+              "fix": "Narrow the text column."
+            }
+          ],
+          "evidence": [
+            "Source frame C03F1 shows Coulthard 8 Laps, Schumacher 1.746, Hill 2.147, Irvine 14.918, Alesi 15.000, Herbert 17.886, and slide 5 matches them",
+            "Source frame C04F2 shows 13.173 / (12.717) with Alesi and Schumacher, and slide 10 matches the figures",
+            "Source frame S232 shows Alesi 14 Laps, Irvine 15.594, Schumacher 17.271, and slide 6 matches",
+            "Source frame C02F4 shows a jump-start penalty with lights, while slide 4 draws an invented clock",
+            "Source frame C01F1 shows the real staggered grid, while slide 2 uses abstract team boxes"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "Most redraws faithfully rebuild the broadcast timing graphics (timing towers, lap-gap bars, jump-start penalty, winner caption, finish-line readout) with numbers that match the source frames. Several diagrams are invented rather than redrawn: the slide 2 grid layout, the slide 4 clock, the slide 10 track scene and the slide 3 bars. There are also some legibility and overlap defects.",
+              "passed_checks": [
+                "Slides 5-8 timing towers match the source numbers (Coulthard 8 Laps, Schumacher 1.746, Alesi 15.000, Irvine 14.918, 14 Laps 15.594/17.271, 20 Laps 29.871/32.986/33.725)",
+                "Slide 10 finish-line readout reproduces 1 ALESI, 13.173 (12.717), 2 SCHUMACHER",
+                "Slide 13 winner caption and slide 14 classification are consistent with the source",
+                "Bar lengths on slides 6-7 are roughly proportional to the gap values",
+                "Slide 11 flow arrows run in a correct causal order"
+              ],
+              "failed_checks": [
+                "Slide 2 grid is an invented spatial arrangement of team boxes that does not match the source starting-grid photo",
+                "Slide 3 duplicates 'Schumacher' for two different gaps, and the bars are a decorative reading of unclear graphics",
+                "Slide 4 clock graphic with '+10s' is invented decoration and does not copy the source penalty lights",
+                "Slide 10 track scene with two cyan rectangles is generic and drops the source's gradient position bars",
+                "Slide 12 ghost 'Agip' text overlaps the title and clutters it",
+                "Slide 6 body text runs under the chart panel and is clipped",
+                "Slide 15 bar comparing 32.083 with +2.684 mixes a lap-20 gap with the final margin and is labelled 'about 30 seconds'"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 2",
+                  "issue": "The team-box grid is an invented spatial layout and implies grid positions that were not in the source.",
+                  "fix": "Redraw the actual two-column staggered grid with real car positions, or use a plain list."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 3",
+                  "issue": "Two rows are both labelled SCHUMACHER with different gaps, and the bars are not clearly sourced.",
+                  "fix": "Label each row from the source timing graphic and drop bars that have no clear source."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 10",
+                  "issue": "The track scene is generic and omits the source's gradient bars. The ring graphic on slide 9 reads as ambiguous.",
+                  "fix": "Mirror the source broadcast bar with its gradient indicators."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 4",
+                  "issue": "The decorative clock and '+10s' do not exist in the source frame.",
+                  "fix": "Replace it with the red/green penalty light graphic from the source."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 12",
+                  "issue": "The ghost 'Agip' text collides with the title.",
+                  "fix": "Remove the ghost text or move it away from the title."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 6",
+                  "issue": "The body paragraph is clipped by the chart panel.",
+                  "fix": "Narrow the text column."
+                }
+              ],
+              "evidence": [
+                "Source frame C03F1 shows Coulthard 8 Laps, Schumacher 1.746, Hill 2.147, Irvine 14.918, Alesi 15.000, Herbert 17.886, and slide 5 matches them",
+                "Source frame C04F2 shows 13.173 / (12.717) with Alesi and Schumacher, and slide 10 matches the figures",
+                "Source frame S232 shows Alesi 14 Laps, Irvine 15.594, Schumacher 17.271, and slide 6 matches",
+                "Source frame C02F4 shows a jump-start penalty with lights, while slide 4 draws an invented clock",
+                "Source frame C01F1 shows the real staggered grid, while slide 2 uses abstract team boxes"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 18.05
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 18.16
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 78.0,
+          "summary": "The deck clearly borrows the FOCA timing-band language: yellow numbered position boxes, cyan team names, a grey-brown band with white and yellow condensed type, and a green grass and white kerb-line motif. That makes it recognisable as the same production family. It is a stylised vector reinterpretation, not footage-like. It also carries some dashboard tells (rounded-free but boxy cards, a 3-box flow diagram, a clock icon, a progress ring, a tag-pill eyebrow on every slide) and a generic red/yellow/cyan top strip that is not in the reference. Dark-polarity near-black slides dominate, while the reference mixes bright daylight footage with dark timing bands.",
+          "passed_checks": [
+            "Yellow numbered position boxes and cyan team labels match the FOCA timing graphic",
+            "Green grass and white kerb-line curves echo the track footage",
+            "Condensed bold type with yellow emphasis fits the broadcast mood",
+            "Slide 14 classification table closely mirrors the source race classification graphic",
+            "No KPI tile grids, 00:06-style timestamp pills or 3-column icon footer cards",
+            "Dark palette and grey timing-band surfaces are coherent across all 15 slides"
+          ],
+          "failed_checks": [
+            "Generic red/yellow/cyan top rule and 'SLIDE NN' header chrome is not from the reference",
+            "Repeated eyebrow tag pills (e.g. 'III · ALESI ESCAPES') read as a template/SaaS tell",
+            "Slide 11 three-box arrow flow diagram and Slide 9 progress ring and Slide 4 clock icon are infographic/dashboard-like",
+            "Slide 12 faint 'Agip' ghost text behind the title is muddy",
+            "Monospace readouts and card boxes feel more like a modern UI than a 1995 broadcast",
+            "Many slides are flat near-black with little of the reference's photographic or daylight surface texture"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "All slides: header strip and eyebrow pills",
+              "issue": "The tricolour rule and tag pills are generic template chrome that does not come from the reference sheet.",
+              "fix": "Remove the tricolour strip and pills. Use a single yellow timing-band accent and plain section labels."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 4, 9, 11",
+              "issue": "The clock icon, progress ring and 3-box arrow flow look like infographic or dashboard widgets and are unlike the broadcast graphics.",
+              "fix": "Replace them with timing-band rows or tower layouts in the FOCA style."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 2, 10",
+              "issue": "The abstract grid and track schematics are sparse and have no relation to the real footage.",
+              "fix": "Use a track-edge illustration with kerb lines and grass textures matching the reference frames."
+            }
+          ],
+          "evidence": [
+            "Slides 5-8 and 14 use yellow numbered boxes and cyan labels that match the reference timing bands",
+            "Slides 1, 9, 13 and 15 use green and white kerb curves like the track frames",
+            "Slides 4, 9 and 11 use a clock, progress ring and arrow flow boxes that are not in the reference",
+            "Every slide carries a red/yellow/cyan top rule and a tag pill"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 78.0,
+              "summary": "The deck clearly borrows the FOCA timing-band language: yellow numbered position boxes, cyan team names, a grey-brown band with white and yellow condensed type, and a green grass and white kerb-line motif. That makes it recognisable as the same production family. It is a stylised vector reinterpretation, not footage-like. It also carries some dashboard tells (rounded-free but boxy cards, a 3-box flow diagram, a clock icon, a progress ring, a tag-pill eyebrow on every slide) and a generic red/yellow/cyan top strip that is not in the reference. Dark-polarity near-black slides dominate, while the reference mixes bright daylight footage with dark timing bands.",
+              "passed_checks": [
+                "Yellow numbered position boxes and cyan team labels match the FOCA timing graphic",
+                "Green grass and white kerb-line curves echo the track footage",
+                "Condensed bold type with yellow emphasis fits the broadcast mood",
+                "Slide 14 classification table closely mirrors the source race classification graphic",
+                "No KPI tile grids, 00:06-style timestamp pills or 3-column icon footer cards",
+                "Dark palette and grey timing-band surfaces are coherent across all 15 slides"
+              ],
+              "failed_checks": [
+                "Generic red/yellow/cyan top rule and 'SLIDE NN' header chrome is not from the reference",
+                "Repeated eyebrow tag pills (e.g. 'III · ALESI ESCAPES') read as a template/SaaS tell",
+                "Slide 11 three-box arrow flow diagram and Slide 9 progress ring and Slide 4 clock icon are infographic/dashboard-like",
+                "Slide 12 faint 'Agip' ghost text behind the title is muddy",
+                "Monospace readouts and card boxes feel more like a modern UI than a 1995 broadcast",
+                "Many slides are flat near-black with little of the reference's photographic or daylight surface texture"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "All slides: header strip and eyebrow pills",
+                  "issue": "The tricolour rule and tag pills are generic template chrome that does not come from the reference sheet.",
+                  "fix": "Remove the tricolour strip and pills. Use a single yellow timing-band accent and plain section labels."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 4, 9, 11",
+                  "issue": "The clock icon, progress ring and 3-box arrow flow look like infographic or dashboard widgets and are unlike the broadcast graphics.",
+                  "fix": "Replace them with timing-band rows or tower layouts in the FOCA style."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 2, 10",
+                  "issue": "The abstract grid and track schematics are sparse and have no relation to the real footage.",
+                  "fix": "Use a track-edge illustration with kerb lines and grass textures matching the reference frames."
+                }
+              ],
+              "evidence": [
+                "Slides 5-8 and 14 use yellow numbered boxes and cyan labels that match the reference timing bands",
+                "Slides 1, 9, 13 and 15 use green and white kerb curves like the track frames",
+                "Slides 4, 9 and 11 use a clock, progress ring and arrow flow boxes that are not in the reference",
+                "Every slide carries a red/yellow/cyan top rule and a tag pill"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 14.3
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.41
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "Slide 6 body paragraph",
+          "issue": "The paragraph runs into the chart panel. 'Schumacher 4th' is clipped or touching the panel edge at the right of the text column.",
+          "fix": "Narrow the text column or add a gutter so the paragraph wraps before the panel.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 11 bottom caption",
+          "issue": "The 'By lap 20 he is third...' text is struck through by the white road curve, and the road also cuts the right card.",
+          "fix": "Move the caption onto a clear dark area or move the road decoration below it.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 12 title band",
+          "issue": "The 'Agip' ghost text sits behind 'FASTEST LAP OF THE RACE' and reduces title clarity. The road line also cuts the lower-left corner of the lap card.",
+          "fix": "Remove the watermark or move it away from the title. Keep the road clear of the card.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 1 / Slide 15",
+          "issue": "The closing synthesis restates the opening hook (30s down, 2.684s ahead). The 'about 30 seconds' lead is framed as a headline, while slide 8 says 32.083s.",
+          "fix": "Close on a new takeaway, such as when and how the pass happened and what it cost Alesi, and use consistent figures.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 15 cards",
+          "issue": "The road curve cuts through the cards behind the captions. 'Lap 20 gap readout' and 'Coulthard third' are tiny and low-contrast.",
+          "fix": "Put the cards on solid backgrounds and enlarge the captions.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 5-13 kicker labels",
+          "issue": "The section kicker tags are tiny, about 8px, and hard to read.",
+          "fix": "Increase the kicker font size.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 2",
+          "issue": "The team-box grid is an invented spatial layout and implies grid positions that were not in the source.",
+          "fix": "Redraw the actual two-column staggered grid with real car positions, or use a plain list.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 3",
+          "issue": "Two rows are both labelled SCHUMACHER with different gaps, and the bars are not clearly sourced.",
+          "fix": "Label each row from the source timing graphic and drop bars that have no clear source.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 10",
+          "issue": "The track scene is generic and omits the source's gradient bars. The ring graphic on slide 9 reads as ambiguous.",
+          "fix": "Mirror the source broadcast bar with its gradient indicators.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "All slides: header strip and eyebrow pills",
+          "issue": "The tricolour rule and tag pills are generic template chrome that does not come from the reference sheet.",
+          "fix": "Remove the tricolour strip and pills. Use a single yellow timing-band accent and plain section labels.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 4, 9, 11",
+          "issue": "The clock icon, progress ring and 3-box arrow flow look like infographic or dashboard widgets and are unlike the broadcast graphics.",
+          "fix": "Replace them with timing-band rows or tower layouts in the FOCA style.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 8 right card",
+          "issue": "The yellow right and bottom border is offset from the card and looks misaligned. Slide 4's '+10s' label sits tight against the clock.",
+          "fix": "Align the border and add spacing.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 10 finish-line readout",
+          "issue": "The '13.173 (12.717)' readout is cramped and sits close to the driver labels.",
+          "fix": "Add spacing around the readout.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 4",
+          "issue": "The decorative clock and '+10s' do not exist in the source frame.",
+          "fix": "Replace it with the red/green penalty light graphic from the source.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 12",
+          "issue": "The ghost 'Agip' text collides with the title.",
+          "fix": "Remove the ghost text or move it away from the title.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 6",
+          "issue": "The body paragraph is clipped by the chart panel.",
+          "fix": "Narrow the text column.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 2, 10",
+          "issue": "The abstract grid and track schematics are sparse and have no relation to the real footage.",
+          "fix": "Use a track-edge illustration with kerb lines and grass textures matching the reference frames.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "deck",
+        "images": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_3.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_4.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_12.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_13.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_14.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_15.png"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_12.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_13.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_14.png",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/slides_png/slide_15.png"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_3.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/deck/slides_sheet_4.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+        "visible_text": "[SLIDE 1 | cover | NÜRBURGRING 1995] Thirty Seconds Down, 2.684 Seconds Ahead -- 1995 European Grand Prix, Nürburgring, 67 laps | Alesi built a big lead early, but Schumacher won it at the end (Note: This is a race about a lead that looked safe but didn't hold. Here's how it happened.)\n[SLIDE 2 | chapter-opener | I · THE GRID] The Field Lines Up Around Schumacher -- Schumacher's Benetton Renault is introduced as the man to watch | The Williams, Ferrari and McLaren contenders line up around him | The grid order won't last past the first corner (Note: The contenders are set. But the start shuffles the order right away.)\n[SLIDE 3 | metric-spotlight | II · THE START] Opening Laps Separated by Seconds -- The early timing graphic shows 0.584, 5.314 and 5.915 second gaps | Schumacher and Hill are close together in the opening laps (Note: The front-runners are tightly packed. Then the stewards step in.)\n[SLIDE 4 | split-insight | II · THE START] Frentzen Penalised for Jumping the Start -- Frentzen's Sauber Ford gets a 10-second jump-start penalty | Meanwhile the leaders begin to spread out (Note: The penalty takes care of one problem. But as the race settles, Alesi starts pulling away.)\n[SLIDE 5 | diagram-explainer | III · ALESI ESCAPES] Early Order: Gaps Begin to Form -- On-screen timing shows SCHUMACHER at 1,746 and HILL 3rd at 2.147 | The next timing figure, 17,886, shows the gaps starting to grow (Note: This is the order before the race settles down. Next comes Alesi's escape.)\n[SLIDE 6 | comparison | III · ALESI ESCAPES] Lap 14: Schumacher Fourth, 17 Seconds Back -- Alesi leads after 14 laps | Irvine 15.594s and Coulthard 15.824s back; Schumacher 4th at 17.271s (Note: Schumacher is stuck behind cars and losing time, so the gap keeps growing.)\n[SLIDE 7 | timeline | III · ALESI ESCAPES] Lap 18: The Lead Keeps Growing -- After 18 laps, Coulthard is 23.605s back and Schumacher 3rd at 26.802s | Hill and Berger are close behind, Irvine 53 seconds adrift (Note: Each lap adds to Alesi's cushion.)\n[SLIDE 8 | metric-spotlight | III · ALESI ESCAPES] Lap 20: A 32-Second Lead -- Schumacher is 3rd, 32.083s behind Alesi | Coulthard is 2nd at 29.871s; Hill and Berger are just behind (Note: This is the peak of Alesi's advantage. But Schumacher's pace and strategy start closing the gap.)\n[SLIDE 9 | chapter-opener | IV · THE HUNT] Thirty Laps Left: The Chase Begins -- The broadcast graphic counts down: 30 laps remaining | Schumacher must close the gap within this window (Note: Now the clock is part of the story. The question is whether there are enough laps left.)\n[SLIDE 10 | diagram-explainer | IV · THE HUNT] Right on Alesi's Tail -- At about 1:21 into the video, Schumacher is right behind Alesi | The finish-line graphic shows the two cars side by side: 1 ALESI, 2 SCHUMACHER (Note: The 30-second deficit is gone. Now he has to get past.)\n[SLIDE 11 | mechanism-flow | IV · THE HUNT] How the Gap Closed -- Lap 20: 32.083s behind in third | He chips away lap after lap with fast race pace and strategy | He catches Alesi, then gets past him (Note: Steady speed beat the cushion. Then came the pass.)\n[SLIDE 12 | metric-spotlight | IV · THE HUNT] Fastest Lap of the Race: 1:21.180 -- Schumacher lapped as fast as 1:21.180 | This becomes the race's official fastest lap (Note: With that pace he takes the lead and holds it to the flag.)\n[SLIDE 13 | chapter-opener | V · THE FLAG] Schumacher Wins for Benetton Renault -- Michael Schumacher takes the chequered flag | Total race time: 1h39:59.044 (Note: The comeback is complete. The classification shows how close it was.)\n[SLIDE 14 | comparison | V · THE FLAG] Classification: Alesi 2.684s Short -- Schumacher averaged 183.2 km/h, Alesi 183.1 km/h | Alesi finished +2.684s behind, Coulthard +35.38s | Barrichello and Herbert are a lap down; Häkkinen is two laps down (Note: Two seconds separated them after 67 laps. That closes the comeback arc.)\n[SLIDE 15 | synthesis | THE PAYOFF] A 30-Second Lead Turned Into Defeat -- Official result after 67 laps: Schumacher beats Alesi by 2.684s | Coulthard third, 35.38s back | Fastest lap: Schumacher, 1:21.180 at 202.039 km/h | Alesi led by about 30 seconds, but Schumacher's pace beat him (Note: The official classification shows how a 30-second lead became a 2.684-second defeat.)",
+        "dom_hint": {
+          "passed": false,
+          "score": 9.9,
+          "violation_count": 0,
+          "failing_ids": [
+            8
+          ],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Nürburgring '95 — FOCA Timing Band",
+          "tier": "TIER_2_PARTIAL_CUE",
+          "slide_count": 15,
+          "titles": [
+            "Slide 1: Thirty Seconds Down, 2.684 Seconds Ahead",
+            "Slide 2: The Field Lines Up Around Schumacher",
+            "Slide 3: Opening Laps Separated by Seconds",
+            "Slide 4: Frentzen Penalised for Jumping the Start",
+            "Slide 5: Early Order: Gaps Begin to Form",
+            "Slide 6: Lap 14: Schumacher Fourth, 17 Seconds Back",
+            "Slide 7: Lap 18: The Lead Keeps Growing",
+            "Slide 8: Lap 20: A 32-Second Lead",
+            "Slide 9: Thirty Laps Left: The Chase Begins",
+            "Slide 10: Right on Alesi's Tail",
+            "Slide 11: How the Gap Closed",
+            "Slide 12: Fastest Lap of the Race: 1:21.180",
+            "Slide 13: Schumacher Wins for Benetton Renault",
+            "Slide 14: Classification: Alesi 2.684s Short",
+            "Slide 15: A 30-Second Lead Turned Into Defeat"
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 20.02,
+      "errors": []
+    },
+    "infographic": {
+      "ok": true,
+      "vertical": "infographic",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 72.0,
+      "visual_score": 78.0,
+      "overall_score": 75.0,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 70.0,
+          "summary": "The infographic has a clear five-part arc that follows the chapter order, with but/therefore bridges and a real result-based ending (verdict and classification). Weaknesses: the grid and start sections are thin and generic. The long middle chapters are compressed into a few lap stats. Some claims lack grounding because no transcript was available, such as \"pace drove the comeback\" and the 'Frentzen jump-start penalty'. The ending partly restates the hero figures.",
+          "passed_checks": [
+            "Sections I-V follow the chapter order: grid, start, Alesi escape, hunt, flag",
+            "Causal connectors present (but/therefore) across p1-p5",
+            "Footer verdict gives classification and takeaways, not a pure copy of the hook",
+            "No sponsor or ad contamination",
+            "Figures consistent between hero and footer (2.684s, 1:21.180, 67 laps)"
+          ],
+          "failed_checks": [
+            "Middle chapters (25:20-1:51:40) compressed to a few lap stats",
+            "Ending partly recycles hero numbers",
+            "Some claims cannot be verified against a transcript"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Section II - The Start",
+              "issue": "The Frentzen jump-start penalty and the 'Schumacher and Hill within seconds' claim are unverifiable, and the section is thin. The 'Therefore' bridge to Alesi breaking away is weakly supported.",
+              "fix": "Ground the start section in specific moments from the opening-laps chapter, or drop the unsupported claims."
+            },
+            {
+              "severity": "medium",
+              "location": "Section IV - The Hunt / Takeaway 02",
+              "issue": "The pass on Alesi has no lap or time given, and 'fastest lap drove the comeback' is asserted as cause without evidence. The 30-laps-remaining claim is unanchored.",
+              "fix": "Add the pass lap, the pit stop strategy and the gap progression from the chapters."
+            },
+            {
+              "severity": "low",
+              "location": "Footer verdict",
+              "issue": "The closing repeats the hero stats (2.684s, 1:21.180, 30-second lead) with little new payoff such as the podium scene or post-race moment.",
+              "fix": "Include final-minutes details like the flag, the podium or the reactions."
+            }
+          ],
+          "evidence": [
+            "p_hero: 'a 30-second deficit turned into a 2.684s win'",
+            "p3: 'Schumacher drops to 17.3s behind after 14 laps and 32.1s behind after 20 laps'",
+            "p5: 'THEREFORE: THE COMEBACK IS COMPLETE.'",
+            "Footer: 'Leads can evaporate' / 'Pace wins races' takeaways"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 70.0,
+              "summary": "The infographic has a clear five-part arc that follows the chapter order, with but/therefore bridges and a real result-based ending (verdict and classification). Weaknesses: the grid and start sections are thin and generic. The long middle chapters are compressed into a few lap stats. Some claims lack grounding because no transcript was available, such as \"pace drove the comeback\" and the 'Frentzen jump-start penalty'. The ending partly restates the hero figures.",
+              "passed_checks": [
+                "Sections I-V follow the chapter order: grid, start, Alesi escape, hunt, flag",
+                "Causal connectors present (but/therefore) across p1-p5",
+                "Footer verdict gives classification and takeaways, not a pure copy of the hook",
+                "No sponsor or ad contamination",
+                "Figures consistent between hero and footer (2.684s, 1:21.180, 67 laps)"
+              ],
+              "failed_checks": [
+                "Middle chapters (25:20-1:51:40) compressed to a few lap stats",
+                "Ending partly recycles hero numbers",
+                "Some claims cannot be verified against a transcript"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Section II - The Start",
+                  "issue": "The Frentzen jump-start penalty and the 'Schumacher and Hill within seconds' claim are unverifiable, and the section is thin. The 'Therefore' bridge to Alesi breaking away is weakly supported.",
+                  "fix": "Ground the start section in specific moments from the opening-laps chapter, or drop the unsupported claims."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Section IV - The Hunt / Takeaway 02",
+                  "issue": "The pass on Alesi has no lap or time given, and 'fastest lap drove the comeback' is asserted as cause without evidence. The 30-laps-remaining claim is unanchored.",
+                  "fix": "Add the pass lap, the pit stop strategy and the gap progression from the chapters."
+                },
+                {
+                  "severity": "low",
+                  "location": "Footer verdict",
+                  "issue": "The closing repeats the hero stats (2.684s, 1:21.180, 30-second lead) with little new payoff such as the podium scene or post-race moment.",
+                  "fix": "Include final-minutes details like the flag, the podium or the reactions."
+                }
+              ],
+              "evidence": [
+                "p_hero: 'a 30-second deficit turned into a 2.684s win'",
+                "p3: 'Schumacher drops to 17.3s behind after 14 laps and 32.1s behind after 20 laps'",
+                "p5: 'THEREFORE: THE COMEBACK IS COMPLETE.'",
+                "Footer: 'Leads can evaporate' / 'Pace wins races' takeaways"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 19.35
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 19.48
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 78.0,
+          "summary": "Strong, legible editorial infographic with a consistent type hierarchy and good contrast. A few localized collisions: decorative track curves run through hero text, and a diagonal stripe cuts the classification table's speed column. There are also minor low-contrast captions and orphan wraps. Band edges are continuous crops, not clipping.",
+          "passed_checks": [
+            "No cut-off words or clipped card borders in any band",
+            "Primary headings and stat numerals have high contrast on dark panels",
+            "Arrow connectors (BUT/THEREFORE) are well-formed and attached to their text",
+            "Takeaways and verdict section have generous spacing and clear hierarchy",
+            "Gap chart bars, labels and values do not collide",
+            "Car illustrations are contained within their cards"
+          ],
+          "failed_checks": [
+            "Decorative track curve overlaps hero subtitle and body text",
+            "Diagonal stripe overlays the classification table data",
+            "Small low-contrast captions",
+            "Orphan word wraps"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Band 1, hero block (subtitle and 'Alesi built a lead...' line)",
+              "issue": "The light track-curve stroke and gray road shape run directly through the subtitle and body paragraph, reducing legibility. A glossy blob also sits between 'HUNTS' and the title.",
+              "fix": "Move the track graphic below the text block, or lower its opacity and mask it away from text. Remove the blob artifact near 'HUNTS'."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 4, Race Classification table (speed column)",
+              "issue": "The diagonal light stripe and white line cross the SPEED values (e.g., 183.180, 177.996, 177.961), touching digits.",
+              "fix": "Shift the decorative stripe outside the data columns or put it behind a solid row background."
+            },
+            {
+              "severity": "low",
+              "location": "Band 3, chart caption 'SCHUMACHER · BAR LENGTH PROPORTIONAL TO GAP'",
+              "issue": "The caption sits on a curved gray track swoosh that crosses the lap 20 bar and value area, a mild background clash.",
+              "fix": "Remove the swoosh behind the chart or give the chart a solid background."
+            },
+            {
+              "severity": "low",
+              "location": "Band 2, 'TIMING BAND' and 'PIT-LANE PENALTY CARD' labels, 'Schumacher 0.584 interval' caption",
+              "issue": "Small gray text on a textured gray background has low contrast. The labels are ambiguous and tiny.",
+              "fix": "Increase size and lightness, or drop the redundant labels."
+            },
+            {
+              "severity": "low",
+              "location": "Band 1 subtitle/body, Band 3 'GAP' arrow text",
+              "issue": "Single-word orphan wraps ('2.684S WIN', 'in.', 'GAP') weaken the typographic polish.",
+              "fix": "Tighten the copy or widen the text containers."
+            }
+          ],
+          "evidence": [
+            "Band 1: white curve crosses 'Alesi built a lead of about 30 seconds' line and the subtitle area.",
+            "Band 4: diagonal stripe passes through the 'SPEED' column at rows 5-8.",
+            "Band 3: 'GAP' orphaned on the second line of the BUT arrow text.",
+            "Band 2: 'TIMING BAND' label is small gray text on a dark gray textured background.",
+            "Band 5: verdict, table and takeaways are clean and well spaced."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 78.0,
+              "summary": "Strong, legible editorial infographic with a consistent type hierarchy and good contrast. A few localized collisions: decorative track curves run through hero text, and a diagonal stripe cuts the classification table's speed column. There are also minor low-contrast captions and orphan wraps. Band edges are continuous crops, not clipping.",
+              "passed_checks": [
+                "No cut-off words or clipped card borders in any band",
+                "Primary headings and stat numerals have high contrast on dark panels",
+                "Arrow connectors (BUT/THEREFORE) are well-formed and attached to their text",
+                "Takeaways and verdict section have generous spacing and clear hierarchy",
+                "Gap chart bars, labels and values do not collide",
+                "Car illustrations are contained within their cards"
+              ],
+              "failed_checks": [
+                "Decorative track curve overlaps hero subtitle and body text",
+                "Diagonal stripe overlays the classification table data",
+                "Small low-contrast captions",
+                "Orphan word wraps"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Band 1, hero block (subtitle and 'Alesi built a lead...' line)",
+                  "issue": "The light track-curve stroke and gray road shape run directly through the subtitle and body paragraph, reducing legibility. A glossy blob also sits between 'HUNTS' and the title.",
+                  "fix": "Move the track graphic below the text block, or lower its opacity and mask it away from text. Remove the blob artifact near 'HUNTS'."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 4, Race Classification table (speed column)",
+                  "issue": "The diagonal light stripe and white line cross the SPEED values (e.g., 183.180, 177.996, 177.961), touching digits.",
+                  "fix": "Shift the decorative stripe outside the data columns or put it behind a solid row background."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 3, chart caption 'SCHUMACHER · BAR LENGTH PROPORTIONAL TO GAP'",
+                  "issue": "The caption sits on a curved gray track swoosh that crosses the lap 20 bar and value area, a mild background clash.",
+                  "fix": "Remove the swoosh behind the chart or give the chart a solid background."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 2, 'TIMING BAND' and 'PIT-LANE PENALTY CARD' labels, 'Schumacher 0.584 interval' caption",
+                  "issue": "Small gray text on a textured gray background has low contrast. The labels are ambiguous and tiny.",
+                  "fix": "Increase size and lightness, or drop the redundant labels."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 1 subtitle/body, Band 3 'GAP' arrow text",
+                  "issue": "Single-word orphan wraps ('2.684S WIN', 'in.', 'GAP') weaken the typographic polish.",
+                  "fix": "Tighten the copy or widen the text containers."
+                }
+              ],
+              "evidence": [
+                "Band 1: white curve crosses 'Alesi built a lead of about 30 seconds' line and the subtitle area.",
+                "Band 4: diagonal stripe passes through the 'SPEED' column at rows 5-8.",
+                "Band 3: 'GAP' orphaned on the second line of the BUT arrow text.",
+                "Band 2: 'TIMING BAND' label is small gray text on a dark gray textured background.",
+                "Band 5: verdict, table and takeaways are clean and well spaced."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 15.7
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 15.82
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 74.0,
+          "summary": "The redrawn timing graphics are largely faithful to the broadcast frames. The lap-20 leaderboard, the Frentzen jump-start penalty card, the Schumacher name banner and the 13.173 (12.717) gap overlay all match the source numbers. Weaknesses are a few mislabelled or invented elements, mainly the \"FINISH LINE\" caption on the lap-30 gap graphic and the 17.271 gap bar. The grid and car illustrations are generic and not drawn from the source.",
+          "passed_checks": [
+            "Lap 20 leaderboard values (Coulthard 29.871, Schumacher 32.083, Hill 32.986, Berger 33.725) match the source frame",
+            "Frentzen #30 Sauber Ford jump-start 10-second penalty card is faithfully redrawn",
+            "The lap 14 gap of 17.271 matches the source frame",
+            "The 13.173 (12.717) overlay is redrawn with Alesi 1 and Schumacher 2 in the correct positions",
+            "Schumacher Benetton Renault name banner and the winner result are consistent with the source",
+            "Labels are legible and the arrow-linked causal sequence (but/therefore) reads in correct order"
+          ],
+          "failed_checks": [
+            "The 13.173 (12.717) overlay is captioned 'FINISH LINE', which is not in the source frame; the frame shows Shell signage and a gap with Alesi still leading",
+            "The lap 14 and lap 18 bars show Schumacher as P4/P3, but the source frame labels Schumacher fourth at lap 14 (17.271) and lap 18 has no source frame",
+            "The grid cars are generic invented silhouettes, not from the source start-grid frame",
+            "The Williams, McLaren, Ferrari and Benetton team cards are decorative, and a Ferrari silhouette stands in for Alesi's lead",
+            "The 'Timing band' and 'Pit-lane penalty card' captions, the 0.584 interval and the 5.314/5.915 values are not verifiable from the sheet",
+            "The bar chart has no real axis, only an Alesi baseline, with three data points"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Section IV, finish-line gap graphic",
+              "issue": "The graphic is captioned 'FINISH LINE' and framed as the chase. The source is a mid-race gap overlay (13.173 / 12.717) taken at lap 30 remaining, so the caption is misleading.",
+              "fix": "Label it 'Gap at 30 laps remaining' and drop the finish-line caption."
+            },
+            {
+              "severity": "medium",
+              "location": "Section III bar chart",
+              "issue": "The lap 18 value (26.802) and the P3 tag have no visible source support. The chart implies a measured axis from only a few overlays.",
+              "fix": "Use only the values visible in source frames, or mark the extra values as taken from the data."
+            },
+            {
+              "severity": "low",
+              "location": "Section I grid cars",
+              "issue": "The four team cars are generic invented silhouettes. They are not redrawn from the start-grid frame, which shows Williams and Ferrari cars in rows.",
+              "fix": "Redraw the grid as the actual staggered two-column rows from the frame."
+            },
+            {
+              "severity": "low",
+              "location": "Section II timing band",
+              "issue": "The caption 'Schumacher 0.584 interval at Lap 4' and the Hill 5.915 figure are derived or not visible in the references.",
+              "fix": "Cite the source frame or remove the derived interval."
+            }
+          ],
+          "evidence": [
+            "Reference frame S291 45:18: Alesi 20 Laps, Coulthard 29.871, Hill 32.986, Berger 33.725. Band 3 reproduces these.",
+            "Reference frame C04F2 1:21:14: 1 Alesi 13.173 (12.717) 2 Schumacher. Band 4 captions this 'FINISH LINE'.",
+            "Reference frame S232 35:12: Alesi 14 Laps, Schumacher 4th, 17.271. Band 3 shows this as the lap 14 bar.",
+            "Reference frame C02F4: Frentzen 30 Sauber Ford jump start penalty 10 seconds. Band 2 redraws it faithfully."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 74.0,
+              "summary": "The redrawn timing graphics are largely faithful to the broadcast frames. The lap-20 leaderboard, the Frentzen jump-start penalty card, the Schumacher name banner and the 13.173 (12.717) gap overlay all match the source numbers. Weaknesses are a few mislabelled or invented elements, mainly the \"FINISH LINE\" caption on the lap-30 gap graphic and the 17.271 gap bar. The grid and car illustrations are generic and not drawn from the source.",
+              "passed_checks": [
+                "Lap 20 leaderboard values (Coulthard 29.871, Schumacher 32.083, Hill 32.986, Berger 33.725) match the source frame",
+                "Frentzen #30 Sauber Ford jump-start 10-second penalty card is faithfully redrawn",
+                "The lap 14 gap of 17.271 matches the source frame",
+                "The 13.173 (12.717) overlay is redrawn with Alesi 1 and Schumacher 2 in the correct positions",
+                "Schumacher Benetton Renault name banner and the winner result are consistent with the source",
+                "Labels are legible and the arrow-linked causal sequence (but/therefore) reads in correct order"
+              ],
+              "failed_checks": [
+                "The 13.173 (12.717) overlay is captioned 'FINISH LINE', which is not in the source frame; the frame shows Shell signage and a gap with Alesi still leading",
+                "The lap 14 and lap 18 bars show Schumacher as P4/P3, but the source frame labels Schumacher fourth at lap 14 (17.271) and lap 18 has no source frame",
+                "The grid cars are generic invented silhouettes, not from the source start-grid frame",
+                "The Williams, McLaren, Ferrari and Benetton team cards are decorative, and a Ferrari silhouette stands in for Alesi's lead",
+                "The 'Timing band' and 'Pit-lane penalty card' captions, the 0.584 interval and the 5.314/5.915 values are not verifiable from the sheet",
+                "The bar chart has no real axis, only an Alesi baseline, with three data points"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Section IV, finish-line gap graphic",
+                  "issue": "The graphic is captioned 'FINISH LINE' and framed as the chase. The source is a mid-race gap overlay (13.173 / 12.717) taken at lap 30 remaining, so the caption is misleading.",
+                  "fix": "Label it 'Gap at 30 laps remaining' and drop the finish-line caption."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Section III bar chart",
+                  "issue": "The lap 18 value (26.802) and the P3 tag have no visible source support. The chart implies a measured axis from only a few overlays.",
+                  "fix": "Use only the values visible in source frames, or mark the extra values as taken from the data."
+                },
+                {
+                  "severity": "low",
+                  "location": "Section I grid cars",
+                  "issue": "The four team cars are generic invented silhouettes. They are not redrawn from the start-grid frame, which shows Williams and Ferrari cars in rows.",
+                  "fix": "Redraw the grid as the actual staggered two-column rows from the frame."
+                },
+                {
+                  "severity": "low",
+                  "location": "Section II timing band",
+                  "issue": "The caption 'Schumacher 0.584 interval at Lap 4' and the Hill 5.915 figure are derived or not visible in the references.",
+                  "fix": "Cite the source frame or remove the derived interval."
+                }
+              ],
+              "evidence": [
+                "Reference frame S291 45:18: Alesi 20 Laps, Coulthard 29.871, Hill 32.986, Berger 33.725. Band 3 reproduces these.",
+                "Reference frame C04F2 1:21:14: 1 Alesi 13.173 (12.717) 2 Schumacher. Band 4 captions this 'FINISH LINE'.",
+                "Reference frame S232 35:12: Alesi 14 Laps, Schumacher 4th, 17.271. Band 3 shows this as the lap 14 bar.",
+                "Reference frame C02F4: Frentzen 30 Sauber Ford jump start penalty 10 seconds. Band 2 redraws it faithfully."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 18.61
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 18.74
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 78.0,
+          "summary": "The infographic borrows the FOCA timing-band cues well: yellow number chips, cyan secondary text, grey translucent bands, white track lines and a checkered flag. Overall it reads as a modern dark editorial poster rather than gritty 1995 broadcast footage. It also has a few SaaS-style tells, mainly a 2x2 KPI tile grid at the top and monospace data text.",
+          "passed_checks": [
+            "Yellow numbered position chips match the broadcast timing graphic",
+            "Yellow/cyan on dark-grey palette echoes the FOCA band and track-asphalt look",
+            "Race classification table reuses the reference columns and data",
+            "Track-line and checkered-flag motifs tie to the footage",
+            "Cohesive condensed-type identity across all bands",
+            "No icon-badge 3-column footer cards or timestamp pills"
+          ],
+          "failed_checks": [
+            "Top 2x2 KPI tile grid (2.684s, 1:21.180, etc.) is a dashboard tell",
+            "Clean vector flat look lacks the CRT/broadcast grain of the reference",
+            "Near-black polarity is darker than the grey-asphalt, daylight footage",
+            "Simplistic flat team-car icons feel generic"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Band 1 top stat tiles",
+              "issue": "KPI metric tile grid with icon-like badges is a generic SaaS dashboard pattern.",
+              "fix": "Replace with a timing-band style strip or one hero figure in the broadcast style."
+            },
+            {
+              "severity": "low",
+              "location": "Band 1 grid car icons",
+              "issue": "Flat, generic car glyphs are not from the footage's visual language.",
+              "fix": "Use timing-band driver rows or cropped broadcast-style cues instead."
+            },
+            {
+              "severity": "low",
+              "location": "Overall",
+              "issue": "Heavy near-black backdrop with a modern poster feel diverges from the grey, washed-out broadcast imagery.",
+              "fix": "Use more asphalt-grey and slightly desaturated surfaces with subtle grain."
+            }
+          ],
+          "evidence": [
+            "Position chips and classification table closely mirror the reference's yellow numbered boxes and columns",
+            "Top 2x2 stat tiles in band 1 look like KPI cards",
+            "Red/yellow/cyan divider stripes are an added motif not in the reference",
+            "Monospace numerals are used throughout, unlike the broadcast typeface"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 78.0,
+              "summary": "The infographic borrows the FOCA timing-band cues well: yellow number chips, cyan secondary text, grey translucent bands, white track lines and a checkered flag. Overall it reads as a modern dark editorial poster rather than gritty 1995 broadcast footage. It also has a few SaaS-style tells, mainly a 2x2 KPI tile grid at the top and monospace data text.",
+              "passed_checks": [
+                "Yellow numbered position chips match the broadcast timing graphic",
+                "Yellow/cyan on dark-grey palette echoes the FOCA band and track-asphalt look",
+                "Race classification table reuses the reference columns and data",
+                "Track-line and checkered-flag motifs tie to the footage",
+                "Cohesive condensed-type identity across all bands",
+                "No icon-badge 3-column footer cards or timestamp pills"
+              ],
+              "failed_checks": [
+                "Top 2x2 KPI tile grid (2.684s, 1:21.180, etc.) is a dashboard tell",
+                "Clean vector flat look lacks the CRT/broadcast grain of the reference",
+                "Near-black polarity is darker than the grey-asphalt, daylight footage",
+                "Simplistic flat team-car icons feel generic"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Band 1 top stat tiles",
+                  "issue": "KPI metric tile grid with icon-like badges is a generic SaaS dashboard pattern.",
+                  "fix": "Replace with a timing-band style strip or one hero figure in the broadcast style."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 1 grid car icons",
+                  "issue": "Flat, generic car glyphs are not from the footage's visual language.",
+                  "fix": "Use timing-band driver rows or cropped broadcast-style cues instead."
+                },
+                {
+                  "severity": "low",
+                  "location": "Overall",
+                  "issue": "Heavy near-black backdrop with a modern poster feel diverges from the grey, washed-out broadcast imagery.",
+                  "fix": "Use more asphalt-grey and slightly desaturated surfaces with subtle grain."
+                }
+              ],
+              "evidence": [
+                "Position chips and classification table closely mirror the reference's yellow numbered boxes and columns",
+                "Top 2x2 stat tiles in band 1 look like KPI cards",
+                "Red/yellow/cyan divider stripes are an added motif not in the reference",
+                "Monospace numerals are used throughout, unlike the broadcast typeface"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 19.69
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 19.81
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "medium",
+          "location": "Section II - The Start",
+          "issue": "The Frentzen jump-start penalty and the 'Schumacher and Hill within seconds' claim are unverifiable, and the section is thin. The 'Therefore' bridge to Alesi breaking away is weakly supported.",
+          "fix": "Ground the start section in specific moments from the opening-laps chapter, or drop the unsupported claims.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Section IV - The Hunt / Takeaway 02",
+          "issue": "The pass on Alesi has no lap or time given, and 'fastest lap drove the comeback' is asserted as cause without evidence. The 30-laps-remaining claim is unanchored.",
+          "fix": "Add the pass lap, the pit stop strategy and the gap progression from the chapters.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1, hero block (subtitle and 'Alesi built a lead...' line)",
+          "issue": "The light track-curve stroke and gray road shape run directly through the subtitle and body paragraph, reducing legibility. A glossy blob also sits between 'HUNTS' and the title.",
+          "fix": "Move the track graphic below the text block, or lower its opacity and mask it away from text. Remove the blob artifact near 'HUNTS'.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 4, Race Classification table (speed column)",
+          "issue": "The diagonal light stripe and white line cross the SPEED values (e.g., 183.180, 177.996, 177.961), touching digits.",
+          "fix": "Shift the decorative stripe outside the data columns or put it behind a solid row background.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Section IV, finish-line gap graphic",
+          "issue": "The graphic is captioned 'FINISH LINE' and framed as the chase. The source is a mid-race gap overlay (13.173 / 12.717) taken at lap 30 remaining, so the caption is misleading.",
+          "fix": "Label it 'Gap at 30 laps remaining' and drop the finish-line caption.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Section III bar chart",
+          "issue": "The lap 18 value (26.802) and the P3 tag have no visible source support. The chart implies a measured axis from only a few overlays.",
+          "fix": "Use only the values visible in source frames, or mark the extra values as taken from the data.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1 top stat tiles",
+          "issue": "KPI metric tile grid with icon-like badges is a generic SaaS dashboard pattern.",
+          "fix": "Replace with a timing-band style strip or one hero figure in the broadcast style.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Footer verdict",
+          "issue": "The closing repeats the hero stats (2.684s, 1:21.180, 30-second lead) with little new payoff such as the podium scene or post-race moment.",
+          "fix": "Include final-minutes details like the flag, the podium or the reactions.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Band 3, chart caption 'SCHUMACHER · BAR LENGTH PROPORTIONAL TO GAP'",
+          "issue": "The caption sits on a curved gray track swoosh that crosses the lap 20 bar and value area, a mild background clash.",
+          "fix": "Remove the swoosh behind the chart or give the chart a solid background.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 2, 'TIMING BAND' and 'PIT-LANE PENALTY CARD' labels, 'Schumacher 0.584 interval' caption",
+          "issue": "Small gray text on a textured gray background has low contrast. The labels are ambiguous and tiny.",
+          "fix": "Increase size and lightness, or drop the redundant labels.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 1 subtitle/body, Band 3 'GAP' arrow text",
+          "issue": "Single-word orphan wraps ('2.684S WIN', 'in.', 'GAP') weaken the typographic polish.",
+          "fix": "Tighten the copy or widen the text containers.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Section I grid cars",
+          "issue": "The four team cars are generic invented silhouettes. They are not redrawn from the start-grid frame, which shows Williams and Ferrari cars in rows.",
+          "fix": "Redraw the grid as the actual staggered two-column rows from the frame.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Section II timing band",
+          "issue": "The caption 'Schumacher 0.584 interval at Lap 4' and the Hill 5.915 figure are derived or not visible in the references.",
+          "fix": "Cite the source frame or remove the derived interval.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Band 1 grid car icons",
+          "issue": "Flat, generic car glyphs are not from the footage's visual language.",
+          "fix": "Use timing-band driver rows or cropped broadcast-style cues instead.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Overall",
+          "issue": "Heavy near-black backdrop with a modern poster feel diverges from the grey, washed-out broadcast imagery.",
+          "fix": "Use more asphalt-grey and slightly desaturated surfaces with subtle grain.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "infographic",
+        "images": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_5.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/infographic/band_5.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+        "visible_text": "[p_hero] Chronology Schumacher hunts down Alesi at the Nürburgring 1995 European Grand Prix: a 30-second deficit turned into a 2.684s win Alesi built a lead of about 30 seconds, but Schumacher's relentless pace reeled him in. 2 2.684s Alesi's gap to winner Schumacher FL 1:21.180 Schumacher's fastest lap of the race 1 1h39:59.044 Schumacher's winning race time 3 35.38s Coulthard's gap in third\n[p1] I · THE GRID Benetton's Man to Watch Schumacher's Benetton Renault lines up among the Williams, Ferrari and McLaren contenders, but the start shuffles the order right away. But the lights go out and the order shuffles\n[p2] II · THE START Seconds Apart, One Penalty Schumacher and Hill run within seconds early on, and Frentzen gets a jump-start penalty. The race starts to settle. Therefore , as the race settles, Alesi breaks away\n[p3] III · Alesi Escapes The Ferrari Lead Balloons Alesi stretches away at the front. Schumacher drops to 17.3s behind after 14 laps and 32.1s behind after 20 laps. But Schumacher's pace and strategy start closing the gap\n[p4] IV · THE HUNT Schumacher Reels Him In With 30 laps left, Schumacher's fastest laps erase the deficit. He closes onto Alesi's gearbox and passes him, so the lead is his. 30 laps remaining: the chase begins Fastest lap: 1:21.180 Schumacher passes Alesi for the lead Therefore he holds it to the flag\n[p5] V · THE FLAG Winner by 2.684 Seconds Schumacher wins in 1h39:59.044. Alesi finishes 2.684s behind and Coulthard is third, closing the comeback arc. Therefore: the comeback is complete.\n[p_footer] The Verdict · After 67 Laps Schumacher wins by 2.684s After 67 laps Schumacher beat Alesi, with Coulthard third. His 1:21.180 fastest lap turned Alesi's 30-second lead into defeat. 1 Schumacher +0.000 2 Alesi 2.684 3 Coulthard 3rd Fastest lap · 1:21.180 · 202.039 km/h Takeaways 01 Leads can evaporate A 32-second gap at lap 20 still wasn't enough to win. 02 Pace wins races Schumacher's 1:21.180 fastest lap drove the comeback. 03 Final margin Schumacher beat Alesi by 2.684s after 67 laps.",
+        "dom_hint": {
+          "passed": true,
+          "score": 10.0,
+          "violation_count": 0,
+          "failing_ids": [],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Nürburgring '95 — FOCA Timing Band",
+          "style_tier": "TIER_2_PARTIAL_CUE",
+          "plate_count": 7
+        },
+        "warnings": []
+      },
+      "elapsed_s": 20.19,
+      "errors": []
+    },
+    "charts": {
+      "ok": true,
+      "vertical": "charts",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 61.0,
+      "visual_score": 76.0,
+      "overall_score": 68.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 66.0,
+          "summary": "The set follows the right story: Schumacher chases Alesi and wins by 2.684s. Several pieces are weak or wrong. Chart 1 is a single number with no context. Chart 4 shows a truncated winning time that contradicts its own takeaway. The \"30-second lead\" claim in chart 4 is not backed by any plotted data. Chart 2 frames the top five as covered by 5 km/h, which is misleading. The climax is covered, but with factual drift.",
+          "passed_checks": [
+            "Topic aligned: 1995 European GP, Schumacher vs Alesi duel",
+            "Finish gap of 2.684s (chart_03) captures the story's payoff",
+            "No ad contamination",
+            "No entity duplication; each driver appears once per chart",
+            "Fastest lap of 1:21.180 is plausible and matches the takeaway"
+          ],
+          "failed_checks": [
+            "chart_04 winning time shown as 39:59.044 while the takeaway says 1h39:59.044",
+            "chart_04 takeaway claims Alesi's 30-second lead, which has no plotted support",
+            "chart_01 is a lone lap-counter number, not a real chart, and says little about the narrative",
+            "chart_02 'Top Five Covered by About 5 km/h' misleads, since the 178 km/h drivers are far behind, and the truncated axis exaggerates differences",
+            "chart_01 'Lowest count is the winner' footnote is a meaningless invented framing"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "chart_04 Winning time row",
+              "issue": "The displayed winning time 39:59.044 drops the 1 hour (1h39:59.044), and the data row's value of 2399.044 s is wrong. This misstates the result.",
+              "fix": "Show 1:39:59.044 and use a value of 5999.044 s."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_04 takeaway",
+              "issue": "The 'Alesi's 30-second lead' claim is not supported by any chart. Chart_01 only shows 30 laps remaining, and the takeaway conflates laps with seconds.",
+              "fix": "Remove the claim or plot a verified gap at a given lap."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01",
+              "issue": "A single lap counter (30 laps) is not a data series. The 'Lowest count is the winner' footnote and the title 'to close the gap' are invented framing, and no gap is shown.",
+              "fix": "Replace it with a verified gap-over-laps series or drop it."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02 title/axis",
+              "issue": "'About 5 km/h' is the spread across the top five, but the story is a 0.082 km/h duel between the top two. The truncated axis (178 to 183) also exaggerates the differences.",
+              "fix": "Retitle to emphasize the 0.08 km/h gap between Schumacher and Alesi."
+            }
+          ],
+          "evidence": [
+            "chart_03: Alesi 2.684s and Coulthard 35.382s back, correct climax grounded at 1:54:20",
+            "chart_04: the takeaway says 1h39:59.044 but the table displays 39:59.044",
+            "chart_01: shows only '30 LAPS' at 1:11:13, with no gap data",
+            "chart_02: averages 183.18/183.098/182.106/178.789/178.099 are plausible",
+            "No transcript is available, so the numbers cannot be verified from the speech"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "The set follows the right story: Schumacher chases Alesi and wins by 2.684s. Several pieces are weak or wrong. Chart 1 is a single number with no context. Chart 4 shows a truncated winning time that contradicts its own takeaway. The \"30-second lead\" claim in chart 4 is not backed by any plotted data. Chart 2 frames the top five as covered by 5 km/h, which is misleading. The climax is covered, but with factual drift.",
+              "passed_checks": [
+                "Topic aligned: 1995 European GP, Schumacher vs Alesi duel",
+                "Finish gap of 2.684s (chart_03) captures the story's payoff",
+                "No ad contamination",
+                "No entity duplication; each driver appears once per chart",
+                "Fastest lap of 1:21.180 is plausible and matches the takeaway"
+              ],
+              "failed_checks": [
+                "chart_04 winning time shown as 39:59.044 while the takeaway says 1h39:59.044",
+                "chart_04 takeaway claims Alesi's 30-second lead, which has no plotted support",
+                "chart_01 is a lone lap-counter number, not a real chart, and says little about the narrative",
+                "chart_02 'Top Five Covered by About 5 km/h' misleads, since the 178 km/h drivers are far behind, and the truncated axis exaggerates differences",
+                "chart_01 'Lowest count is the winner' footnote is a meaningless invented framing"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "chart_04 Winning time row",
+                  "issue": "The displayed winning time 39:59.044 drops the 1 hour (1h39:59.044), and the data row's value of 2399.044 s is wrong. This misstates the result.",
+                  "fix": "Show 1:39:59.044 and use a value of 5999.044 s."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_04 takeaway",
+                  "issue": "The 'Alesi's 30-second lead' claim is not supported by any chart. Chart_01 only shows 30 laps remaining, and the takeaway conflates laps with seconds.",
+                  "fix": "Remove the claim or plot a verified gap at a given lap."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01",
+                  "issue": "A single lap counter (30 laps) is not a data series. The 'Lowest count is the winner' footnote and the title 'to close the gap' are invented framing, and no gap is shown.",
+                  "fix": "Replace it with a verified gap-over-laps series or drop it."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02 title/axis",
+                  "issue": "'About 5 km/h' is the spread across the top five, but the story is a 0.082 km/h duel between the top two. The truncated axis (178 to 183) also exaggerates the differences.",
+                  "fix": "Retitle to emphasize the 0.08 km/h gap between Schumacher and Alesi."
+                }
+              ],
+              "evidence": [
+                "chart_03: Alesi 2.684s and Coulthard 35.382s back, correct climax grounded at 1:54:20",
+                "chart_04: the takeaway says 1h39:59.044 but the table displays 39:59.044",
+                "chart_01: shows only '30 LAPS' at 1:11:13, with no gap data",
+                "chart_02: averages 183.18/183.098/182.106/178.789/178.099 are plausible",
+                "No transcript is available, so the numbers cannot be verified from the speech"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 22.4
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 22.52
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 72.0,
+          "summary": "Typography is bold, high-contrast and mostly legible across all four charts. Several localized collisions and edge issues remain: gridlines cut through value labels in charts 2 and 3, the COULTHARD label touches its bar in chart 3, and time values sit flush against the right edge in chart 4. Chart 1 has a large empty area.",
+          "passed_checks": [
+            "Titles and subtitles are large, high-contrast and unclipped in all four charts",
+            "Chart 1 has no text collisions; table columns are cleanly aligned",
+            "Chart 2 driver labels and rank badges are clear and unclipped",
+            "Chart 4 table rows and footer legend are readable",
+            "Dark background gives strong contrast for the white, yellow and cyan text"
+          ],
+          "failed_checks": [
+            "Gridlines run through data value labels in chart 2 and chart 3",
+            "COULTHARD label collides with the bar start in chart 3",
+            "Time values are flush with the right edge of the row in chart 4",
+            "Chart 2 value labels are overlapped by tick gridlines and the 183.2 label sits near the right canvas edge",
+            "Small gray axis tick labels and footers are low in contrast and size"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Chart 3, COULTHARD row",
+              "issue": "The 'D' of COULTHARD touches or overlaps the left edge of the gradient bar and the 0 axis line. The bar's dark gradient start also makes the bar origin hard to read.",
+              "fix": "Add more gap between the label column and the axis. Use a solid bar fill instead of a gradient that fades into the background."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 3, value labels 2.684 and 35.38",
+              "issue": "The 10 and 40 gridlines pass through the digits '4' in 2.684 and '.' in 35.38, which reduces legibility.",
+              "fix": "Place the value labels on a background-colored halo or plate, or stop the gridlines behind the labels."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 2, value labels 182.1 and 183.1/183.2",
+              "issue": "The 183 and 182 gridlines run through the '1' of 182.1 and close to 183.1. The 183.2 label ends near the right canvas edge, which is a tight margin.",
+              "fix": "Add a label background halo, move the labels clear of the gridlines, and widen the right margin."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 4, time column",
+              "issue": "The values 1:21.180 and 39:59.044 sit flush against the right edge of the row with no padding. The last digit nearly touches the card edge.",
+              "fix": "Add right padding of about 24px inside the row cards."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 1, lower half",
+              "issue": "The large '30 LAPS REMAINING' block is oddly spaced and leaves wide empty space on the right. The footer caption is small, gray and low in contrast.",
+              "fix": "Rebalance the layout and enlarge or brighten the footnote."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 2 and 3 axis ticks",
+              "issue": "The gray axis tick numbers are small and dim against the dark background.",
+              "fix": "Lighten the tick text and increase its size."
+            }
+          ],
+          "evidence": [
+            "Chart 3: 'COULTHARD' ends exactly at the bar and axis start at x≈500, and the bar fades from dark brown.",
+            "Chart 3: the gridline at x≈725 cuts through '2.684' and the gridline at x≈1400 passes through '35.38'.",
+            "Chart 2: the gridline at x≈1575 crosses the '1' in '182.1' at about x≈1575.",
+            "Chart 4: '1:21.180' ends at x≈1808, against a card edge at x≈1810.",
+            "Chart 1: the right half of the '30 LAPS REMAINING' band is empty, and the footer caption is gray and small."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "Typography is bold, high-contrast and mostly legible across all four charts. Several localized collisions and edge issues remain: gridlines cut through value labels in charts 2 and 3, the COULTHARD label touches its bar in chart 3, and time values sit flush against the right edge in chart 4. Chart 1 has a large empty area.",
+              "passed_checks": [
+                "Titles and subtitles are large, high-contrast and unclipped in all four charts",
+                "Chart 1 has no text collisions; table columns are cleanly aligned",
+                "Chart 2 driver labels and rank badges are clear and unclipped",
+                "Chart 4 table rows and footer legend are readable",
+                "Dark background gives strong contrast for the white, yellow and cyan text"
+              ],
+              "failed_checks": [
+                "Gridlines run through data value labels in chart 2 and chart 3",
+                "COULTHARD label collides with the bar start in chart 3",
+                "Time values are flush with the right edge of the row in chart 4",
+                "Chart 2 value labels are overlapped by tick gridlines and the 183.2 label sits near the right canvas edge",
+                "Small gray axis tick labels and footers are low in contrast and size"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Chart 3, COULTHARD row",
+                  "issue": "The 'D' of COULTHARD touches or overlaps the left edge of the gradient bar and the 0 axis line. The bar's dark gradient start also makes the bar origin hard to read.",
+                  "fix": "Add more gap between the label column and the axis. Use a solid bar fill instead of a gradient that fades into the background."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 3, value labels 2.684 and 35.38",
+                  "issue": "The 10 and 40 gridlines pass through the digits '4' in 2.684 and '.' in 35.38, which reduces legibility.",
+                  "fix": "Place the value labels on a background-colored halo or plate, or stop the gridlines behind the labels."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 2, value labels 182.1 and 183.1/183.2",
+                  "issue": "The 183 and 182 gridlines run through the '1' of 182.1 and close to 183.1. The 183.2 label ends near the right canvas edge, which is a tight margin.",
+                  "fix": "Add a label background halo, move the labels clear of the gridlines, and widen the right margin."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 4, time column",
+                  "issue": "The values 1:21.180 and 39:59.044 sit flush against the right edge of the row with no padding. The last digit nearly touches the card edge.",
+                  "fix": "Add right padding of about 24px inside the row cards."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 1, lower half",
+                  "issue": "The large '30 LAPS REMAINING' block is oddly spaced and leaves wide empty space on the right. The footer caption is small, gray and low in contrast.",
+                  "fix": "Rebalance the layout and enlarge or brighten the footnote."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 2 and 3 axis ticks",
+                  "issue": "The gray axis tick numbers are small and dim against the dark background.",
+                  "fix": "Lighten the tick text and increase its size."
+                }
+              ],
+              "evidence": [
+                "Chart 3: 'COULTHARD' ends exactly at the bar and axis start at x≈500, and the bar fades from dark brown.",
+                "Chart 3: the gridline at x≈725 cuts through '2.684' and the gridline at x≈1400 passes through '35.38'.",
+                "Chart 2: the gridline at x≈1575 crosses the '1' in '182.1' at about x≈1575.",
+                "Chart 4: '1:21.180' ends at x≈1808, against a card edge at x≈1810.",
+                "Chart 1: the right half of the '30 LAPS REMAINING' band is empty, and the footer caption is gray and small."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 13.94
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.06
+        },
+        "charts_substance": {
+          "axis": "charts_substance",
+          "label": "Charts Substance",
+          "title": "Substantive Data & Chart Validity",
+          "group": "content",
+          "score": 56.0,
+          "summary": "Charts 2 and 3 are real race data and are mostly valid. Chart 1 is a single-number filler card. Chart 4 has a factual error in the winning time: it shows 39:59.044 and stores 2399.044 s, but the correct time is 1h39:59.044, about 5999 s. Chart 2 uses a truncated axis.",
+          "passed_checks": [
+            "Chart 3 bar chart starts at zero and the gaps are proportionate (2.684 s vs 35.38 s)",
+            "Chart 2 values match the data rows and the title's 5 km/h spread is accurate (183.18 − 178.099 ≈ 5.08)",
+            "Fastest lap 1:21.180 is consistent with its data row",
+            "No raw scientific-notation floats",
+            "Units are present on the speed and gap charts"
+          ],
+          "failed_checks": [
+            "Chart 1 is trivial: one number (30 laps) with a meaningless color bar and a nonsensical footer ('Lowest count is the winner')",
+            "Chart 4 winning time is wrong: it shows 39:59.044 with the hour dropped, and the data value 2399.044 s contradicts the takeaway's 1h39:59.044",
+            "Chart 2 axis is truncated at 178 and uses lollipop stems drawn from the baseline, which exaggerates differences",
+            "Chart 4 shows only a fastest-lap time beside a winning time, and the two are different quantities in the same TIME column"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "chart_04 winning time",
+              "issue": "Winning time is displayed as 39:59.044 and stored as 2399.044 s, but the race took 1h39:59.044 (about 5999 s). This is a factual and unit error that makes the winner look about an hour faster.",
+              "fix": "Display 1:39:59.044 and store the value as 5999.044 s."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01",
+              "issue": "A single lap-counter value is presented as a chart. It has no comparison or series, and the colored bar and 'lowest count wins' footer carry no meaning.",
+              "fix": "Replace it with a real gap-over-laps series, or drop the chart."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_02 axis",
+              "issue": "The axis starts at 178 km/h and the stems run from the baseline, so the visual gaps between drivers look larger than the data supports. The top two (183.18 vs 183.10) are also shown as 183.2 and 183.1.",
+              "fix": "Make the truncation explicit, or use a dot plot without stems. Show three decimals for the top two drivers."
+            },
+            {
+              "severity": "low",
+              "location": "chart_03 labels",
+              "issue": "Value precision is inconsistent (2.684 vs 35.38), and the chart has only two bars.",
+              "fix": "Use consistent decimals and add the other finishers' gaps."
+            }
+          ],
+          "evidence": [
+            "chart_04 renders 'WINNING TIME 39:59.044' while its takeaway states 1h39:59.044; the data value is 2399.044 s",
+            "chart_01 renders only '30 LAPS' with the footer 'Lowest count is the winner: fewer laps left'",
+            "chart_02 x-axis runs 178–183, with the Herbert dot at the 178 baseline",
+            "chart_03 bars are on a 0–40 scale and match 2.684 and 35.382"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 56.0,
+              "summary": "Charts 2 and 3 are real race data and are mostly valid. Chart 1 is a single-number filler card. Chart 4 has a factual error in the winning time: it shows 39:59.044 and stores 2399.044 s, but the correct time is 1h39:59.044, about 5999 s. Chart 2 uses a truncated axis.",
+              "passed_checks": [
+                "Chart 3 bar chart starts at zero and the gaps are proportionate (2.684 s vs 35.38 s)",
+                "Chart 2 values match the data rows and the title's 5 km/h spread is accurate (183.18 − 178.099 ≈ 5.08)",
+                "Fastest lap 1:21.180 is consistent with its data row",
+                "No raw scientific-notation floats",
+                "Units are present on the speed and gap charts"
+              ],
+              "failed_checks": [
+                "Chart 1 is trivial: one number (30 laps) with a meaningless color bar and a nonsensical footer ('Lowest count is the winner')",
+                "Chart 4 winning time is wrong: it shows 39:59.044 with the hour dropped, and the data value 2399.044 s contradicts the takeaway's 1h39:59.044",
+                "Chart 2 axis is truncated at 178 and uses lollipop stems drawn from the baseline, which exaggerates differences",
+                "Chart 4 shows only a fastest-lap time beside a winning time, and the two are different quantities in the same TIME column"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "chart_04 winning time",
+                  "issue": "Winning time is displayed as 39:59.044 and stored as 2399.044 s, but the race took 1h39:59.044 (about 5999 s). This is a factual and unit error that makes the winner look about an hour faster.",
+                  "fix": "Display 1:39:59.044 and store the value as 5999.044 s."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01",
+                  "issue": "A single lap-counter value is presented as a chart. It has no comparison or series, and the colored bar and 'lowest count wins' footer carry no meaning.",
+                  "fix": "Replace it with a real gap-over-laps series, or drop the chart."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_02 axis",
+                  "issue": "The axis starts at 178 km/h and the stems run from the baseline, so the visual gaps between drivers look larger than the data supports. The top two (183.18 vs 183.10) are also shown as 183.2 and 183.1.",
+                  "fix": "Make the truncation explicit, or use a dot plot without stems. Show three decimals for the top two drivers."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_03 labels",
+                  "issue": "Value precision is inconsistent (2.684 vs 35.38), and the chart has only two bars.",
+                  "fix": "Use consistent decimals and add the other finishers' gaps."
+                }
+              ],
+              "evidence": [
+                "chart_04 renders 'WINNING TIME 39:59.044' while its takeaway states 1h39:59.044; the data value is 2399.044 s",
+                "chart_01 renders only '30 LAPS' with the footer 'Lowest count is the winner: fewer laps left'",
+                "chart_02 x-axis runs 178–183, with the Herbert dot at the 178 baseline",
+                "chart_03 bars are on a 0–40 scale and match 2.684 and 35.382"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 15.1
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 15.22
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 80.0,
+          "summary": "The charts share a coherent identity with the reference. The palette is dark charcoal with F1 broadcast yellow and cyan, and the yellow numbered position boxes echo the on-screen timing tower. Condensed bold type suits the broadcast graphics. Slop tells are mild: monospace values, grey card tiles, and a tri-color stripe. The charts are cleaner and more modern than the grainy 90s VHS footage.",
+          "passed_checks": [
+            "Yellow/cyan/white on dark palette matches the broadcast graphics in the reference",
+            "Yellow numbered position boxes directly echo the timing-tower style",
+            "Consistent dark polarity and condensed typography across all four charts",
+            "No icon-badge footer grids or KPI tile dashboards",
+            "Real data presented without decorative filler"
+          ],
+          "failed_checks": [
+            "Surface is flat and digital, with no texture or grain from the 1995 broadcast footage",
+            "Monospace values and clock readouts lean toward a dashboard look",
+            "Chart 3 has two grey rounded-looking summary cards that repeat the bar values, which is a SaaS-style tell",
+            "Chart 1 has a redundant tri-color stripe and a table-card layout with a redundant big-number row"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "chart_03 bottom cards",
+              "issue": "Two grey stat cards duplicate the bar values, so they read as a generic KPI card pair.",
+              "fix": "Remove the cards or fold the values into the bar labels in the broadcast-graphic style."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01",
+              "issue": "The table-card layout plus the big '30' and a decorative red/yellow/cyan stripe feels templated and redundant.",
+              "fix": "Use a single lap-counter graphic styled like the on-screen LAP display."
+            },
+            {
+              "severity": "low",
+              "location": "all charts",
+              "issue": "The surface is clean and flat, with no texture or broadcast grain to tie it to the retro footage.",
+              "fix": "Add subtle scanline or grain texture and slightly warmer tones."
+            },
+            {
+              "severity": "low",
+              "location": "chart_03 Coulthard bar",
+              "issue": "The gradient fill on the bar is a stylistic departure from the flat broadcast look.",
+              "fix": "Use a solid fill."
+            }
+          ],
+          "evidence": [
+            "Chart 1-4: top yellow bar, bold condensed white/yellow titles, cyan subtitles on near-black",
+            "Chart 2: yellow square rank badges match the yellow rank boxes in the reference classification tables",
+            "Reference sheet shows yellow/cyan text on dark lower-third graphics",
+            "Chart 3: grey rectangular cards at the bottom",
+            "Chart 1: red/yellow/cyan stripe divider"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The charts share a coherent identity with the reference. The palette is dark charcoal with F1 broadcast yellow and cyan, and the yellow numbered position boxes echo the on-screen timing tower. Condensed bold type suits the broadcast graphics. Slop tells are mild: monospace values, grey card tiles, and a tri-color stripe. The charts are cleaner and more modern than the grainy 90s VHS footage.",
+              "passed_checks": [
+                "Yellow/cyan/white on dark palette matches the broadcast graphics in the reference",
+                "Yellow numbered position boxes directly echo the timing-tower style",
+                "Consistent dark polarity and condensed typography across all four charts",
+                "No icon-badge footer grids or KPI tile dashboards",
+                "Real data presented without decorative filler"
+              ],
+              "failed_checks": [
+                "Surface is flat and digital, with no texture or grain from the 1995 broadcast footage",
+                "Monospace values and clock readouts lean toward a dashboard look",
+                "Chart 3 has two grey rounded-looking summary cards that repeat the bar values, which is a SaaS-style tell",
+                "Chart 1 has a redundant tri-color stripe and a table-card layout with a redundant big-number row"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "chart_03 bottom cards",
+                  "issue": "Two grey stat cards duplicate the bar values, so they read as a generic KPI card pair.",
+                  "fix": "Remove the cards or fold the values into the bar labels in the broadcast-graphic style."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01",
+                  "issue": "The table-card layout plus the big '30' and a decorative red/yellow/cyan stripe feels templated and redundant.",
+                  "fix": "Use a single lap-counter graphic styled like the on-screen LAP display."
+                },
+                {
+                  "severity": "low",
+                  "location": "all charts",
+                  "issue": "The surface is clean and flat, with no texture or broadcast grain to tie it to the retro footage.",
+                  "fix": "Add subtle scanline or grain texture and slightly warmer tones."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_03 Coulthard bar",
+                  "issue": "The gradient fill on the bar is a stylistic departure from the flat broadcast look.",
+                  "fix": "Use a solid fill."
+                }
+              ],
+              "evidence": [
+                "Chart 1-4: top yellow bar, bold condensed white/yellow titles, cyan subtitles on near-black",
+                "Chart 2: yellow square rank badges match the yellow rank boxes in the reference classification tables",
+                "Reference sheet shows yellow/cyan text on dark lower-third graphics",
+                "Chart 3: grey rectangular cards at the bottom",
+                "Chart 1: red/yellow/cyan stripe divider"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 12.43
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 12.55
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "chart_04 Winning time row",
+          "issue": "The displayed winning time 39:59.044 drops the 1 hour (1h39:59.044), and the data row's value of 2399.044 s is wrong. This misstates the result.",
+          "fix": "Show 1:39:59.044 and use a value of 5999.044 s.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "high",
+          "location": "chart_04 winning time",
+          "issue": "Winning time is displayed as 39:59.044 and stored as 2399.044 s, but the race took 1h39:59.044 (about 5999 s). This is a factual and unit error that makes the winner look about an hour faster.",
+          "fix": "Display 1:39:59.044 and store the value as 5999.044 s.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_04 takeaway",
+          "issue": "The 'Alesi's 30-second lead' claim is not supported by any chart. Chart_01 only shows 30 laps remaining, and the takeaway conflates laps with seconds.",
+          "fix": "Remove the claim or plot a verified gap at a given lap.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01",
+          "issue": "A single lap counter (30 laps) is not a data series. The 'Lowest count is the winner' footnote and the title 'to close the gap' are invented framing, and no gap is shown.",
+          "fix": "Replace it with a verified gap-over-laps series or drop it.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 3, COULTHARD row",
+          "issue": "The 'D' of COULTHARD touches or overlaps the left edge of the gradient bar and the 0 axis line. The bar's dark gradient start also makes the bar origin hard to read.",
+          "fix": "Add more gap between the label column and the axis. Use a solid bar fill instead of a gradient that fades into the background.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 3, value labels 2.684 and 35.38",
+          "issue": "The 10 and 40 gridlines pass through the digits '4' in 2.684 and '.' in 35.38, which reduces legibility.",
+          "fix": "Place the value labels on a background-colored halo or plate, or stop the gridlines behind the labels.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 2, value labels 182.1 and 183.1/183.2",
+          "issue": "The 183 and 182 gridlines run through the '1' of 182.1 and close to 183.1. The 183.2 label ends near the right canvas edge, which is a tight margin.",
+          "fix": "Add a label background halo, move the labels clear of the gridlines, and widen the right margin.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01",
+          "issue": "A single lap-counter value is presented as a chart. It has no comparison or series, and the colored bar and 'lowest count wins' footer carry no meaning.",
+          "fix": "Replace it with a real gap-over-laps series, or drop the chart.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_02 axis",
+          "issue": "The axis starts at 178 km/h and the stems run from the baseline, so the visual gaps between drivers look larger than the data supports. The top two (183.18 vs 183.10) are also shown as 183.2 and 183.1.",
+          "fix": "Make the truncation explicit, or use a dot plot without stems. Show three decimals for the top two drivers.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 bottom cards",
+          "issue": "Two grey stat cards duplicate the bar values, so they read as a generic KPI card pair.",
+          "fix": "Remove the cards or fold the values into the bar labels in the broadcast-graphic style.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01",
+          "issue": "The table-card layout plus the big '30' and a decorative red/yellow/cyan stripe feels templated and redundant.",
+          "fix": "Use a single lap-counter graphic styled like the on-screen LAP display.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02 title/axis",
+          "issue": "'About 5 km/h' is the spread across the top five, but the story is a 0.082 km/h duel between the top two. The truncated axis (178 to 183) also exaggerates the differences.",
+          "fix": "Retitle to emphasize the 0.08 km/h gap between Schumacher and Alesi.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 4, time column",
+          "issue": "The values 1:21.180 and 39:59.044 sit flush against the right edge of the row with no padding. The last digit nearly touches the card edge.",
+          "fix": "Add right padding of about 24px inside the row cards.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 1, lower half",
+          "issue": "The large '30 LAPS REMAINING' block is oddly spaced and leaves wide empty space on the right. The footer caption is small, gray and low in contrast.",
+          "fix": "Rebalance the layout and enlarge or brighten the footnote.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 2 and 3 axis ticks",
+          "issue": "The gray axis tick numbers are small and dim against the dark background.",
+          "fix": "Lighten the tick text and increase its size.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "chart_03 labels",
+          "issue": "Value precision is inconsistent (2.684 vs 35.38), and the chart has only two bars.",
+          "fix": "Use consistent decimals and add the other finishers' gaps.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "all charts",
+          "issue": "The surface is clean and flat, with no texture or broadcast grain to tie it to the retro footage.",
+          "fix": "Add subtle scanline or grain texture and slightly warmer tones.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "chart_03 Coulthard bar",
+          "issue": "The gradient fill on the bar is a stylistic departure from the flat broadcast look.",
+          "fix": "Use a solid fill.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "charts",
+        "images": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_03.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_04.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_03.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_04.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_03.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_04.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_03.jpg",
+          "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/eval_visuals/charts/chart_04.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_233436_47e2b9ac0594/session/diagram_refs_sheet.jpg",
+        "visible_text": "[chart_01 | html_svg/table_card] 30 Laps Left to Close the Gap — With 30 laps still to run, Schumacher had plenty of race left to go after Alesi. | rows=[{\"label\": \"Laps remaining\", \"value\": 30.0, \"unit\": \"LAPS\", \"display_text\": \"30 LAPS\", \"timestamp\": \"1:11:13\"}]\n[chart_02 | html_svg/dot_plot] Top Five Covered by About 5 km/h — Schumacher's 183.180 km/h average was only 0.082 km/h faster than Alesi's. | rows=[{\"label\": \"Schumacher\", \"value\": 183.18, \"unit\": \"number\", \"display_text\": \"183.2\", \"timestamp\": \"1:54:20\"}, {\"label\": \"Alesi\", \"value\": 183.098, \"unit\": \"number\", \"display_text\": \"183.1\", \"timestamp\": \"1:54:20\"}, {\"label\": \"Coulthard\", \"value\": 182.106, \"unit\": \"number\", \"display_text\": \"182.1\", \"timestamp\": \"1:54:20\"}, {\"label\": \"Barrichello\", \"value\": 178.789, \"unit\": \"number\", \"display_text\": \"178.8\", \"timestamp\": \"1:54:20\"}, {\"label\": \"Herbert\", \"value\": 178.099, \"unit\": \"number\", \"display_text\": \"178.1\", \"timestamp\": \"1:54:20\"}]\n[chart_03 | html_svg/bar] Alesi 2.7s Back, Coulthard 35s — Alesi finished just 2.684s behind Schumacher. Coulthard was 35.382s back. | rows=[{\"label\": \"Alesi\", \"value\": 2.684, \"unit\": \"number\", \"display_text\": \"2.684\", \"timestamp\": \"1:54:20\"}, {\"label\": \"Coulthard\", \"value\": 35.382, \"unit\": \"number\", \"display_text\": \"35.38\", \"timestamp\": \"1:54:20\"}]\n[chart_04 | html_svg/table_card] Schumacher's Win and Fastest Lap — Schumacher won in 1h39:59.044 and set the fastest lap, a 1:21.180 at 202.039 km/h. He turned Alesi's 30-second lead from the middle of the race into a 2.684s defeat. | rows=[{\"label\": \"Fastest lap\", \"value\": 81.18, \"unit\": \"s\", \"display_text\": \"1:21.180\", \"timestamp\": \"1:38:17\"}, {\"label\": \"Winning time\", \"value\": 2399.044, \"unit\": \"s\", \"display_text\": \"39:59.044\", \"timestamp\": \"1:54:20\"}]",
+        "dom_hint": null,
+        "manifest_summary": {
+          "tier": "T2",
+          "chart_strategy": "QUANTITATIVE_SERIES",
+          "data_policy": "standard",
+          "honest_notice": null,
+          "chart_count": 4,
+          "charts": [
+            {
+              "chart_id": "chart_01",
+              "title": "30 Laps Left to Close the Gap",
+              "subtitle": "Lap counter shown during the chase",
+              "takeaway": "With 30 laps still to run, Schumacher had plenty of race left to go after Alesi.",
+              "chart_kind": "table_card",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Laps remaining",
+                  "value": 30.0,
+                  "unit": "LAPS",
+                  "display_text": "30 LAPS",
+                  "timestamp": "1:11:13"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_02",
+              "title": "Top Five Covered by About 5 km/h",
+              "subtitle": "Average race speed, km/h",
+              "takeaway": "Schumacher's 183.180 km/h average was only 0.082 km/h faster than Alesi's.",
+              "chart_kind": "dot_plot",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Schumacher",
+                  "value": 183.18,
+                  "unit": "number",
+                  "display_text": "183.2",
+                  "timestamp": "1:54:20"
+                },
+                {
+                  "label": "Alesi",
+                  "value": 183.098,
+                  "unit": "number",
+                  "display_text": "183.1",
+                  "timestamp": "1:54:20"
+                },
+                {
+                  "label": "Coulthard",
+                  "value": 182.106,
+                  "unit": "number",
+                  "display_text": "182.1",
+                  "timestamp": "1:54:20"
+                },
+                {
+                  "label": "Barrichello",
+                  "value": 178.789,
+                  "unit": "number",
+                  "display_text": "178.8",
+                  "timestamp": "1:54:20"
+                },
+                {
+                  "label": "Herbert",
+                  "value": 178.099,
+                  "unit": "number",
+                  "display_text": "178.1",
+                  "timestamp": "1:54:20"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_03",
+              "title": "Alesi 2.7s Back, Coulthard 35s",
+              "subtitle": "Gap to the winner at the finish, seconds",
+              "takeaway": "Alesi finished just 2.684s behind Schumacher. Coulthard was 35.382s back.",
+              "chart_kind": "bar",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Alesi",
+                  "value": 2.684,
+                  "unit": "number",
+                  "display_text": "2.684",
+                  "timestamp": "1:54:20"
+                },
+                {
+                  "label": "Coulthard",
+                  "value": 35.382,
+                  "unit": "number",
+                  "display_text": "35.38",
+                  "timestamp": "1:54:20"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_04",
+              "title": "Schumacher's Win and Fastest Lap",
+              "subtitle": "Official classification after 67 laps",
+              "takeaway": "Schumacher won in 1h39:59.044 and set the fastest lap, a 1:21.180 at 202.039 km/h. He turned Alesi's 30-second lead from the middle of the race into a 2.684s defeat.",
+              "chart_kind": "table_card",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Fastest lap",
+                  "value": 81.18,
+                  "unit": "s",
+                  "display_text": "1:21.180",
+                  "timestamp": "1:38:17"
+                },
+                {
+                  "label": "Winning time",
+                  "value": 2399.044,
+                  "unit": "s",
+                  "display_text": "39:59.044",
+                  "timestamp": "1:54:20"
+                }
+              ]
+            }
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 22.59,
+      "errors": []
+    }
+  }
+}

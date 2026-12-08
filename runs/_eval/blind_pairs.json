@@ -1,0 +1,140 @@
+{
+  "bp_123bdcc35d684551b6b311246e133c45": {
+    "pair_token": "bp_123bdcc35d684551b6b311246e133c45",
+    "slug": "8a86e049_relativity_is_so_much_weir",
+    "vertical": "infographic",
+    "left_snapshot_id": "20261208_210313_01841e631a31",
+    "right_snapshot_id": "20261208_222649_22501ac549e9",
+    "created_at": "2026-12-08T22:50:07Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:50:58Z"
+  },
+  "bp_7c0a217bff45460ea6b663a36795254c": {
+    "pair_token": "bp_7c0a217bff45460ea6b663a36795254c",
+    "slug": "8a86e049_relativity_is_so_much_weir",
+    "vertical": "charts",
+    "left_snapshot_id": "20261208_222649_22501ac549e9",
+    "right_snapshot_id": "20261208_210313_01841e631a31",
+    "created_at": "2026-12-08T22:51:42Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:51:56Z"
+  },
+  "bp_7cc15d5b022c4b1e86832f7d71012c54": {
+    "pair_token": "bp_7cc15d5b022c4b1e86832f7d71012c54",
+    "slug": "4a90c198_steve_vai_guitar_lesson",
+    "vertical": "deck",
+    "left_snapshot_id": "20261208_224251_455579e596ce",
+    "right_snapshot_id": "20261208_211601_cfbe27a68074",
+    "created_at": "2026-12-08T22:52:04Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:52:18Z"
+  },
+  "bp_bf8d2c8468f2499fa19f394d2727d9e0": {
+    "pair_token": "bp_bf8d2c8468f2499fa19f394d2727d9e0",
+    "slug": "8a86e049_relativity_is_so_much_weir",
+    "vertical": "deck",
+    "left_snapshot_id": "20261208_222649_22501ac549e9",
+    "right_snapshot_id": "20261208_210313_01841e631a31",
+    "created_at": "2026-12-08T22:52:23Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:52:50Z"
+  },
+  "bp_2933a5b07c6a4f308804bc820a6a2b31": {
+    "pair_token": "bp_2933a5b07c6a4f308804bc820a6a2b31",
+    "slug": "4a90c198_steve_vai_guitar_lesson",
+    "vertical": "charts",
+    "left_snapshot_id": "20261208_224251_455579e596ce",
+    "right_snapshot_id": "20261208_211601_cfbe27a68074",
+    "created_at": "2026-12-08T22:52:53Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:53:01Z"
+  },
+  "bp_c6b24de5a6754ec495e4294def37bf69": {
+    "pair_token": "bp_c6b24de5a6754ec495e4294def37bf69",
+    "slug": "3f446da1_jacob_tsimerman_some_new_r",
+    "vertical": "charts",
+    "left_snapshot_id": "20261208_210827_8ce2bd530b6e",
+    "right_snapshot_id": "20261208_223507_5cbc775c5a6f",
+    "created_at": "2026-12-08T22:53:02Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:53:44Z"
+  },
+  "bp_ab2da1fcb45f4501903371f3bd4838f6": {
+    "pair_token": "bp_ab2da1fcb45f4501903371f3bd4838f6",
+    "slug": "3f446da1_jacob_tsimerman_some_new_r",
+    "vertical": "deck",
+    "left_snapshot_id": "20261208_210827_8ce2bd530b6e",
+    "right_snapshot_id": "20261208_223507_5cbc775c5a6f",
+    "created_at": "2026-12-08T22:53:46Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:54:05Z"
+  },
+  "bp_f203e8aa3afa4d48b567a7ce7f5987b2": {
+    "pair_token": "bp_f203e8aa3afa4d48b567a7ce7f5987b2",
+    "slug": "4a90c198_steve_vai_guitar_lesson",
+    "vertical": "infographic",
+    "left_snapshot_id": "20261208_211601_cfbe27a68074",
+    "right_snapshot_id": "20261208_224251_455579e596ce",
+    "created_at": "2026-12-08T22:54:08Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:54:15Z"
+  },
+  "bp_e3a6c556bbc240e58fb9bada1d70e1ea": {
+    "pair_token": "bp_e3a6c556bbc240e58fb9bada1d70e1ea",
+    "slug": "3f446da1_jacob_tsimerman_some_new_r",
+    "vertical": "infographic",
+    "left_snapshot_id": "20261208_210827_8ce2bd530b6e",
+    "right_snapshot_id": "20261208_223507_5cbc775c5a6f",
+    "created_at": "2026-12-08T22:56:41Z",
+    "resolved": false
+  },
+  "bp_04523820779342b4bb508ca33c9f277c": {
+    "pair_token": "bp_04523820779342b4bb508ca33c9f277c",
+    "slug": "3f446da1_jacob_tsimerman_some_new_r",
+    "vertical": "infographic",
+    "left_snapshot_id": "20261208_210827_8ce2bd530b6e",
+    "right_snapshot_id": "20261208_223507_5cbc775c5a6f",
+    "created_at": "2026-12-08T22:56:45Z",
+    "resolved": false
+  },
+  "bp_b0294b05dede4f01acac616109472277": {
+    "pair_token": "bp_b0294b05dede4f01acac616109472277",
+    "slug": "3f446da1_jacob_tsimerman_some_new_r",
+    "vertical": "infographic",
+    "left_snapshot_id": "20261208_223507_5cbc775c5a6f",
+    "right_snapshot_id": "20261208_210827_8ce2bd530b6e",
+    "created_at": "2026-12-08T22:56:46Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T22:57:09Z"
+  },
+  "bp_1f86a98f12454f5e8a631b338c12fd06": {
+    "pair_token": "bp_1f86a98f12454f5e8a631b338c12fd06",
+    "slug": "2c037db8_f1_classics_1995_european_",
+    "vertical": "deck",
+    "left_snapshot_id": "20261208_233436_47e2b9ac0594",
+    "right_snapshot_id": "20261208_232053_959909151b75",
+    "created_at": "2026-12-08T23:43:51Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T23:44:12Z"
+  },
+  "bp_8fe647ebfda6442886cb7569b63b3a51": {
+    "pair_token": "bp_8fe647ebfda6442886cb7569b63b3a51",
+    "slug": "2c037db8_f1_classics_1995_european_",
+    "vertical": "charts",
+    "left_snapshot_id": "20261208_232053_959909151b75",
+    "right_snapshot_id": "20261208_233436_47e2b9ac0594",
+    "created_at": "2026-12-08T23:44:16Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T23:44:35Z"
+  },
+  "bp_578d3d2a3efe4bbcb7145aa5892d9a0d": {
+    "pair_token": "bp_578d3d2a3efe4bbcb7145aa5892d9a0d",
+    "slug": "2c037db8_f1_classics_1995_european_",
+    "vertical": "infographic",
+    "left_snapshot_id": "20261208_233436_47e2b9ac0594",
+    "right_snapshot_id": "20261208_232053_959909151b75",
+    "created_at": "2026-12-08T23:44:36Z",
+    "resolved": true,
+    "resolved_at": "2026-12-08T23:45:13Z"
+  }
+}

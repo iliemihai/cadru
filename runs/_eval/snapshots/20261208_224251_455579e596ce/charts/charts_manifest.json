@@ -1,0 +1,1075 @@
+{
+  "ok": true,
+  "status": "ok",
+  "tier": "T2",
+  "mode": "VISUAL_MATRICES_AND_STRUCTURES",
+  "slug": "4a90c198_steve_vai_guitar_lesson",
+  "title": "Steve Vai: From Goal to Freedom",
+  "summary": "Three structures from Vai's lesson: the order in which skills are built, the slow-practice prescription, and a comparison of the right and wrong ways to play vibrato and approach speed.",
+  "narrative_arc": "Set a goal, build basics, practice slowly and perfectly, control bends and vibrato, then find your own voice and freedom.",
+  "story_acts": [
+    "01 · BUILD",
+    "02 · APPLY"
+  ],
+  "spec_hash": "8e40633fb638eacfb0d92cbdc86ba589993b9596c9cd78e59272c4fc0d55f5e8",
+  "kit_hash": "16762c390f39d21f78e9cf1837b3ffa526efd7aa6c8b78e379e4fcdee96702c8",
+  "style_kit_used": true,
+  "archetype_id": "product-spotlight",
+  "data_policy": "standard",
+  "theme_family": "product-spotlight",
+  "style_tokens": {
+    "bg_canvas": "#f5f6fb",
+    "surface": "#ffffff",
+    "surface_alt": "#eef0fb",
+    "dark_panel": "#131629",
+    "ink_surface": "#141828",
+    "ink_muted": "#4c5368",
+    "ink_dark": "#f6f7fc",
+    "line": "#d3d8ec",
+    "accent": "#3f38c9",
+    "accent_fill": "#030303",
+    "metric_surface": "#030303",
+    "brand_mode": "ARCHETYPE_DEFAULT",
+    "warm": "#302219",
+    "cool": "#16110d",
+    "chart_grid": "#e0e4f2",
+    "pos_green": "#0a704a",
+    "neg_red": "#be1f3c",
+    "chart_categorical": [
+      "#030303",
+      "#16110d",
+      "#302219",
+      "#5a341c",
+      "#936c50",
+      "#174ea6"
+    ]
+  },
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "dropped_fact_ids": [],
+  "key_figures": [
+    {
+      "fact_id": "F001",
+      "entity": "it's pushing",
+      "period": "",
+      "display_text": "90%",
+      "value": 90.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 712.3,
+        "timecode": "11:52",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "And it's hard to do sometimes, because we're always, you know, can be uptight, we play hard, and we push hard, but it's pushing 90%, and not 100%.",
+        "speaker": null,
+        "label": "🎙 Spoken 11:52"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 712.3,
+          "quote": "And it's hard to do sometimes, because we're always, you know, can be uptight, we play hard, and we push hard, but it's pushing 90%, and not 100%.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F002",
+      "entity": "I played guitar",
+      "period": "",
+      "display_text": "7 years",
+      "value": 7.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1109.3,
+        "timecode": "18:29",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I played the guitar for seven years before I understood what it meant to lock with a groove.",
+        "speaker": null,
+        "label": "🎙 Spoken 18:29"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1109.3,
+          "quote": "I played the guitar for seven years before I understood what it meant to lock with a groove.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F003",
+      "entity": "That's really",
+      "period": "",
+      "display_text": "99%",
+      "value": 99.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1211.8,
+        "timecode": "20:12",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "That's really 99% of it.",
+        "speaker": null,
+        "label": "🎙 Spoken 20:12"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1211.8,
+          "quote": "That's really 99% of it.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F004",
+      "entity": "what all mental",
+      "period": "",
+      "display_text": "99%",
+      "value": 99.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1213.1,
+        "timecode": "20:13",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "99% of what you do is all mental, because the physical is more of an expression of what you're thinking.",
+        "speaker": null,
+        "label": "🎙 Spoken 20:13"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1213.1,
+          "quote": "99% of what you do is all mental, because the physical is more of an expression of what you're thinking.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F005",
+      "entity": "",
+      "period": "",
+      "display_text": "30 min",
+      "value": 30.0,
+      "unit": "min",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1407.0,
+        "timecode": "23:27",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "See, if I do this long enough, 15, 20, 30 minutes, eventually, I'm gonna come up with some really cool stuff, you know?",
+        "speaker": null,
+        "label": "🎙 Spoken 23:27"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1407.0,
+          "quote": "See, if I do this long enough, 15, 20, 30 minutes, eventually, I'm gonna come up with some really cool stuff, you know?",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F006",
+      "entity": "",
+      "period": "",
+      "display_text": "2 minutes",
+      "value": 2.0,
+      "unit": "minutes",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1648.4,
+        "timecode": "27:28",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "or two minutes, it's hard.",
+        "speaker": null,
+        "label": "🎙 Spoken 27:28"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1648.4,
+          "quote": "or two minutes, it's hard.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F007",
+      "entity": "",
+      "period": "",
+      "display_text": "31 years",
+      "value": 31.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 2578.1,
+        "timecode": "42:58",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I gotta tell you, you know, I've been in the music business for 30, 31 years, and I like it.",
+        "speaker": null,
+        "label": "🎙 Spoken 42:58"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 2578.1,
+          "quote": "I gotta tell you, you know, I've been in the music business for 30, 31 years, and I like it.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F008",
+      "entity": "I listened music least",
+      "period": "",
+      "display_text": "9 years",
+      "value": 9.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 2878.2,
+        "timecode": "47:58",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I'm your big fan, and I listened to your music for at least nine years since when I started to play guitar also.",
+        "speaker": null,
+        "label": "🎙 Spoken 47:58"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 2878.2,
+          "quote": "I'm your big fan, and I listened to your music for at least nine years since when I started to play guitar also.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F009",
+      "entity": "I've playing seven",
+      "period": "",
+      "display_text": "8 years",
+      "value": 8.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 2896.4,
+        "timecode": "48:16",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "But, you know, I've been playing for seven or eight years, but I didn't see any progress that I expected to see, such as my speed on tabs and accuracy of playing.",
+        "speaker": null,
+        "label": "🎙 Spoken 48:16"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 2896.4,
+          "quote": "But, you know, I've been playing for seven or eight years, but I didn't see any progress that I expected to see, such as my speed on tabs and accuracy of playing.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F010",
+      "entity": "ago",
+      "period": "",
+      "display_text": "30 years",
+      "value": 30.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 3159.1,
+        "timecode": "52:39",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "This was 30 years ago.",
+        "speaker": null,
+        "label": "🎙 Spoken 52:39"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 3159.1,
+          "quote": "This was 30 years ago.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F011",
+      "entity": "ago",
+      "period": "",
+      "display_text": "31 years",
+      "value": 31.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 3160.6,
+        "timecode": "52:41",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "And 31 years ago.",
+        "speaker": null,
+        "label": "🎙 Spoken 52:41"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 3160.6,
+          "quote": "And 31 years ago.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    }
+  ],
+  "seconds": 74.3,
+  "charts": [
+    {
+      "chart_id": "chart_01",
+      "title": "Skill Progression Roadmap",
+      "subtitle": "The order in which the lesson builds each skill",
+      "takeaway": "Each skill rests on the one before it. Together they lead to a personal vocabulary, and Vai ends by calling music real freedom for the imagination.",
+      "chart_kind": "process_ladder",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "07:41",
+      "timestamp_s": 461.4,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 461.4,
+        "timecode": "07:41",
+        "shot_id": "F0005",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Visual diagram: Irvestwm · $1 · 07AS IIII&HMI- (07:41)",
+        "label": "◫ Source overlay 07:41"
+      },
+      "source_quote": "So identifying with a goal is so important, and like I say, your goal can be anything",
+      "svg_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01.svg?v=1796769723754",
+      "png_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01_2x.png?v=1796769723754",
+      "csv_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01.csv?v=1796769723754",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Skill Progression Roadmap\"><defs><style><![CDATA[\n:root{--bg-canvas:#030303;--surface:#16110d;--surface-alt:#302219;--ink:#f4eee9;--ink-muted:#b8a99b;--accent:#c9a24a;--wood:#5a341c;--tan:#936c50;--vb-bg:#030303;--vb-ink:#f4eee9;--vb-accent:#c9a24a;--font-display:'Bricolage Grotesque', 'Plus Jakarta Sans', 'Noto Sans Symbols 2', 'STIX Two Math', sans-serif;--font-body:'Plus Jakarta Sans', 'STIX Two Math', 'Noto Sans Symbols 2', sans-serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--r-card:14px;--stroke:2px;--shadow:5px 6px 0 rgba(201,162,74,.28)}\n.slide{background:radial-gradient(ellipse at 70% 40%,#1a120c 0%,#030303 60%);color:var(--ink);font-family:var(--font-body)}\n.vb-display{font-family:var(--font-display);font-weight:800;letter-spacing:-.02em;line-height:.95;margin:0}\n.vb-card{background:var(--surface);border:var(--stroke) solid var(--ink);border-radius:var(--r-card);box-shadow:var(--shadow)}\n.vb-pill{display:inline-block;border:2px solid var(--accent);color:var(--accent);border-radius:999px;padding:8px 22px;font-family:var(--font-display);font-weight:700;letter-spacing:.12em;text-transform:uppercase}\n.vb-muted{color:var(--ink-muted)}\n.vb-grain{position:absolute;inset:0;pointer-events:none;opacity:.06;background:repeating-linear-gradient(90deg,#f4eee9 0 1px,transparent 1px 4px)}\n[data-t]{cursor:pointer}\n]]></style></defs><rect width=\"760\" height=\"420\" fill=\"#030303\"/><text x=\"24\" y=\"44\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"30\" fill=\"#f4eee9\" letter-spacing=\"-0.6\">Skill Progression Roadmap</text><text x=\"24\" y=\"68\" font-size=\"14\" fill=\"#b8a99b\">The order in which the lesson builds each skill</text><text x=\"24\" y=\"136\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"40\" fill=\"#c9a24a\">5 stages</text><text x=\"24\" y=\"160\" font-size=\"14\" fill=\"#b8a99b\">From chords to vibrato</text><g font-size=\"11\"><g data-t=\"461.4\" data-fact-id=\"VF_F0005_01\"><rect x=\"16\" y=\"236\" width=\"120\" height=\"160\" rx=\"10\" fill=\"#302219\" stroke=\"#936c50\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"260\" r=\"13\" fill=\"#936c50\"/><text x=\"40\" y=\"265\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"14\" fill=\"#030303\">1</text><text x=\"28\" y=\"298\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"16\" fill=\"#f4eee9\">Chords</text><text x=\"28\" y=\"318\" fill=\"#b8a99b\">Memorize every</text><text x=\"28\" y=\"333\" fill=\"#b8a99b\">basic chord</text></g><g data-t=\"1384.1\" data-fact-id=\"VF_F0013_02\"><rect x=\"168\" y=\"204\" width=\"120\" height=\"192\" rx=\"10\" fill=\"#302219\" stroke=\"#936c50\" stroke-width=\"2\"/><circle cx=\"192\" cy=\"228\" r=\"13\" fill=\"#936c50\"/><text x=\"192\" y=\"233\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"14\" fill=\"#030303\">2</text><text x=\"180\" y=\"266\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"16\" fill=\"#f4eee9\">Goal</text><text x=\"180\" y=\"286\" fill=\"#b8a99b\">Identify with a</text><text x=\"180\" y=\"301\" fill=\"#b8a99b\">goal</text></g><g data-t=\"1562.0\" data-fact-id=\"VF_F0015_03\"><rect x=\"320\" y=\"172\" width=\"120\" height=\"224\" rx=\"10\" fill=\"#c9a24a\" stroke=\"#f4eee9\" stroke-width=\"2\"/><circle cx=\"344\" cy=\"196\" r=\"13\" fill=\"#030303\"/><text x=\"344\" y=\"201\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"14\" fill=\"#c9a24a\">3</text><text x=\"332\" y=\"234\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"16\" fill=\"#030303\">Slow</text><text x=\"332\" y=\"252\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"16\" fill=\"#030303\">practice</text><text x=\"332\" y=\"274\" font-weight=\"700\" fill=\"#030303\">Play slow and</text><text x=\"332\" y=\"289\" font-weight=\"700\" fill=\"#030303\">perfect</text></g><g data-t=\"2004.0\" data-fact-id=\"VF_F0020_04\"><rect x=\"472\" y=\"140\" width=\"120\" height=\"256\" rx=\"10\" fill=\"#302219\" stroke=\"#936c50\" stroke-width=\"2\"/><circle cx=\"496\" cy=\"164\" r=\"13\" fill=\"#936c50\"/><text x=\"496\" y=\"169\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"14\" fill=\"#030303\">4</text><text x=\"484\" y=\"202\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"16\" fill=\"#f4eee9\">Bends</text><text x=\"484\" y=\"222\" fill=\"#b8a99b\">Stretching a half</text><text x=\"484\" y=\"237\" fill=\"#b8a99b\">fret, with</text><text x=\"484\" y=\"252\" fill=\"#b8a99b\">accurate</text><text x=\"484\" y=\"267\" fill=\"#b8a99b\">intonation</text></g><g data-t=\"2199.0\" data-fact-id=\"VF_F0022_05\"><rect x=\"624\" y=\"108\" width=\"120\" height=\"288\" rx=\"10\" fill=\"#5a341c\" stroke=\"#f4eee9\" stroke-width=\"2\"/><circle cx=\"648\" cy=\"132\" r=\"13\" fill=\"#c9a24a\"/><text x=\"648\" y=\"137\" text-anchor=\"middle\" font-weight=\"800\" font-size=\"14\" fill=\"#030303\">5</text><text x=\"636\" y=\"170\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"16\" fill=\"#f4eee9\">Vibrato</text><text x=\"636\" y=\"190\" fill=\"#f4eee9\">The most</text><text x=\"636\" y=\"205\" fill=\"#f4eee9\">expressional</text><text x=\"636\" y=\"220\" fill=\"#f4eee9\">aspect</text></g></g><g fill=\"none\" stroke=\"#c9a24a\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M146 260 l10 0 m-4 -5 l5 5 l-5 5\"/><path d=\"M298 228 l10 0 m-4 -5 l5 5 l-5 5\"/><path d=\"M450 196 l10 0 m-4 -5 l5 5 l-5 5\"/><path d=\"M602 164 l10 0 m-4 -5 l5 5 l-5 5\"/></g></svg>",
+      "data_rows": [
+        {
+          "label": "1 Chords",
+          "fact_id": "VF_F0005_01",
+          "fact_ids": [
+            "VF_F0005_01"
+          ],
+          "formula": "",
+          "value": 1.0,
+          "unit": "",
+          "display_text": "Memorize every basic chord",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 461.4,
+            "timecode": "07:41",
+            "shot_id": "F0005",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: Irvestwm · $1 · 07AS IIII&HMI- (07:41)",
+            "label": "◫ Source overlay 07:41"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 461.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "07:41",
+          "t_s": 461.4
+        },
+        {
+          "label": "2 Goal",
+          "fact_id": "VF_F0013_02",
+          "fact_ids": [
+            "VF_F0013_02"
+          ],
+          "formula": "",
+          "value": 2.0,
+          "unit": "",
+          "display_text": "Identify with a goal",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1384.1,
+            "timecode": "23:04",
+            "shot_id": "F0013",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: iNestream · qqpJ (23:04)",
+            "label": "◫ Source overlay 23:04"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1384.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "23:04",
+          "t_s": 1384.1
+        },
+        {
+          "label": "3 Slow practice",
+          "fact_id": "VF_F0015_03",
+          "fact_ids": [
+            "VF_F0015_03"
+          ],
+          "formula": "",
+          "value": 3.0,
+          "unit": "",
+          "display_text": "Play slow and perfect",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1562.0,
+            "timecode": "26:02",
+            "shot_id": "F0015",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: iNestream · IIIIsHMI- (26:02)",
+            "label": "◫ Source overlay 26:02"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1562.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "26:02",
+          "t_s": 1562.0
+        },
+        {
+          "label": "4 Bends",
+          "fact_id": "VF_F0020_04",
+          "fact_ids": [
+            "VF_F0020_04"
+          ],
+          "formula": "",
+          "value": 4.0,
+          "unit": "",
+          "display_text": "Stretching a half fret, with accurate intonation",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2004.0,
+            "timecode": "33:24",
+            "shot_id": "F0020",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: INestream · 33.2w IIIIsHMI- (33:24)",
+            "label": "◫ Source overlay 33:24"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2004.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "33:24",
+          "t_s": 2004.0
+        },
+        {
+          "label": "5 Vibrato",
+          "fact_id": "VF_F0022_05",
+          "fact_ids": [
+            "VF_F0022_05"
+          ],
+          "formula": "",
+          "value": 5.0,
+          "unit": "",
+          "display_text": "The most expressional aspect",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2199.0,
+            "timecode": "36:39",
+            "shot_id": "F0022",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: INestream (36:39)",
+            "label": "◫ Source overlay 36:39"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2199.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "36:39",
+          "t_s": 2199.0
+        }
+      ],
+      "table_card": null,
+      "story_step": 1,
+      "act_label": "01 · BUILD",
+      "key_stat": "5 stages",
+      "key_stat_label": "From chords to vibrato",
+      "narrative_bridge": "Each stage prepares the next, so the lesson reads as a ladder.",
+      "highlight_label": "Slow and perfect",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": true,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Stage",
+        "Skill"
+      ],
+      "html_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01.html?v=1796769723754"
+    },
+    {
+      "chart_id": "chart_02",
+      "title": "Fast vs. Slow Practice",
+      "subtitle": "Vai's contrast between rushing and slow, accurate practice",
+      "takeaway": "Slow, accurate practice builds control and speed. It leaves each player free to find their own voice, which is the freedom Vai describes at the end.",
+      "chart_kind": "comparison_grid",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "36:39",
+      "timestamp_s": 2199.0,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 2199.0,
+        "timecode": "36:39",
+        "shot_id": "F0022",
+        "frame_kind": "frame_overlay",
+        "bbox": null,
+        "thumb": null,
+        "quote": "Visual diagram: INestream (36:39)",
+        "label": "◫ Source overlay 36:39"
+      },
+      "source_quote": "you start getting sloppy, then that's what it's gonna sound like when you try to play fast, sloppy.",
+      "svg_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02.svg?v=1796769723754",
+      "png_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02_2x.png?v=1796769723754",
+      "csv_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02.csv?v=1796769723754",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Fast vs. Slow Practice\"><defs><style><![CDATA[\n:root{--bg-canvas:#030303;--surface:#16110d;--surface-alt:#302219;--ink:#f4eee9;--ink-muted:#b8a99b;--accent:#c9a24a;--wood:#5a341c;--tan:#936c50;--vb-bg:#030303;--vb-ink:#f4eee9;--vb-accent:#c9a24a;--font-display:'Bricolage Grotesque', 'Plus Jakarta Sans', 'Noto Sans Symbols 2', 'STIX Two Math', sans-serif;--font-body:'Plus Jakarta Sans', 'STIX Two Math', 'Noto Sans Symbols 2', sans-serif;--font-mono:'JetBrains Mono', 'STIX Two Math', 'Noto Sans Symbols 2', monospace;--vb-font-display:var(--font-display), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-body:var(--font-body), 'STIX Two Math', 'Noto Sans Symbols 2';--vb-font-mono:var(--font-mono), 'STIX Two Math', 'Noto Sans Symbols 2';--r-card:14px;--stroke:2px;--shadow:5px 6px 0 rgba(201,162,74,.28)}\n.slide{background:radial-gradient(ellipse at 70% 40%,#1a120c 0%,#030303 60%);color:var(--ink);font-family:var(--font-body)}\n.vb-display{font-family:var(--font-display);font-weight:800;letter-spacing:-.02em;line-height:.95;margin:0}\n.vb-card{background:var(--surface);border:var(--stroke) solid var(--ink);border-radius:var(--r-card);box-shadow:var(--shadow)}\n.vb-pill{display:inline-block;border:2px solid var(--accent);color:var(--accent);border-radius:999px;padding:8px 22px;font-family:var(--font-display);font-weight:700;letter-spacing:.12em;text-transform:uppercase}\n.vb-muted{color:var(--ink-muted)}\n.vb-grain{position:absolute;inset:0;pointer-events:none;opacity:.06;background:repeating-linear-gradient(90deg,#f4eee9 0 1px,transparent 1px 4px)}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;background:#030303;color:#f4eee9;border-radius:14px;overflow:hidden;box-sizing:border-box;font-family:'Plus Jakarta Sans','STIX Two Math','Noto Sans Symbols 2',sans-serif}.vb-chart svg{display:block}.vb-chart [data-t]{cursor:pointer}\n]]></style></defs><rect x=\"0\" y=\"0\" width=\"760\" height=\"420\" fill=\"#030303\"/><g font-family=\"Plus Jakarta Sans\" fill=\"#f4eee9\"><text x=\"24\" y=\"42\" font-family=\"Bricolage Grotesque\" font-weight=\"800\" font-size=\"30\" letter-spacing=\"-0.6\">Fast vs. Slow Practice</text><text x=\"24\" y=\"66\" font-size=\"14\" fill=\"#b8a99b\">Vai's contrast between rushing and slow, accurate practice</text><text x=\"736\" y=\"66\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#c9a24a\">Slow first. Speed comes after accuracy.</text><text x=\"24\" y=\"126\" font-family=\"Bricolage Grotesque\" font-weight=\"700\" font-size=\"12\" letter-spacing=\"1.4\" fill=\"#b8a99b\">ASPECT</text><text x=\"142\" y=\"126\" font-family=\"Bricolage Grotesque\" font-weight=\"700\" font-size=\"12\" letter-spacing=\"1.4\" fill=\"#b8a99b\">RUSH IT</text><g data-t=\"1562.0\" data-fact-id=\"VF_F0015_02\"><rect x=\"410\" y=\"106\" width=\"190\" height=\"28\" rx=\"14\" fill=\"none\" stroke=\"#c9a24a\" stroke-width=\"2\"/><text x=\"505\" y=\"125\" text-anchor=\"middle\" font-family=\"Bricolage Grotesque\" font-weight=\"700\" font-size=\"12\" letter-spacing=\"1.4\" fill=\"#c9a24a\">SLOW AND PERFECT</text></g><g data-t=\"1384.1\" data-fact-id=\"VF_F0013_01\"><rect x=\"24\" y=\"144\" width=\"712\" height=\"46\" rx=\"10\" fill=\"#16110d\"/><rect x=\"142\" y=\"150\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#302219\"/><rect x=\"410\" y=\"150\" width=\"318\" height=\"34\" rx=\"8\" fill=\"#5a341c\" stroke=\"#c9a24a\" stroke-width=\"2\"/><text x=\"36\" y=\"172\" font-weight=\"700\" font-size=\"14\">Tempo</text><text x=\"154\" y=\"172\" font-size=\"13\" fill=\"#b8a99b\">Play fast too early</text><text x=\"422\" y=\"172\" font-size=\"13\" font-weight=\"700\">Always back up and start slow</text></g><g data-t=\"2199.0\" data-fact-id=\"VF_F0022_03\"><rect x=\"24\" y=\"198\" width=\"712\" height=\"46\" rx=\"10\" fill=\"#16110d\"/><rect x=\"142\" y=\"204\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#302219\"/><rect x=\"410\" y=\"204\" width=\"318\" height=\"34\" rx=\"8\" fill=\"#5a341c\" stroke=\"#c9a24a\" stroke-width=\"2\"/><text x=\"36\" y=\"226\" font-weight=\"700\" font-size=\"14\">Result</text><text x=\"154\" y=\"226\" font-size=\"13\" fill=\"#b8a99b\">Sloppy playing at speed</text><text x=\"422\" y=\"226\" font-size=\"13\" font-weight=\"700\">Sounds good, even slow</text></g><g data-t=\"1562.0\" data-fact-id=\"VF_F0015_02\"><rect x=\"24\" y=\"252\" width=\"712\" height=\"46\" rx=\"10\" fill=\"#16110d\"/><rect x=\"142\" y=\"258\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#302219\"/><rect x=\"410\" y=\"258\" width=\"318\" height=\"34\" rx=\"8\" fill=\"#5a341c\" stroke=\"#c9a24a\" stroke-width=\"2\"/><text x=\"36\" y=\"280\" font-weight=\"700\" font-size=\"14\">Vibrato</text><text x=\"154\" y=\"280\" font-size=\"13\" fill=\"#b8a99b\">Nervous finger shake</text><text x=\"422\" y=\"280\" font-size=\"13\" font-weight=\"700\">Controlled, from the wrist</text></g><g data-t=\"1562.0\" data-fact-id=\"VF_F0015_02\"><rect x=\"24\" y=\"306\" width=\"712\" height=\"46\" rx=\"10\" fill=\"#16110d\"/><rect x=\"142\" y=\"312\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#302219\"/><rect x=\"410\" y=\"312\" width=\"318\" height=\"34\" rx=\"8\" fill=\"#5a341c\" stroke=\"#c9a24a\" stroke-width=\"2\"/><text x=\"36\" y=\"334\" font-weight=\"700\" font-size=\"14\">Goal</text><text x=\"154\" y=\"334\" font-size=\"13\" fill=\"#b8a99b\">Vague</text><text x=\"422\" y=\"334\" font-size=\"13\" font-weight=\"700\">Named goal, held in focus</text></g><g data-t=\"2199.0\" data-fact-id=\"VF_F0022_04\"><rect x=\"24\" y=\"360\" width=\"712\" height=\"44\" rx=\"10\" fill=\"#16110d\"/><rect x=\"142\" y=\"365\" width=\"240\" height=\"34\" rx=\"8\" fill=\"#302219\"/><rect x=\"410\" y=\"365\" width=\"318\" height=\"34\" rx=\"8\" fill=\"#c9a24a\"/><text x=\"36\" y=\"387\" font-weight=\"700\" font-size=\"14\">Outcome</text><text x=\"154\" y=\"387\" font-size=\"13\" fill=\"#b8a99b\">Imitation</text><text x=\"422\" y=\"387\" font-size=\"13\" font-weight=\"800\" fill=\"#030303\">Own vocabulary and music as freedom</text></g></g></svg>",
+      "data_rows": [
+        {
+          "label": "Start slow",
+          "fact_id": "VF_F0013_01",
+          "fact_ids": [
+            "VF_F0013_01"
+          ],
+          "formula": "",
+          "value": 1.0,
+          "unit": "",
+          "display_text": "Always back up and start slow",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1384.1,
+            "timecode": "23:04",
+            "shot_id": "F0013",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: iNestream · qqpJ (23:04)",
+            "label": "◫ Source overlay 23:04"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1384.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "23:04",
+          "t_s": 1384.1
+        },
+        {
+          "label": "Slow and perfect",
+          "fact_id": "VF_F0015_02",
+          "fact_ids": [
+            "VF_F0015_02"
+          ],
+          "formula": "",
+          "value": 2.0,
+          "unit": "",
+          "display_text": "Play slow and perfect, and make it sound good",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1562.0,
+            "timecode": "26:02",
+            "shot_id": "F0015",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: iNestream · IIIIsHMI- (26:02)",
+            "label": "◫ Source overlay 26:02"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1562.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "26:02",
+          "t_s": 1562.0
+        },
+        {
+          "label": "Sloppy speed",
+          "fact_id": "VF_F0022_03",
+          "fact_ids": [
+            "VF_F0022_03"
+          ],
+          "formula": "",
+          "value": 3.0,
+          "unit": "",
+          "display_text": "Sloppy practice sounds sloppy when fast",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2199.0,
+            "timecode": "36:39",
+            "shot_id": "F0022",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: INestream (36:39)",
+            "label": "◫ Source overlay 36:39"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2199.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "36:39",
+          "t_s": 2199.0
+        },
+        {
+          "label": "No age cutoff",
+          "fact_id": "VF_F0022_04",
+          "fact_ids": [
+            "VF_F0022_04"
+          ],
+          "formula": "",
+          "value": 4.0,
+          "unit": "",
+          "display_text": "You can play anything your imagination can come up with, given the attitude",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2199.0,
+            "timecode": "36:39",
+            "shot_id": "F0022",
+            "frame_kind": "frame_overlay",
+            "bbox": null,
+            "thumb": null,
+            "quote": "Visual diagram: INestream (36:39)",
+            "label": "◫ Source overlay 36:39"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2199.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "36:39",
+          "t_s": 2199.0
+        }
+      ],
+      "table_card": null,
+      "story_step": 2,
+      "act_label": "02 · APPLY",
+      "key_stat": "Slow first",
+      "key_stat_label": "Speed comes after accuracy",
+      "narrative_bridge": "The practice rule applies to every skill, from picking to vibrato.",
+      "highlight_label": "Slow and perfect",
+      "polarity_dir": "higher_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "columns": [
+        "Aspect",
+        "Rush it",
+        "Slow and perfect"
+      ],
+      "matrix_rows": [
+        [
+          "Tempo",
+          "Play fast too early",
+          "Always back up and start slow"
+        ],
+        [
+          "Result",
+          "Sloppy playing at speed",
+          "Sounds good, even slow"
+        ],
+        [
+          "Vibrato",
+          "Nervous finger shake",
+          "Controlled, from the wrist"
+        ],
+        [
+          "Goal",
+          "Vague",
+          "Named goal, held in focus"
+        ],
+        [
+          "Outcome",
+          "Imitation",
+          "Own vocabulary and music as freedom"
+        ]
+      ],
+      "html_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02.html?v=1796769723754"
+    }
+  ],
+  "chart_strategy": "VISUAL_MATRICES_AND_STRUCTURES",
+  "video_brief_used": true,
+  "visual_facts_used": true,
+  "fallback_from_telemetry": true
+}

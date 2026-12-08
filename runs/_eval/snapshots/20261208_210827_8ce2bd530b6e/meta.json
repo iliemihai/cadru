@@ -1,0 +1,2610 @@
+{
+  "snapshot_id": "20261208_210827_8ce2bd530b6e",
+  "slug": "3f446da1_jacob_tsimerman_some_new_r",
+  "video_title": "Jacob Tsimerman - Some new results in Open Source Game Theory - IPAM at UCLA - Institute for Pure & Applied Mathematics (IPAM) (1080p)",
+  "version_tag": "v6.3-baseline",
+  "created_at": "2026-12-08T21:08:28Z",
+  "judge_mode": "claude_sonnet",
+  "run_mode": "full_e2e",
+  "timings": {
+    "visual_brief": 0.0,
+    "gen_deck": 107.82,
+    "gen_infographic": 77.59,
+    "gen_charts": 60.21,
+    "eval_deck": 25.54,
+    "eval_infographic": 18.69,
+    "eval_charts": 23.51
+  },
+  "evaluated_verticals": [
+    "deck",
+    "infographic",
+    "charts"
+  ],
+  "scores": {
+    "deck": {
+      "content_score": 68.0,
+      "visual_score": 64.0,
+      "overall_score": 66.0
+    },
+    "infographic": {
+      "content_score": 62.0,
+      "visual_score": 63.0,
+      "overall_score": 62.5
+    },
+    "charts": {
+      "content_score": 69.0,
+      "visual_score": 76.0,
+      "overall_score": 72.5
+    }
+  },
+  "content_score": 66.3,
+  "visual_score": 67.7,
+  "overall_score": 67.0,
+  "style_ref_url": null,
+  "diagram_refs_url": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+  "artifact_urls": {
+    "deck": [
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_01.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_02.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_03.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_04.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_05.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_06.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_07.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_08.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_09.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_10.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_11.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_12.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_13.png"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/infographic/infographic.png"
+    ],
+    "charts": [
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/charts/chart_01_2x.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/charts/chart_02_2x.png",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/charts/chart_03_2x.png"
+    ]
+  },
+  "eval_visual_urls": {
+    "charts": [
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_01.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_02.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_03.jpg"
+    ],
+    "deck": [
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_1.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_2.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_3.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_4.jpg"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_1.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_2.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_3.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_4.jpg",
+      "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_5.jpg"
+    ]
+  },
+  "eval_results": {
+    "deck": {
+      "ok": true,
+      "vertical": "deck",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 68.0,
+      "visual_score": 64.0,
+      "overall_score": 66.0,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 80.0,
+          "summary": "The deck covers the full arc. It opens with the AI-collaboration hook, moves through the three chapters in order, and ends on a real payoff: padding proofs, the Pudlák result, and open directions. The bridges are mostly causal, but a few slides read as lists. There are a few small unsupported or inaccurate details. No ad content appears.",
+          "passed_checks": [
+            "Opening hook (AI-agent collaboration) on slide 1",
+            "All three chapters appear in order (slides 2-3, 4-9, 10-13)",
+            "Ending is the real payoff (slide 13: padding, Pudlák, open directions), not a recycled intro",
+            "No ad or sponsor content",
+            "Chapter openers on slides 4 and 10 give clear transitions",
+            "Slide 3 sets up the move to modal agents with a 'brittle -> reason about behavior' bridge"
+          ],
+          "failed_checks": [
+            "Some slides read as parallel statements rather than causal 'but/therefore' links, e.g. slides 6, 8 and 9",
+            "Slide 9 conclusion about DUPOC is thinly supported by the transcript",
+            "The slide 6 'renamed Fairbot' framing is loose"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 9 'PrudentBot and Predator–Prey Dynamics'",
+              "issue": "The claim 'DUPOC wins on simplicity once nothing is left to punish' and the DUPOC 'neutral agent' role are not clearly in the transcript. The transcript says PrudentBot dominates once cooperate bots are gone.",
+              "fix": "Restate this with what the speaker actually said: PrudentBot feasts on CooperateBot, then dominates after no cooperate bots remain."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 12 'New Result: The Stronger Agent Exploits'",
+              "issue": "The exploitation claim and the 'M exceeds K to a large power' wording are imprecise. The speaker was unsure of the exact bounds, and slide 11 also states bounds without hedging.",
+              "fix": "Hedge the bounds, as the speaker did ('logarithmic and exponential, I don't have it at my fingertips')."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 5, 7 and 8",
+              "issue": "The middle chapter is dense with definitions. The causal chain from Löb to DUPOC cooperation to CUPOD defection is only loosely connected.",
+              "fix": "Add explicit 'therefore' linking lines between slides 7 and 8."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 13",
+              "issue": "The ending slide crams the final result and the open directions together. The multi-agent and evolutionary-dynamics point is a small footer.",
+              "fix": "Give the closing open-directions point its own space, or credit James Payer's evolutionary work."
+            }
+          ],
+          "evidence": [
+            "Slide 1: 'successful experiment in doing research with AI agents' matches the 00:31 opening hook",
+            "Slides 4 and 10: chapter openers 'Modal Agents' and 'Bounded Agents' match the chapter boundaries",
+            "Slide 13: 'Pad the Proof, Then Go One Step Further' with the Pudlák note matches the 50:12-52:21 payoff",
+            "Slide 13: 'Open directions: Multi-agent bots and their evolutionary dynamics' matches 52:34-52:45",
+            "Slide 3: 'exact match is brittle → reason about behavior' leads into slide 4's modal agents"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The deck covers the full arc. It opens with the AI-collaboration hook, moves through the three chapters in order, and ends on a real payoff: padding proofs, the Pudlák result, and open directions. The bridges are mostly causal, but a few slides read as lists. There are a few small unsupported or inaccurate details. No ad content appears.",
+              "passed_checks": [
+                "Opening hook (AI-agent collaboration) on slide 1",
+                "All three chapters appear in order (slides 2-3, 4-9, 10-13)",
+                "Ending is the real payoff (slide 13: padding, Pudlák, open directions), not a recycled intro",
+                "No ad or sponsor content",
+                "Chapter openers on slides 4 and 10 give clear transitions",
+                "Slide 3 sets up the move to modal agents with a 'brittle -> reason about behavior' bridge"
+              ],
+              "failed_checks": [
+                "Some slides read as parallel statements rather than causal 'but/therefore' links, e.g. slides 6, 8 and 9",
+                "Slide 9 conclusion about DUPOC is thinly supported by the transcript",
+                "The slide 6 'renamed Fairbot' framing is loose"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 9 'PrudentBot and Predator–Prey Dynamics'",
+                  "issue": "The claim 'DUPOC wins on simplicity once nothing is left to punish' and the DUPOC 'neutral agent' role are not clearly in the transcript. The transcript says PrudentBot dominates once cooperate bots are gone.",
+                  "fix": "Restate this with what the speaker actually said: PrudentBot feasts on CooperateBot, then dominates after no cooperate bots remain."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 12 'New Result: The Stronger Agent Exploits'",
+                  "issue": "The exploitation claim and the 'M exceeds K to a large power' wording are imprecise. The speaker was unsure of the exact bounds, and slide 11 also states bounds without hedging.",
+                  "fix": "Hedge the bounds, as the speaker did ('logarithmic and exponential, I don't have it at my fingertips')."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 5, 7 and 8",
+                  "issue": "The middle chapter is dense with definitions. The causal chain from Löb to DUPOC cooperation to CUPOD defection is only loosely connected.",
+                  "fix": "Add explicit 'therefore' linking lines between slides 7 and 8."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 13",
+                  "issue": "The ending slide crams the final result and the open directions together. The multi-agent and evolutionary-dynamics point is a small footer.",
+                  "fix": "Give the closing open-directions point its own space, or credit James Payer's evolutionary work."
+                }
+              ],
+              "evidence": [
+                "Slide 1: 'successful experiment in doing research with AI agents' matches the 00:31 opening hook",
+                "Slides 4 and 10: chapter openers 'Modal Agents' and 'Bounded Agents' match the chapter boundaries",
+                "Slide 13: 'Pad the Proof, Then Go One Step Further' with the Pudlák note matches the 50:12-52:21 payoff",
+                "Slide 13: 'Open directions: Multi-agent bots and their evolutionary dynamics' matches 52:34-52:45",
+                "Slide 3: 'exact match is brittle → reason about behavior' leads into slide 4's modal agents"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 11.97
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 12.08
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 56.0,
+          "summary": "The deck has a coherent look, but it has real overlap and legibility defects that the DOM check missed. Slide 9's diagram labels collide with arrows and ellipses. Slide 8's chalkboard math is tangled. Slides 6 and 11 have clipped or crossed elements. Many captions and eyebrows are tiny.",
+          "passed_checks": [
+            "Titles are strong serif and mostly legible",
+            "Slides 1, 4 and 5 are clean, with no major collisions",
+            "Slide 13 flow diagram boxes and arrows are well formed",
+            "Dark chalkboard text mostly has good contrast"
+          ],
+          "failed_checks": [
+            "Text overlaps in slide 9 diagram",
+            "Tangled chalkboard layout in slide 8",
+            "Tiny captions and eyebrows",
+            "Slide label badge collides with eyebrow text",
+            "Clipping and crowding in several boards"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Slide 9, predator-prey diagram",
+              "issue": "The arrowhead overlaps the 'PrudentBot' label. The 'DUPOC neutral' label is clipped ('neutra') by an arrow, and the arrowheads sit on top of the ellipse text.",
+              "fix": "Reroute the arrows to end at the ellipse borders. Enlarge the ellipses and keep the labels clear of the paths."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 8, chalkboard top-right",
+              "issue": "The '¬X' label, the 'CUPOD(DUPOC)=C' line and the stacked ⊢ statements are crowded and misaligned. The curved underline sits awkwardly, and the box glyphs '□□¬□□¬Y' look broken.",
+              "fix": "Lay the equations out on an aligned grid with consistent spacing, and fix the glyph rendering."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 3, 6, 13 and others, top-left",
+              "issue": "The black 'SLIDE NN' badge covers or touches the eyebrow text: 'I · MOTIVATION' on slide 3, 'II · MODAL AGENTS' on slide 6, and 'III · BOUNDED AGENTS' on slide 13 are partly hidden.",
+              "fix": "Move the badge outside the slide area, or add top margin to the eyebrow."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 6, 'C ✓' glyph",
+              "issue": "The check mark is cropped at the right edge of the card, and the connector line runs into the glyph.",
+              "fix": "Add padding and shorten the connector."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 10, 'D iff ∃ □_K...' and bottom number line",
+              "issue": "The lone 'C' wraps awkwardly under the brace case. The stray tick above 'he cooperation' floats unattached, and the '03' sits in empty space. The title wraps with 'K' as an orphan.",
+              "fix": "Fix the case layout, anchor the tick to a label, and rebalance the title."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 12, chalkboard",
+              "issue": "The bars and labels float without alignment, the 'gap ≥ log K' line is detached, and the math lines are small and uneven.",
+              "fix": "Align the elements and increase the font size."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 2, payoff matrix",
+              "issue": "The arrow overlaps the '3' cell and the D label, and the 'Reward' label is far from the matrix.",
+              "fix": "Place the arrow outside the cell text."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 2-13, source and timestamp captions and eyebrow labels",
+              "issue": "The mono captions such as '▶ 04:31 · board C01F3' are tiny and low-contrast.",
+              "fix": "Raise the size to at least 11-12px and darken the colour."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 13",
+              "issue": "The slide has a lot of empty space, and the small 'padding' and 'log K' labels in blue on dark are small.",
+              "fix": "Enlarge the diagram and its labels."
+            }
+          ],
+          "evidence": [
+            "Slide 9: 'neutra' clipped, arrowhead on 'PrudentBot'",
+            "Slide 8: tangled ⊢ stack and '¬X' placement",
+            "Slide 3 and slide 13: badge overlaps eyebrow",
+            "Slide 6: ✓ at card edge",
+            "Slide 10: orphan 'K' in title and floating tick"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 56.0,
+              "summary": "The deck has a coherent look, but it has real overlap and legibility defects that the DOM check missed. Slide 9's diagram labels collide with arrows and ellipses. Slide 8's chalkboard math is tangled. Slides 6 and 11 have clipped or crossed elements. Many captions and eyebrows are tiny.",
+              "passed_checks": [
+                "Titles are strong serif and mostly legible",
+                "Slides 1, 4 and 5 are clean, with no major collisions",
+                "Slide 13 flow diagram boxes and arrows are well formed",
+                "Dark chalkboard text mostly has good contrast"
+              ],
+              "failed_checks": [
+                "Text overlaps in slide 9 diagram",
+                "Tangled chalkboard layout in slide 8",
+                "Tiny captions and eyebrows",
+                "Slide label badge collides with eyebrow text",
+                "Clipping and crowding in several boards"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Slide 9, predator-prey diagram",
+                  "issue": "The arrowhead overlaps the 'PrudentBot' label. The 'DUPOC neutral' label is clipped ('neutra') by an arrow, and the arrowheads sit on top of the ellipse text.",
+                  "fix": "Reroute the arrows to end at the ellipse borders. Enlarge the ellipses and keep the labels clear of the paths."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 8, chalkboard top-right",
+                  "issue": "The '¬X' label, the 'CUPOD(DUPOC)=C' line and the stacked ⊢ statements are crowded and misaligned. The curved underline sits awkwardly, and the box glyphs '□□¬□□¬Y' look broken.",
+                  "fix": "Lay the equations out on an aligned grid with consistent spacing, and fix the glyph rendering."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 3, 6, 13 and others, top-left",
+                  "issue": "The black 'SLIDE NN' badge covers or touches the eyebrow text: 'I · MOTIVATION' on slide 3, 'II · MODAL AGENTS' on slide 6, and 'III · BOUNDED AGENTS' on slide 13 are partly hidden.",
+                  "fix": "Move the badge outside the slide area, or add top margin to the eyebrow."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 6, 'C ✓' glyph",
+                  "issue": "The check mark is cropped at the right edge of the card, and the connector line runs into the glyph.",
+                  "fix": "Add padding and shorten the connector."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 10, 'D iff ∃ □_K...' and bottom number line",
+                  "issue": "The lone 'C' wraps awkwardly under the brace case. The stray tick above 'he cooperation' floats unattached, and the '03' sits in empty space. The title wraps with 'K' as an orphan.",
+                  "fix": "Fix the case layout, anchor the tick to a label, and rebalance the title."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 12, chalkboard",
+                  "issue": "The bars and labels float without alignment, the 'gap ≥ log K' line is detached, and the math lines are small and uneven.",
+                  "fix": "Align the elements and increase the font size."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 2, payoff matrix",
+                  "issue": "The arrow overlaps the '3' cell and the D label, and the 'Reward' label is far from the matrix.",
+                  "fix": "Place the arrow outside the cell text."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 2-13, source and timestamp captions and eyebrow labels",
+                  "issue": "The mono captions such as '▶ 04:31 · board C01F3' are tiny and low-contrast.",
+                  "fix": "Raise the size to at least 11-12px and darken the colour."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 13",
+                  "issue": "The slide has a lot of empty space, and the small 'padding' and 'log K' labels in blue on dark are small.",
+                  "fix": "Enlarge the diagram and its labels."
+                }
+              ],
+              "evidence": [
+                "Slide 9: 'neutra' clipped, arrowhead on 'PrudentBot'",
+                "Slide 8: tangled ⊢ stack and '¬X' placement",
+                "Slide 3 and slide 13: badge overlaps eyebrow",
+                "Slide 6: ✓ at card edge",
+                "Slide 10: orphan 'K' in title and floating tick"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 15.57
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 15.68
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 56.0,
+          "summary": "The redrawn chalkboards are legible and broadly follow the source boards. Several have fidelity problems. Slide 9 has misplaced content and the 'Bad?' label is unexplained. Slide 8 is garbled. Slides 6 and 13 are largely invented diagrams. Slide 12 includes an invented scale bar graphic. Many source frames are low resolution or blocked by the speaker, so some details could not be checked.",
+          "passed_checks": [
+            "Prisoner's dilemma matrix (2/0/3/1) is legible and consistent with the transcript",
+            "Slide 7 Gödel/Löb statements and the chalk legend are accurate and readable",
+            "Slide 5 Kleene recursion theorem board is a reasonable redraw of the C02F3 source",
+            "Slide 10 bounded-agent formulas are mostly faithful to the C03F1 source"
+          ],
+          "failed_checks": [
+            "Slide 8 mixes the S362/C02F6 board content into a jumbled layout; the 'needs consistency' arrow and lock icon are invented",
+            "Slide 9 predator-prey cycle arrows are ambiguous and overlap the oval labels, and the DUPOC label is clipped",
+            "Slide 6 is a simplified invented schematic, not a redraw of the C02F4 frame, which is mostly empty",
+            "Slide 12 colored K(weak)/M(strong) bars and gap line are invented graphics",
+            "Slide 13 padding flow chart is invented and not on any source board",
+            "Slide 10 number line (0, K, ∞) and the 'he cooperation' quote are loosely redrawn and have a stray tick"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Slide 8 board",
+              "issue": "The layout mixes several boards. The lock icon and 'needs consistency' arrow are invented, and the text-heavy formulas are cramped and overlapping.",
+              "fix": "Redraw the S362/C02F6 board faithfully and drop the invented lock icon and arrow."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 13 diagram",
+              "issue": "The weak agent → padding → length-M proof → +1 step → anticipate & exploit chain is invented and not in the source frames.",
+              "fix": "Replace it with a redraw of the real board, or label it clearly as an explanatory schematic."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 12 bars",
+              "issue": "The K(weak) and M(strong) bars with the gap annotation are invented decoration. The 'm > k^1000' line also sits unattached below them.",
+              "fix": "Remove the bars or tie them to the source inequalities."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 9 cycle",
+              "issue": "The curved arrows overlap the ovals and the 'DUPOC neutral' label is clipped. The direction of exploitation is ambiguous.",
+              "fix": "Reroute the arrows and label each one."
+            },
+            {
+              "severity": "low",
+              "location": "Slides 6, 10",
+              "issue": "Slide 6 uses an invented checkmark and colored C/D outputs. Slide 10 has a stray tick under the 'he cooperation' quote.",
+              "fix": "Match the source marks or remove them."
+            }
+          ],
+          "evidence": [
+            "Slide 8 contains the lock icon and 'needs consistency' arrow, which are absent from the S362 reference frame",
+            "Slide 13's five-box flow chart has no counterpart in the reference sheet",
+            "Slide 12's colored bars and the 'gap ≥ log K headroom' note are absent from the C03F4 frame, which shows only Pf (1) Z=(Y→X) and the Löb claim",
+            "Slide 9's 'DUPOC neutral' oval is clipped by the arrows"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 56.0,
+              "summary": "The redrawn chalkboards are legible and broadly follow the source boards. Several have fidelity problems. Slide 9 has misplaced content and the 'Bad?' label is unexplained. Slide 8 is garbled. Slides 6 and 13 are largely invented diagrams. Slide 12 includes an invented scale bar graphic. Many source frames are low resolution or blocked by the speaker, so some details could not be checked.",
+              "passed_checks": [
+                "Prisoner's dilemma matrix (2/0/3/1) is legible and consistent with the transcript",
+                "Slide 7 Gödel/Löb statements and the chalk legend are accurate and readable",
+                "Slide 5 Kleene recursion theorem board is a reasonable redraw of the C02F3 source",
+                "Slide 10 bounded-agent formulas are mostly faithful to the C03F1 source"
+              ],
+              "failed_checks": [
+                "Slide 8 mixes the S362/C02F6 board content into a jumbled layout; the 'needs consistency' arrow and lock icon are invented",
+                "Slide 9 predator-prey cycle arrows are ambiguous and overlap the oval labels, and the DUPOC label is clipped",
+                "Slide 6 is a simplified invented schematic, not a redraw of the C02F4 frame, which is mostly empty",
+                "Slide 12 colored K(weak)/M(strong) bars and gap line are invented graphics",
+                "Slide 13 padding flow chart is invented and not on any source board",
+                "Slide 10 number line (0, K, ∞) and the 'he cooperation' quote are loosely redrawn and have a stray tick"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Slide 8 board",
+                  "issue": "The layout mixes several boards. The lock icon and 'needs consistency' arrow are invented, and the text-heavy formulas are cramped and overlapping.",
+                  "fix": "Redraw the S362/C02F6 board faithfully and drop the invented lock icon and arrow."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 13 diagram",
+                  "issue": "The weak agent → padding → length-M proof → +1 step → anticipate & exploit chain is invented and not in the source frames.",
+                  "fix": "Replace it with a redraw of the real board, or label it clearly as an explanatory schematic."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 12 bars",
+                  "issue": "The K(weak) and M(strong) bars with the gap annotation are invented decoration. The 'm > k^1000' line also sits unattached below them.",
+                  "fix": "Remove the bars or tie them to the source inequalities."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 9 cycle",
+                  "issue": "The curved arrows overlap the ovals and the 'DUPOC neutral' label is clipped. The direction of exploitation is ambiguous.",
+                  "fix": "Reroute the arrows and label each one."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 6, 10",
+                  "issue": "Slide 6 uses an invented checkmark and colored C/D outputs. Slide 10 has a stray tick under the 'he cooperation' quote.",
+                  "fix": "Match the source marks or remove them."
+                }
+              ],
+              "evidence": [
+                "Slide 8 contains the lock icon and 'needs consistency' arrow, which are absent from the S362 reference frame",
+                "Slide 13's five-box flow chart has no counterpart in the reference sheet",
+                "Slide 12's colored bars and the 'gap ≥ log K headroom' note are absent from the C03F4 frame, which shows only Pf (1) Z=(Y→X) and the Löb claim",
+                "Slide 9's 'DUPOC neutral' oval is clipped by the arrows"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 25.0
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 25.11
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 72.0,
+          "summary": "The deck has a strong, coherent \"chalk and vellum\" identity. It uses cream vellum paper, dark chalkboard panels with a wood ledge, a serif and mono typographic pairing, and chalk-yellow and blue accents. It avoids the worst SaaS tells: there are no KPI tile grids and no icon-badge footers. Polish gaps keep it from publication grade. Small mono timestamp and board-ID tags (\"▶ 04:31 · board C01F3\") sit on most slides. The title slide has date, time and temperature pills that look like dashboard chips. Slide 3 is a generic two-card layout with a yellow banner. The section numerals (\"02\", \"03\") are placed arbitrarily. Eyebrow labels collide with the slide-number labels. The slides are text-heavy beside a chalkboard panel. Slide 13 leaves much of the canvas empty. Board content has some overlaps and clipping.)",
+          "passed_checks": [
+            "Consistent vellum paper and dark chalkboard palette across all 13 slides",
+            "Serif display titles with italic red accent give an editorial monograph feel",
+            "Chalkboard panels with a wood ledge and chalk-style handwriting suit the math-lecture subject",
+            "No KPI tile grids or icon-badge three-column footers",
+            "Tri-color footer rule and red hairline pull-quotes are used consistently"
+          ],
+          "failed_checks": [
+            "Monospace timestamp tags ('▶ 04:31 · board C01F3') appear on most slides, and these are the type of tell the rubric penalizes",
+            "Title slide metadata pills (date, time, temperature) look like dashboard chips",
+            "Slide 3 uses sterile cards with a flat yellow banner, a template-like feel",
+            "Section numerals ('02', '03') are placed inconsistently and are missing from most slides",
+            "Slide 13 leaves the lower-right and bottom areas empty, so the composition is unbalanced",
+            "Eyebrow labels collide with the SLIDE label on slides 3, 6 and 13"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slides 2-12 left column",
+              "issue": "Mono timestamp and board-ID tags ('▶ 04:31 · board C01F3') are a metadata-chip tell",
+              "fix": "Remove them, or fold the source reference into a subtle italic caption"
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 1",
+              "issue": "The date, time and temperature pills look like dashboard chips and are irrelevant to the content",
+              "fix": "Remove them, or set them as plain italic text"
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 3",
+              "issue": "Generic two-card layout with a flat yellow banner, which looks like a template",
+              "fix": "Draw the two attempts as chalk diagrams on a board, and use a chalk underline instead of the banner"
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 4 and 10",
+              "issue": "Big section numerals ('02', '03') are placed arbitrarily, and slide 4's numeral crowds the eyebrow and the title",
+              "fix": "Place the numerals consistently on section-opening slides only"
+            },
+            {
+              "severity": "low",
+              "location": "Slide 13",
+              "issue": "The composition is unbalanced, with a large empty area and a thin closing line",
+              "fix": "Enlarge the diagram or give the open directions a stronger presence"
+            },
+            {
+              "severity": "low",
+              "location": "Slides 9 and 12",
+              "issue": "Chalkboard content overlaps or is clipped, for example the DUPOC and neutral label in the cycle diagram and the sparse bar chart",
+              "fix": "Re-lay out the board contents so labels do not collide"
+            }
+          ],
+          "evidence": [
+            "Slide 2 footer: '▶ 04:31 · board C01F3' tiny mono tag",
+            "Slide 1: three bordered mono pills '09/03/2026', '02:31 PM', '85.3°F'",
+            "Slide 3: two white-ish rounded cards plus a yellow banner",
+            "Slide 13: bottom half of the canvas empty, eyebrow overlapped by the SLIDE 13 label",
+            "Slide 9: 'DUPOC neutral' label overlapped by the arrows"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "The deck has a strong, coherent \"chalk and vellum\" identity. It uses cream vellum paper, dark chalkboard panels with a wood ledge, a serif and mono typographic pairing, and chalk-yellow and blue accents. It avoids the worst SaaS tells: there are no KPI tile grids and no icon-badge footers. Polish gaps keep it from publication grade. Small mono timestamp and board-ID tags (\"▶ 04:31 · board C01F3\") sit on most slides. The title slide has date, time and temperature pills that look like dashboard chips. Slide 3 is a generic two-card layout with a yellow banner. The section numerals (\"02\", \"03\") are placed arbitrarily. Eyebrow labels collide with the slide-number labels. The slides are text-heavy beside a chalkboard panel. Slide 13 leaves much of the canvas empty. Board content has some overlaps and clipping.)",
+              "passed_checks": [
+                "Consistent vellum paper and dark chalkboard palette across all 13 slides",
+                "Serif display titles with italic red accent give an editorial monograph feel",
+                "Chalkboard panels with a wood ledge and chalk-style handwriting suit the math-lecture subject",
+                "No KPI tile grids or icon-badge three-column footers",
+                "Tri-color footer rule and red hairline pull-quotes are used consistently"
+              ],
+              "failed_checks": [
+                "Monospace timestamp tags ('▶ 04:31 · board C01F3') appear on most slides, and these are the type of tell the rubric penalizes",
+                "Title slide metadata pills (date, time, temperature) look like dashboard chips",
+                "Slide 3 uses sterile cards with a flat yellow banner, a template-like feel",
+                "Section numerals ('02', '03') are placed inconsistently and are missing from most slides",
+                "Slide 13 leaves the lower-right and bottom areas empty, so the composition is unbalanced",
+                "Eyebrow labels collide with the SLIDE label on slides 3, 6 and 13"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slides 2-12 left column",
+                  "issue": "Mono timestamp and board-ID tags ('▶ 04:31 · board C01F3') are a metadata-chip tell",
+                  "fix": "Remove them, or fold the source reference into a subtle italic caption"
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 1",
+                  "issue": "The date, time and temperature pills look like dashboard chips and are irrelevant to the content",
+                  "fix": "Remove them, or set them as plain italic text"
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 3",
+                  "issue": "Generic two-card layout with a flat yellow banner, which looks like a template",
+                  "fix": "Draw the two attempts as chalk diagrams on a board, and use a chalk underline instead of the banner"
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 4 and 10",
+                  "issue": "Big section numerals ('02', '03') are placed arbitrarily, and slide 4's numeral crowds the eyebrow and the title",
+                  "fix": "Place the numerals consistently on section-opening slides only"
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 13",
+                  "issue": "The composition is unbalanced, with a large empty area and a thin closing line",
+                  "fix": "Enlarge the diagram or give the open directions a stronger presence"
+                },
+                {
+                  "severity": "low",
+                  "location": "Slides 9 and 12",
+                  "issue": "Chalkboard content overlaps or is clipped, for example the DUPOC and neutral label in the cycle diagram and the sparse bar chart",
+                  "fix": "Re-lay out the board contents so labels do not collide"
+                }
+              ],
+              "evidence": [
+                "Slide 2 footer: '▶ 04:31 · board C01F3' tiny mono tag",
+                "Slide 1: three bordered mono pills '09/03/2026', '02:31 PM', '85.3°F'",
+                "Slide 3: two white-ish rounded cards plus a yellow banner",
+                "Slide 13: bottom half of the canvas empty, eyebrow overlapped by the SLIDE 13 label",
+                "Slide 9: 'DUPOC neutral' label overlapped by the arrows"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 14.78
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.9
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "Slide 9, predator-prey diagram",
+          "issue": "The arrowhead overlaps the 'PrudentBot' label. The 'DUPOC neutral' label is clipped ('neutra') by an arrow, and the arrowheads sit on top of the ellipse text.",
+          "fix": "Reroute the arrows to end at the ellipse borders. Enlarge the ellipses and keep the labels clear of the paths.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 8, chalkboard top-right",
+          "issue": "The '¬X' label, the 'CUPOD(DUPOC)=C' line and the stacked ⊢ statements are crowded and misaligned. The curved underline sits awkwardly, and the box glyphs '□□¬□□¬Y' look broken.",
+          "fix": "Lay the equations out on an aligned grid with consistent spacing, and fix the glyph rendering.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 8 board",
+          "issue": "The layout mixes several boards. The lock icon and 'needs consistency' arrow are invented, and the text-heavy formulas are cramped and overlapping.",
+          "fix": "Redraw the S362/C02F6 board faithfully and drop the invented lock icon and arrow.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 13 diagram",
+          "issue": "The weak agent → padding → length-M proof → +1 step → anticipate & exploit chain is invented and not in the source frames.",
+          "fix": "Replace it with a redraw of the real board, or label it clearly as an explanatory schematic.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 9 'PrudentBot and Predator–Prey Dynamics'",
+          "issue": "The claim 'DUPOC wins on simplicity once nothing is left to punish' and the DUPOC 'neutral agent' role are not clearly in the transcript. The transcript says PrudentBot dominates once cooperate bots are gone.",
+          "fix": "Restate this with what the speaker actually said: PrudentBot feasts on CooperateBot, then dominates after no cooperate bots remain.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 12 'New Result: The Stronger Agent Exploits'",
+          "issue": "The exploitation claim and the 'M exceeds K to a large power' wording are imprecise. The speaker was unsure of the exact bounds, and slide 11 also states bounds without hedging.",
+          "fix": "Hedge the bounds, as the speaker did ('logarithmic and exponential, I don't have it at my fingertips').",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 3, 6, 13 and others, top-left",
+          "issue": "The black 'SLIDE NN' badge covers or touches the eyebrow text: 'I · MOTIVATION' on slide 3, 'II · MODAL AGENTS' on slide 6, and 'III · BOUNDED AGENTS' on slide 13 are partly hidden.",
+          "fix": "Move the badge outside the slide area, or add top margin to the eyebrow.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 6, 'C ✓' glyph",
+          "issue": "The check mark is cropped at the right edge of the card, and the connector line runs into the glyph.",
+          "fix": "Add padding and shorten the connector.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 10, 'D iff ∃ □_K...' and bottom number line",
+          "issue": "The lone 'C' wraps awkwardly under the brace case. The stray tick above 'he cooperation' floats unattached, and the '03' sits in empty space. The title wraps with 'K' as an orphan.",
+          "fix": "Fix the case layout, anchor the tick to a label, and rebalance the title.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 12, chalkboard",
+          "issue": "The bars and labels float without alignment, the 'gap ≥ log K' line is detached, and the math lines are small and uneven.",
+          "fix": "Align the elements and increase the font size.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 2, payoff matrix",
+          "issue": "The arrow overlaps the '3' cell and the D label, and the 'Reward' label is far from the matrix.",
+          "fix": "Place the arrow outside the cell text.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 12 bars",
+          "issue": "The K(weak) and M(strong) bars with the gap annotation are invented decoration. The 'm > k^1000' line also sits unattached below them.",
+          "fix": "Remove the bars or tie them to the source inequalities.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 9 cycle",
+          "issue": "The curved arrows overlap the ovals and the 'DUPOC neutral' label is clipped. The direction of exploitation is ambiguous.",
+          "fix": "Reroute the arrows and label each one.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 2-12 left column",
+          "issue": "Mono timestamp and board-ID tags ('▶ 04:31 · board C01F3') are a metadata-chip tell",
+          "fix": "Remove them, or fold the source reference into a subtle italic caption",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 1",
+          "issue": "The date, time and temperature pills look like dashboard chips and are irrelevant to the content",
+          "fix": "Remove them, or set them as plain italic text",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 3",
+          "issue": "Generic two-card layout with a flat yellow banner, which looks like a template",
+          "fix": "Draw the two attempts as chalk diagrams on a board, and use a chalk underline instead of the banner",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 4 and 10",
+          "issue": "Big section numerals ('02', '03') are placed arbitrarily, and slide 4's numeral crowds the eyebrow and the title",
+          "fix": "Place the numerals consistently on section-opening slides only",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 5, 7 and 8",
+          "issue": "The middle chapter is dense with definitions. The causal chain from Löb to DUPOC cooperation to CUPOD defection is only loosely connected.",
+          "fix": "Add explicit 'therefore' linking lines between slides 7 and 8.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 13",
+          "issue": "The ending slide crams the final result and the open directions together. The multi-agent and evolutionary-dynamics point is a small footer.",
+          "fix": "Give the closing open-directions point its own space, or credit James Payer's evolutionary work.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 2-13, source and timestamp captions and eyebrow labels",
+          "issue": "The mono captions such as '▶ 04:31 · board C01F3' are tiny and low-contrast.",
+          "fix": "Raise the size to at least 11-12px and darken the colour.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 13",
+          "issue": "The slide has a lot of empty space, and the small 'padding' and 'log K' labels in blue on dark are small.",
+          "fix": "Enlarge the diagram and its labels.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 6, 10",
+          "issue": "Slide 6 uses an invented checkmark and colored C/D outputs. Slide 10 has a stray tick under the 'he cooperation' quote.",
+          "fix": "Match the source marks or remove them.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 13",
+          "issue": "The composition is unbalanced, with a large empty area and a thin closing line",
+          "fix": "Enlarge the diagram or give the open directions a stronger presence",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Slides 9 and 12",
+          "issue": "Chalkboard content overlaps or is clipped, for example the DUPOC and neutral label in the cycle diagram and the sparse bar chart",
+          "fix": "Re-lay out the board contents so labels do not collide",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "deck",
+        "images": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_3.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_4.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_12.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_13.png"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_12.png",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/slides_png/slide_13.png"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_3.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/deck/slides_sheet_4.jpg"
+        ],
+        "style_ref_path": null,
+        "style_ref_url": null,
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+        "visible_text": "[SLIDE 1 | cover | Introduction and motivation] Some New Results in Open Source Game Theory -- Jacob Tsimerman, University of Toronto, speaking at IPAM at UCLA | He calls the project a successful experiment in doing research with AI agents | All the new results came from real collaboration with AI (Note: Open with Tsimerman's framing: he is new to AI safety and treats this project as a successful experiment in doing research with AI agents.)\n[SLIDE 2 | diagram-explainer | Introduction and motivation] Cooperation Is Hard: The Prisoner's Dilemma -- Mutual cooperation pays 2 each, and mutual defection pays 1 each | Betraying someone who cooperates earns 3 points instead of 2 | So defecting is always tempting, and cooperation breaks down (Note: Set the notation for the reward box. The temptation to defect is the whole problem.)\n[SLIDE 3 | comparison | Introduction and motivation] Two Ways to Incentivize Cooperation -- Attempt 1: commitment devices, such as promising a judge in advance | Attempt 2: let agents read each other's source code | Naive rule: cooperate if your code is literally my code | Matching exact code is brittle, so agents must reason about behavior (Note: This is the bridge to modal agents: agents should reason about what the opponent's code will do, not just compare strings.)\n[SLIDE 4 | chapter-opener | Modal agents and provability] Modal Agents: Bots That Prove Things -- CooperateBot always cooperates, and DefectBot always defects | Fairbot cooperates if it can prove its opponent cooperates with it | Each bot's action depends on what is provable in Peano Arithmetic (PA) (Note: Ask the audience what Fairbot does when it plays against itself, and hold the answer until Löb.)\n[SLIDE 5 | mechanism-flow | Modal agents and provability] Self-Reference Is Well Defined -- How can Fairbot reason about its own code? | Kleene's recursion theorem constructs the needed fixed point | The construction is fully constructive and legal, nothing mysterious (Note: Programs that reason about their own source code are well defined.)\n[SLIDE 6 | split-insight | Modal agents and provability] DUPOC vs CUPOD: A Surprising Flip -- DUPOC (renamed Fairbot): defect unless there is a proof of cooperation | CUPOD: cooperate unless there is a proof of defection | DUPOC cooperates with itself, but CUPOD defects against itself (Note: This surprises most people the first time they see it, because DUPOC feels much meaner than CUPOD.)\n[SLIDE 7 | equation-breakdown | Modal agents and provability] Löb's Theorem: The Key Lever -- Gödel: if PA is consistent, PA cannot prove its own consistency | Löb: if PA proves (□P → P), then PA proves P | Löb is stronger than Gödel's theorem and fits agents reasoning about each other (Note: Build up Löb's theorem. From it, DUPOC's self-cooperation follows immediately.)\n[SLIDE 8 | diagram-explainer | Modal agents and provability] DUPOC Exploits CUPOD, but Unprovably -- Plug in X = DUPOC: Löb forces cooperation | Symmetrically, CUPOD defects against itself | DUPOC takes advantage of CUPOD, yet this fact cannot be proven (Note: Proving that a statement cannot be proven would require consistency, which PA cannot prove.)\n[SLIDE 9 | comparison | Modal agents and provability] PrudentBot and Predator–Prey Dynamics -- PrudentBot cooperates with itself but punishes CooperateBot | CooperateBot is the prey, PrudentBot the predator, DUPOC the neutral agent | DUPOC wins on simplicity once nothing is left to punish (Note: In the evolutionary view, these bots play each other at random over and over.)\n[SLIDE 10 | chapter-opener | Bounded agents and new results] Bounded Agents: Proofs of Length ≤ K -- Unbounded proof search often never terminates | It also doesn't capture how intelligent an agent is | Critch's model: search all proofs of length at most K (Note: Moving to proof length makes it possible to model how intelligent an opponent is.)\n[SLIDE 11 | equation-breakdown | Bounded agents and new results] Bounded Löb Keeps Cooperation Alive -- DUPOC_K and DUPOC_M still cooperate when K and M are large | Idea: a bounded version of Löb's theorem | X becomes: no short proof that there is no short proof of X (Note: The bounds depend on the encoding, but a reasonable encoding gives this theorem.)\n[SLIDE 12 | split-insight | Bounded agents and new results] New Result: The Stronger Agent Exploits -- When M is much larger than K, DUPOC_M exploits the weaker agent | It needs headroom of about log K | A second result holds when M exceeds K to a large power, via CUPOD (Note: Tsimerman calls this the new result of the talk. Notably, it requires facing a stronger opponent.)\n[SLIDE 13 | synthesis | Bounded agents and new results] Pad the Proof, Then Go One Step Further -- Since M > K, any length-K proof can be padded into a length-M proof | log K is the encoding headroom needed to combine the proofs | Result two uses Pudlák's short proofs that no shorter inconsistency proofs exist | Open directions: multi-agent bots and their evolutionary dynamics (Note: The stronger agent reasons: if my opponent could find it, I can find it too and do a little more with it. This is a new phenomenon specific to bounded agents mo)",
+        "dom_hint": {
+          "passed": true,
+          "score": 10.0,
+          "violation_count": 0,
+          "failing_ids": [],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Chalk &amp; Vellum — Provability Monograph",
+          "tier": "TIER_2_PARTIAL_CUE",
+          "slide_count": 13,
+          "titles": [
+            "Slide 1: Some New Results in Open Source Game Theory",
+            "Slide 2: Cooperation Is Hard: The Prisoner's Dilemma",
+            "Slide 3: Two Ways to Incentivize Cooperation",
+            "Slide 4: Modal Agents: Bots That Prove Things",
+            "Slide 5: Self-Reference Is Well Defined",
+            "Slide 6: DUPOC vs CUPOD: A Surprising Flip",
+            "Slide 7: Löb's Theorem: The Key Lever",
+            "Slide 8: DUPOC Exploits CUPOD, but Unprovably",
+            "Slide 9: PrudentBot and Predator–Prey Dynamics",
+            "Slide 10: Bounded Agents: Proofs of Length ≤ K",
+            "Slide 11: Bounded Löb Keeps Cooperation Alive",
+            "Slide 12: New Result: The Stronger Agent Exploits",
+            "Slide 13: Pad the Proof, Then Go One Step Further"
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 25.54,
+      "errors": []
+    },
+    "infographic": {
+      "ok": true,
+      "vertical": "infographic",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 62.0,
+      "visual_score": 63.0,
+      "overall_score": 62.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 72.0,
+          "summary": "The infographic covers the whole arc in order, ends on a real payoff (padding and the Pudlák-based result), and has no ad contamination. Weaknesses: it drops the opening AI-collaboration hook, it labels DUPOC as Fairbot (the transcript says Fairbot, which is not the same bot), and the Löb plate is cluttered with boxes that have no source. Section II has no explicit takeaway. Some bridges are only the \"So... / But... / Then...\" arrow labels.",
+          "passed_checks": [
+            "Sections I-V follow the video chapters in order",
+            "The ending is a real payoff (padding, log K headroom, Pudlák, open directions), not a recycled intro",
+            "No sponsor or channel-promo content",
+            "Red arrow captions give causal bridges (So / But / Then what happens...)",
+            "Verdict repeats the padding argument and takeaways cite timestamps",
+            "Open directions (multi-agent versions, evolutionary dynamics) match the transcript's close"
+          ],
+          "failed_checks": [
+            "The opening hook (AI-agent collaboration, AI safety newcomer) is absent",
+            "Possible mislabeling and unsupported content on some plates",
+            "Chapter 1 and the modal-agent material are covered thinly (only the 2:32 and 09:20 slides)",
+            "The verdict is somewhat redundant with section V"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Plate II (Modal Agents), band_2",
+              "issue": "DUPOC is labeled '(Fairbot)' and a 'BoTS' acronym appears. The transcript describes Fairbot as a separate bot from the DUPOC definition. The slide payoffs (3/2/1/0) and the 'DUPOC (Fairbot)' label are not clearly backed by the transcript.",
+              "fix": "Define the bots as the speaker does, and drop the BoTS label and any other unsourced labels."
+            },
+            {
+              "severity": "medium",
+              "location": "Plate III (Löb), band_3 matrix",
+              "issue": "The matrix includes PrudentBot and CooperateBot entries, with a mostly empty grid. The slide says 'DUPOC exploits CUPOD' and 'PrudentBot punishes CooperateBot'. The transcript only loosely supports the evolutionary part, and the grid looks unfinished.",
+              "fix": "Fill the matrix or cut it down to the cases the speaker covers, with timestamps."
+            },
+            {
+              "severity": "medium",
+              "location": "Hero and Plate I, band_1",
+              "issue": "The talk's opening hook (an AI-collaboration experiment) is never mentioned. The hero timestamp is 53:02 and the slide gives no framing.",
+              "fix": "Add one line on the AI-agent-collaborated results to the hero or Plate I."
+            },
+            {
+              "severity": "low",
+              "location": "Plate V, band_4",
+              "issue": "Formulas such as 'm ≫ k^1000' and 'f = m − k − cst' are on the slide but are not explained in the transcript. The 'K→M cooperate (Critch)' arrow is loosely supported.",
+              "fix": "Annotate the formulas or remove them."
+            },
+            {
+              "severity": "low",
+              "location": "Plate IV, band_4",
+              "issue": "The 'open → ? bounded DUPOC vs bounded CUPOD' box is not directly supported by the transcript.",
+              "fix": "Remove the box or state the open question as the speaker did."
+            }
+          ],
+          "evidence": [
+            "Hero: 'Code-reading agents can cooperate stably through proofs, and a bounded Löb theorem shows stronger agents can outthink weaker ones.'",
+            "Plate I bridge: 'So agents must reason about what opponent code does'",
+            "Plate III bridge: 'But unbounded proof search often never terminates'",
+            "Plate IV bridge: 'Then what happens when one agent is far stronger?'",
+            "Plate V: 'pads any length-K proof into a length-M proof... Pavel Pudlák's short-proof work. Open: multi-agent bots and evolutionary dynamics.'",
+            "Verdict takeaways i-iii are timestamped 27:28, 47:16 and 50:20"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "The infographic covers the whole arc in order, ends on a real payoff (padding and the Pudlák-based result), and has no ad contamination. Weaknesses: it drops the opening AI-collaboration hook, it labels DUPOC as Fairbot (the transcript says Fairbot, which is not the same bot), and the Löb plate is cluttered with boxes that have no source. Section II has no explicit takeaway. Some bridges are only the \"So... / But... / Then...\" arrow labels.",
+              "passed_checks": [
+                "Sections I-V follow the video chapters in order",
+                "The ending is a real payoff (padding, log K headroom, Pudlák, open directions), not a recycled intro",
+                "No sponsor or channel-promo content",
+                "Red arrow captions give causal bridges (So / But / Then what happens...)",
+                "Verdict repeats the padding argument and takeaways cite timestamps",
+                "Open directions (multi-agent versions, evolutionary dynamics) match the transcript's close"
+              ],
+              "failed_checks": [
+                "The opening hook (AI-agent collaboration, AI safety newcomer) is absent",
+                "Possible mislabeling and unsupported content on some plates",
+                "Chapter 1 and the modal-agent material are covered thinly (only the 2:32 and 09:20 slides)",
+                "The verdict is somewhat redundant with section V"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Plate II (Modal Agents), band_2",
+                  "issue": "DUPOC is labeled '(Fairbot)' and a 'BoTS' acronym appears. The transcript describes Fairbot as a separate bot from the DUPOC definition. The slide payoffs (3/2/1/0) and the 'DUPOC (Fairbot)' label are not clearly backed by the transcript.",
+                  "fix": "Define the bots as the speaker does, and drop the BoTS label and any other unsourced labels."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Plate III (Löb), band_3 matrix",
+                  "issue": "The matrix includes PrudentBot and CooperateBot entries, with a mostly empty grid. The slide says 'DUPOC exploits CUPOD' and 'PrudentBot punishes CooperateBot'. The transcript only loosely supports the evolutionary part, and the grid looks unfinished.",
+                  "fix": "Fill the matrix or cut it down to the cases the speaker covers, with timestamps."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Hero and Plate I, band_1",
+                  "issue": "The talk's opening hook (an AI-collaboration experiment) is never mentioned. The hero timestamp is 53:02 and the slide gives no framing.",
+                  "fix": "Add one line on the AI-agent-collaborated results to the hero or Plate I."
+                },
+                {
+                  "severity": "low",
+                  "location": "Plate V, band_4",
+                  "issue": "Formulas such as 'm ≫ k^1000' and 'f = m − k − cst' are on the slide but are not explained in the transcript. The 'K→M cooperate (Critch)' arrow is loosely supported.",
+                  "fix": "Annotate the formulas or remove them."
+                },
+                {
+                  "severity": "low",
+                  "location": "Plate IV, band_4",
+                  "issue": "The 'open → ? bounded DUPOC vs bounded CUPOD' box is not directly supported by the transcript.",
+                  "fix": "Remove the box or state the open question as the speaker did."
+                }
+              ],
+              "evidence": [
+                "Hero: 'Code-reading agents can cooperate stably through proofs, and a bounded Löb theorem shows stronger agents can outthink weaker ones.'",
+                "Plate I bridge: 'So agents must reason about what opponent code does'",
+                "Plate III bridge: 'But unbounded proof search often never terminates'",
+                "Plate IV bridge: 'Then what happens when one agent is far stronger?'",
+                "Plate V: 'pads any length-K proof into a length-M proof... Pavel Pudlák's short-proof work. Open: multi-agent bots and evolutionary dynamics.'",
+                "Verdict takeaways i-iii are timestamped 27:28, 47:16 and 50:20"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 15.36
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 15.48
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 52.0,
+          "summary": "The editorial typography is strong, but several chalkboard diagrams have real collisions and clipping. The DOM check reporting 0 violations is wrong. The worst problems are in the Section I payoff matrix and \"Attempt\" card, the Section III chart and table, and the Section IV diagram.",
+          "passed_checks": [
+            "Headline and section title hierarchy is strong and legible",
+            "Takeaways list is clean, with good spacing and contrast",
+            "Verdict card text has good contrast and breathing room",
+            "Band 1 hero Bot A / Bot B diagram is clean",
+            "Section V pad/length diagram is clear"
+          ],
+          "failed_checks": [
+            "Text overlaps",
+            "Clipping and overflow",
+            "Malformed SVG arrows and curves",
+            "Tiny captions",
+            "Diagram internal density and placement"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Band 1, Section I payoff matrix",
+              "issue": "The yellow arrow lands on the 'D' row label and collides with it. 'D' is also jammed against the cell border. The 'C' row label and the 'Reward' label crowd the matrix. The '3 instead of 2' arrow is tangled and does not point at a clear target.",
+              "fix": "Add spacing between the row labels and the matrix. Redraw the arrow from the '3 instead of 2' label to the 3 cell, avoiding the 'D' label."
+            },
+            {
+              "severity": "high",
+              "location": "Band 1 and Band 2, second 'ATTEMPT' card",
+              "issue": "The red zigzag line runs through the card's right edge and cuts through the final word of 'brittle: most aren't literally you'. The text touches the card border and appears clipped.",
+              "fix": "Move the zigzag outside the card or shorten it, and widen the card padding so the text wraps inside."
+            },
+            {
+              "severity": "high",
+              "location": "Band 3, Section III chart",
+              "issue": "The 'PrudentBot ↑' and 'CooperateBot ↓' labels sit on top of the crossing curves and arrowheads, so they collide and are hard to read. The 'time →' label floats away from the axis.",
+              "fix": "Move the labels clear of the curves, to the line ends or the right side. Place 'time →' under the x-axis."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 3, Section III table",
+              "issue": "The small 'DUPOC vs CUPOD' caption in the D* cell touches and overflows the cell borders. Most cells are empty, so the table looks unfinished.",
+              "fix": "Shrink or reposition the caption inside the cell, or use a footnote. Fill or remove the empty cells."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 2, Modal agents board",
+              "issue": "The loop arrow below DUPOC does not clearly connect to anything. The '⊢ = “PA proves”' and 'DUPOC's own source code' captions float with large gaps. The caption text is small.",
+              "fix": "Anchor the arrow to the DUPOC box and the caption. Group the captions and increase their size."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 3 to 4, Section IV board",
+              "issue": "The 'cooperate (Critch)' label with its emoji crowds the Bounded Löb line. The 'proof length →' caption sits tight under the DUPOC_M box. The board is dense with formulas, and some use raw underscores ('□_k X'). The '? bounded DUPOC vs bounded CUPOD' dashed box sits tightly against its text.",
+              "fix": "Add vertical spacing and typeset the subscripts properly. Add padding inside the dashed box."
+            },
+            {
+              "severity": "low",
+              "location": "Band 4, Section V board",
+              "issue": "The light-blue captions ('m > k^1000', 'log K headroom') are small, and the board has raw notation such as 'k^1000'. The 'Z = (Y → X) Claim: Z → Z' line is cryptic and sits loose. The tiny 'M > K' under the verdict roof glyph on band 5 is almost unreadable.",
+              "fix": "Increase the caption size and use proper superscripts. Enlarge the 'M > K' label."
+            }
+          ],
+          "evidence": [
+            "Band 1: 'D' label overlapped by the yellow arrowhead at the payoff matrix lower left; the red zigzag runs through the right edge of the second Attempt card and 'you' touches it",
+            "Band 3: 'PrudentBot ↑' and 'CooperateBot ↓' sit on the crossing curves; 'DUPOC vs CUPOD' touches the D* cell border",
+            "Band 2: the loop arrow under DUPOC floats; captions are scattered",
+            "Band 4: 'cooperate (Critch)' label is cramped; underscore notation '□_k X' appears raw",
+            "Band 5: 'M > K' under the roof glyph is tiny; the takeaways list is clean"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 52.0,
+              "summary": "The editorial typography is strong, but several chalkboard diagrams have real collisions and clipping. The DOM check reporting 0 violations is wrong. The worst problems are in the Section I payoff matrix and \"Attempt\" card, the Section III chart and table, and the Section IV diagram.",
+              "passed_checks": [
+                "Headline and section title hierarchy is strong and legible",
+                "Takeaways list is clean, with good spacing and contrast",
+                "Verdict card text has good contrast and breathing room",
+                "Band 1 hero Bot A / Bot B diagram is clean",
+                "Section V pad/length diagram is clear"
+              ],
+              "failed_checks": [
+                "Text overlaps",
+                "Clipping and overflow",
+                "Malformed SVG arrows and curves",
+                "Tiny captions",
+                "Diagram internal density and placement"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Band 1, Section I payoff matrix",
+                  "issue": "The yellow arrow lands on the 'D' row label and collides with it. 'D' is also jammed against the cell border. The 'C' row label and the 'Reward' label crowd the matrix. The '3 instead of 2' arrow is tangled and does not point at a clear target.",
+                  "fix": "Add spacing between the row labels and the matrix. Redraw the arrow from the '3 instead of 2' label to the 3 cell, avoiding the 'D' label."
+                },
+                {
+                  "severity": "high",
+                  "location": "Band 1 and Band 2, second 'ATTEMPT' card",
+                  "issue": "The red zigzag line runs through the card's right edge and cuts through the final word of 'brittle: most aren't literally you'. The text touches the card border and appears clipped.",
+                  "fix": "Move the zigzag outside the card or shorten it, and widen the card padding so the text wraps inside."
+                },
+                {
+                  "severity": "high",
+                  "location": "Band 3, Section III chart",
+                  "issue": "The 'PrudentBot ↑' and 'CooperateBot ↓' labels sit on top of the crossing curves and arrowheads, so they collide and are hard to read. The 'time →' label floats away from the axis.",
+                  "fix": "Move the labels clear of the curves, to the line ends or the right side. Place 'time →' under the x-axis."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 3, Section III table",
+                  "issue": "The small 'DUPOC vs CUPOD' caption in the D* cell touches and overflows the cell borders. Most cells are empty, so the table looks unfinished.",
+                  "fix": "Shrink or reposition the caption inside the cell, or use a footnote. Fill or remove the empty cells."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 2, Modal agents board",
+                  "issue": "The loop arrow below DUPOC does not clearly connect to anything. The '⊢ = “PA proves”' and 'DUPOC's own source code' captions float with large gaps. The caption text is small.",
+                  "fix": "Anchor the arrow to the DUPOC box and the caption. Group the captions and increase their size."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 3 to 4, Section IV board",
+                  "issue": "The 'cooperate (Critch)' label with its emoji crowds the Bounded Löb line. The 'proof length →' caption sits tight under the DUPOC_M box. The board is dense with formulas, and some use raw underscores ('□_k X'). The '? bounded DUPOC vs bounded CUPOD' dashed box sits tightly against its text.",
+                  "fix": "Add vertical spacing and typeset the subscripts properly. Add padding inside the dashed box."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 4, Section V board",
+                  "issue": "The light-blue captions ('m > k^1000', 'log K headroom') are small, and the board has raw notation such as 'k^1000'. The 'Z = (Y → X) Claim: Z → Z' line is cryptic and sits loose. The tiny 'M > K' under the verdict roof glyph on band 5 is almost unreadable.",
+                  "fix": "Increase the caption size and use proper superscripts. Enlarge the 'M > K' label."
+                }
+              ],
+              "evidence": [
+                "Band 1: 'D' label overlapped by the yellow arrowhead at the payoff matrix lower left; the red zigzag runs through the right edge of the second Attempt card and 'you' touches it",
+                "Band 3: 'PrudentBot ↑' and 'CooperateBot ↓' sit on the crossing curves; 'DUPOC vs CUPOD' touches the D* cell border",
+                "Band 2: the loop arrow under DUPOC floats; captions are scattered",
+                "Band 4: 'cooperate (Critch)' label is cramped; underscore notation '□_k X' appears raw",
+                "Band 5: 'M > K' under the roof glyph is tiny; the takeaways list is clean"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 16.3
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 16.42
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 52.0,
+          "summary": "The redrawn chalkboards cover the right topics (Löb, modal agents, bounded proofs, padding), but several carry invented or garbled content. The Löb slide's payoff table and curve chart look made up. The bounded slide shows an unsupported DUPOC_K to DUPOC_M arrow and a mislabeled number line. The padding diagram mixes in an unrelated formula. Many small labels collide or are clipped.",
+          "passed_checks": [
+            "Headline Löb formula □(□P→P)→□P is correct",
+            "Modal bot definitions (CB, DB, DUPOC=Fairbot, CUPOD) match source frames",
+            "Gödel/Löb statements and the symbol legend (¬, ⊥, ⊢) are mostly faithful",
+            "Bounded □_K definition and CUPOD_K/DUPOC_K formulas are faithful",
+            "Pad-bar concept (length K padded to M) matches the thesis"
+          ],
+          "failed_checks": [
+            "Löb slide table and curve chart are not in the source frames",
+            "Bounded slide invents a DUPOC_K to DUPOC_M 'cooperate (Critch)' arrow",
+            "Number line K–M with 'smaller ≥ log of larger' is mislabeled",
+            "Prisoner's dilemma payoff matrix is not labelled coherently and has a mangled arrow",
+            "Cards in the dilemma diagram are clipped, with overlapping text",
+            "Padding diagram has a stray Z=(Y→X) formula and 'f = m−k−cst' with no context",
+            "Hero diagram arrows (Bot A to Bot B) imply a false relationship"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Band 3, Löb slide table and chart",
+              "issue": "The 3x4 grid (self / CUPOD / CooperateBot columns; DUPOC / CUPOD / PrudentBot rows) is mostly empty and has cells with an unexplained D*. A 'PrudentBot ↑ / CooperateBot ↓' crossing-curves chart with 'time →' has no source in the frames or transcript.",
+              "fix": "Redraw the real board: the PrudentBot definition and the Löb proof steps. Remove the invented chart. Fill in or drop the empty grid."
+            },
+            {
+              "severity": "high",
+              "location": "Band 3-4, Bounded agents slide",
+              "issue": "The DUPOC_K → DUPOC_M 'cooperate (Critch)' arrow, the K–M number line with 'smaller ≥ log of larger', and the 'open → ? bounded DUPOC vs bounded CUPOD' dashed box are not on the source board. The relationships are invented or garbled.",
+              "fix": "Redraw the board's bounded-Löb formulas and the Q about CUPOD_K vs DUPOC_K. State the log condition correctly."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 4, Padding diagram",
+              "issue": "The pad bar is shown beside a 'Thm (2): if m ≫ k^1000, then ⊢ … = D' line, but the weaker bar has no source context, and the stray 'Z=(Y→X) Claim: Z→Z' and 'f=m−k−cst' lines are disconnected. The curved arrow to 'one more step' is decorative.",
+              "fix": "Tie the formulas to the proof steps and remove the decorative arrow."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 1, Dilemma slide",
+              "issue": "The payoff grid has an overlapping 'D' and a mangled yellow arrow. A jagged red line clips the card text ('brittle: most aren't literally you'). The 'Reward' label sits awkwardly.",
+              "fix": "Fix the arrow so it points cleanly at the 3 cell, widen the card, and remove the zigzag."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 1, Hero diagram",
+              "issue": "The Bot A / Bot B arrows carry the Löb formula, which implies that Löb is a message passed between the bots. That is not a real relationship.",
+              "fix": "Show the bots reading each other's code, with the formula as a separate caption."
+            },
+            {
+              "severity": "low",
+              "location": "Band 2-3",
+              "issue": "'DUPOC vs CUPOD' overlaps the cell edge. 'PrudentBot ↑' overlaps the curve. The loose ⊢ symbol floats without context.",
+              "fix": "Fix the spacing and anchor the labels."
+            }
+          ],
+          "evidence": [
+            "Band 3: the Löb chalkboard includes a crossing-curves 'PrudentBot punishes CooperateBot' chart that does not appear in the source frames",
+            "Band 4: a DUPOC_K → DUPOC_M arrow labelled 'cooperate (Critch)' and a K–M axis with 'smaller ≥ log of larger'",
+            "Band 1: the payoff-matrix arrow overlaps the D label, and the red zigzag clips the card text",
+            "Band 4: 'Z = (Y → X) Claim: Z → Z' and 'f = m − k − cst' sit as loose lines under the pad bars",
+            "Source sheet C03F1 and C02F2 confirm the bounded □_K and modal-bot formulas that the redraw reproduces correctly"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 52.0,
+              "summary": "The redrawn chalkboards cover the right topics (Löb, modal agents, bounded proofs, padding), but several carry invented or garbled content. The Löb slide's payoff table and curve chart look made up. The bounded slide shows an unsupported DUPOC_K to DUPOC_M arrow and a mislabeled number line. The padding diagram mixes in an unrelated formula. Many small labels collide or are clipped.",
+              "passed_checks": [
+                "Headline Löb formula □(□P→P)→□P is correct",
+                "Modal bot definitions (CB, DB, DUPOC=Fairbot, CUPOD) match source frames",
+                "Gödel/Löb statements and the symbol legend (¬, ⊥, ⊢) are mostly faithful",
+                "Bounded □_K definition and CUPOD_K/DUPOC_K formulas are faithful",
+                "Pad-bar concept (length K padded to M) matches the thesis"
+              ],
+              "failed_checks": [
+                "Löb slide table and curve chart are not in the source frames",
+                "Bounded slide invents a DUPOC_K to DUPOC_M 'cooperate (Critch)' arrow",
+                "Number line K–M with 'smaller ≥ log of larger' is mislabeled",
+                "Prisoner's dilemma payoff matrix is not labelled coherently and has a mangled arrow",
+                "Cards in the dilemma diagram are clipped, with overlapping text",
+                "Padding diagram has a stray Z=(Y→X) formula and 'f = m−k−cst' with no context",
+                "Hero diagram arrows (Bot A to Bot B) imply a false relationship"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Band 3, Löb slide table and chart",
+                  "issue": "The 3x4 grid (self / CUPOD / CooperateBot columns; DUPOC / CUPOD / PrudentBot rows) is mostly empty and has cells with an unexplained D*. A 'PrudentBot ↑ / CooperateBot ↓' crossing-curves chart with 'time →' has no source in the frames or transcript.",
+                  "fix": "Redraw the real board: the PrudentBot definition and the Löb proof steps. Remove the invented chart. Fill in or drop the empty grid."
+                },
+                {
+                  "severity": "high",
+                  "location": "Band 3-4, Bounded agents slide",
+                  "issue": "The DUPOC_K → DUPOC_M 'cooperate (Critch)' arrow, the K–M number line with 'smaller ≥ log of larger', and the 'open → ? bounded DUPOC vs bounded CUPOD' dashed box are not on the source board. The relationships are invented or garbled.",
+                  "fix": "Redraw the board's bounded-Löb formulas and the Q about CUPOD_K vs DUPOC_K. State the log condition correctly."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 4, Padding diagram",
+                  "issue": "The pad bar is shown beside a 'Thm (2): if m ≫ k^1000, then ⊢ … = D' line, but the weaker bar has no source context, and the stray 'Z=(Y→X) Claim: Z→Z' and 'f=m−k−cst' lines are disconnected. The curved arrow to 'one more step' is decorative.",
+                  "fix": "Tie the formulas to the proof steps and remove the decorative arrow."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 1, Dilemma slide",
+                  "issue": "The payoff grid has an overlapping 'D' and a mangled yellow arrow. A jagged red line clips the card text ('brittle: most aren't literally you'). The 'Reward' label sits awkwardly.",
+                  "fix": "Fix the arrow so it points cleanly at the 3 cell, widen the card, and remove the zigzag."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 1, Hero diagram",
+                  "issue": "The Bot A / Bot B arrows carry the Löb formula, which implies that Löb is a message passed between the bots. That is not a real relationship.",
+                  "fix": "Show the bots reading each other's code, with the formula as a separate caption."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 2-3",
+                  "issue": "'DUPOC vs CUPOD' overlaps the cell edge. 'PrudentBot ↑' overlaps the curve. The loose ⊢ symbol floats without context.",
+                  "fix": "Fix the spacing and anchor the labels."
+                }
+              ],
+              "evidence": [
+                "Band 3: the Löb chalkboard includes a crossing-curves 'PrudentBot punishes CooperateBot' chart that does not appear in the source frames",
+                "Band 4: a DUPOC_K → DUPOC_M arrow labelled 'cooperate (Critch)' and a K–M axis with 'smaller ≥ log of larger'",
+                "Band 1: the payoff-matrix arrow overlaps the D label, and the red zigzag clips the card text",
+                "Band 4: 'Z = (Y → X) Claim: Z → Z' and 'f = m − k − cst' sit as loose lines under the pad bars",
+                "Source sheet C03F1 and C02F2 confirm the bounded □_K and modal-bot formulas that the redraw reproduces correctly"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 18.09
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 18.21
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 74.0,
+          "summary": "The infographic has a coherent \"chalk & vellum\" identity. It uses a cream vellum ground, dark chalkboard panels with wood rails, a serif editorial voice, and chalk-yellow and blue annotations. It avoids KPI grids and icon-badge footers. The polish gaps are repeated monospace timestamps used as metadata, and chalkboard content that is cluttered or sloppy. Some elements also clip or overlap.",
+          "passed_checks": [
+            "Cohesive palette: cream vellum, dark slate chalkboard, ochre, navy and oxblood accents",
+            "Strong serif editorial typography with italic emphasis and a gold/navy rule under each title",
+            "Chalk-style hand-drawn arrows, underlines and diagrams on the boards match the concept",
+            "No KPI tile grids or icon-badge 3-column footer cards",
+            "Takeaways use roman numerals and hairline rules, which suit a monograph",
+            "Dark/light polarity is deliberate: dark boards on light vellum"
+          ],
+          "failed_checks": [
+            "Monospace timestamps appear throughout: 'ARGUMENT · 53:02', '2:32', '09:20', '25:21', a '▸ 50:12' pill, and right-aligned 27:28, 47:16 and 50:20 in the takeaways",
+            "The timestamp 'pills' with dotted underlines read as generic video-tool metadata, not monograph voice",
+            "Chalkboard layouts are loose and cluttered, with uneven spacing and floating labels",
+            "Sterile rounded-style cream cards sit on the dark board (ATTEMPT cards)",
+            "A colour emoji (🤝) breaks the chalk illustration language",
+            "The vellum background shows visible band seams and gradient discontinuities between sections"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Header eyebrows, inline '▸ 2:32' and '▸ 50:12', and the takeaways' right-aligned times",
+              "issue": "Monospace timestamp pills and labels are repeated on nearly every section. This is a prominent SaaS/video-tool tell.",
+              "fix": "Remove them, or set them as small serif italic marginalia such as 'at 53 min'."
+            },
+            {
+              "severity": "medium",
+              "location": "Section 1 board, ATTEMPT cards",
+              "issue": "The red zigzag overlaps the card, and the text 'brittle: most aren't literally you' is clipped. The cream cards look like pasted UI boxes.",
+              "fix": "Draw the cards as chalk-outlined or paper-pinned notes. Fix the clipping."
+            },
+            {
+              "severity": "medium",
+              "location": "Section 1 payoff matrix",
+              "issue": "The 'D' label collides with the arrow. The 'payoffs = row player's' caption and the 'Reward' label are misaligned.",
+              "fix": "Realign the labels and rework the arrow path."
+            },
+            {
+              "severity": "medium",
+              "location": "Modal agents board",
+              "issue": "Large dead space and floating labels ('DUPOC's own source code', ⊢ = 'PA proves'), with a loose looping arrow.",
+              "fix": "Tighten the composition and anchor the annotations."
+            },
+            {
+              "severity": "medium",
+              "location": "Löb board",
+              "issue": "The table has empty dark cells and the text 'DUPOC vs CUPOD' overflows its cell. The chart labels overlap the curves.",
+              "fix": "Fill or remove the empty cells. Reposition the labels."
+            },
+            {
+              "severity": "low",
+              "location": "Bounded agents board",
+              "issue": "The colour handshake emoji clashes with the chalk style. The text uses raw underscore notation such as '□_k' and 'DUPOC_K'.",
+              "fix": "Draw a chalk glyph. Use proper subscripts."
+            },
+            {
+              "severity": "low",
+              "location": "Band seams",
+              "issue": "Visible horizontal tone shifts between sections and a repeated red arrow flourish after every section feel templated.",
+              "fix": "Use a continuous background. Vary or reduce the arrow flourishes."
+            }
+          ],
+          "evidence": [
+            "Band 1 eyebrow 'ARGUMENT · 53:02' in a monospace face; the nav row 'I · The Dilemma … V · New Result' is also monospace",
+            "Band 2 'II · MODAL AGENTS · 09:20' and the inline '▸ 2:32' with a dotted underline",
+            "Band 4 'V · NEW RESULT ▸ 50:12' pill",
+            "Band 5 takeaways list with right-aligned monospace '27:28', '47:16', '50:20'",
+            "Band 3 'DUPOC vs CUPOD' text overflows its cell; empty dark cells in the table",
+            "Band 4 🤝 emoji in the chalk board",
+            "Band 1 cream ATTEMPT cards with a clipped 'brittle: most aren't literally you'"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 74.0,
+              "summary": "The infographic has a coherent \"chalk & vellum\" identity. It uses a cream vellum ground, dark chalkboard panels with wood rails, a serif editorial voice, and chalk-yellow and blue annotations. It avoids KPI grids and icon-badge footers. The polish gaps are repeated monospace timestamps used as metadata, and chalkboard content that is cluttered or sloppy. Some elements also clip or overlap.",
+              "passed_checks": [
+                "Cohesive palette: cream vellum, dark slate chalkboard, ochre, navy and oxblood accents",
+                "Strong serif editorial typography with italic emphasis and a gold/navy rule under each title",
+                "Chalk-style hand-drawn arrows, underlines and diagrams on the boards match the concept",
+                "No KPI tile grids or icon-badge 3-column footer cards",
+                "Takeaways use roman numerals and hairline rules, which suit a monograph",
+                "Dark/light polarity is deliberate: dark boards on light vellum"
+              ],
+              "failed_checks": [
+                "Monospace timestamps appear throughout: 'ARGUMENT · 53:02', '2:32', '09:20', '25:21', a '▸ 50:12' pill, and right-aligned 27:28, 47:16 and 50:20 in the takeaways",
+                "The timestamp 'pills' with dotted underlines read as generic video-tool metadata, not monograph voice",
+                "Chalkboard layouts are loose and cluttered, with uneven spacing and floating labels",
+                "Sterile rounded-style cream cards sit on the dark board (ATTEMPT cards)",
+                "A colour emoji (🤝) breaks the chalk illustration language",
+                "The vellum background shows visible band seams and gradient discontinuities between sections"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Header eyebrows, inline '▸ 2:32' and '▸ 50:12', and the takeaways' right-aligned times",
+                  "issue": "Monospace timestamp pills and labels are repeated on nearly every section. This is a prominent SaaS/video-tool tell.",
+                  "fix": "Remove them, or set them as small serif italic marginalia such as 'at 53 min'."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Section 1 board, ATTEMPT cards",
+                  "issue": "The red zigzag overlaps the card, and the text 'brittle: most aren't literally you' is clipped. The cream cards look like pasted UI boxes.",
+                  "fix": "Draw the cards as chalk-outlined or paper-pinned notes. Fix the clipping."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Section 1 payoff matrix",
+                  "issue": "The 'D' label collides with the arrow. The 'payoffs = row player's' caption and the 'Reward' label are misaligned.",
+                  "fix": "Realign the labels and rework the arrow path."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Modal agents board",
+                  "issue": "Large dead space and floating labels ('DUPOC's own source code', ⊢ = 'PA proves'), with a loose looping arrow.",
+                  "fix": "Tighten the composition and anchor the annotations."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Löb board",
+                  "issue": "The table has empty dark cells and the text 'DUPOC vs CUPOD' overflows its cell. The chart labels overlap the curves.",
+                  "fix": "Fill or remove the empty cells. Reposition the labels."
+                },
+                {
+                  "severity": "low",
+                  "location": "Bounded agents board",
+                  "issue": "The colour handshake emoji clashes with the chalk style. The text uses raw underscore notation such as '□_k' and 'DUPOC_K'.",
+                  "fix": "Draw a chalk glyph. Use proper subscripts."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band seams",
+                  "issue": "Visible horizontal tone shifts between sections and a repeated red arrow flourish after every section feel templated.",
+                  "fix": "Use a continuous background. Vary or reduce the arrow flourishes."
+                }
+              ],
+              "evidence": [
+                "Band 1 eyebrow 'ARGUMENT · 53:02' in a monospace face; the nav row 'I · The Dilemma … V · New Result' is also monospace",
+                "Band 2 'II · MODAL AGENTS · 09:20' and the inline '▸ 2:32' with a dotted underline",
+                "Band 4 'V · NEW RESULT ▸ 50:12' pill",
+                "Band 5 takeaways list with right-aligned monospace '27:28', '47:16', '50:20'",
+                "Band 3 'DUPOC vs CUPOD' text overflows its cell; empty dark cells in the table",
+                "Band 4 🤝 emoji in the chalk board",
+                "Band 1 cream ATTEMPT cards with a clipped 'brittle: most aren't literally you'"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 17.05
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 17.18
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "Band 1, Section I payoff matrix",
+          "issue": "The yellow arrow lands on the 'D' row label and collides with it. 'D' is also jammed against the cell border. The 'C' row label and the 'Reward' label crowd the matrix. The '3 instead of 2' arrow is tangled and does not point at a clear target.",
+          "fix": "Add spacing between the row labels and the matrix. Redraw the arrow from the '3 instead of 2' label to the 3 cell, avoiding the 'D' label.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Band 1 and Band 2, second 'ATTEMPT' card",
+          "issue": "The red zigzag line runs through the card's right edge and cuts through the final word of 'brittle: most aren't literally you'. The text touches the card border and appears clipped.",
+          "fix": "Move the zigzag outside the card or shorten it, and widen the card padding so the text wraps inside.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Band 3, Section III chart",
+          "issue": "The 'PrudentBot ↑' and 'CooperateBot ↓' labels sit on top of the crossing curves and arrowheads, so they collide and are hard to read. The 'time →' label floats away from the axis.",
+          "fix": "Move the labels clear of the curves, to the line ends or the right side. Place 'time →' under the x-axis.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Band 3, Löb slide table and chart",
+          "issue": "The 3x4 grid (self / CUPOD / CooperateBot columns; DUPOC / CUPOD / PrudentBot rows) is mostly empty and has cells with an unexplained D*. A 'PrudentBot ↑ / CooperateBot ↓' crossing-curves chart with 'time →' has no source in the frames or transcript.",
+          "fix": "Redraw the real board: the PrudentBot definition and the Löb proof steps. Remove the invented chart. Fill in or drop the empty grid.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "high",
+          "location": "Band 3-4, Bounded agents slide",
+          "issue": "The DUPOC_K → DUPOC_M 'cooperate (Critch)' arrow, the K–M number line with 'smaller ≥ log of larger', and the 'open → ? bounded DUPOC vs bounded CUPOD' dashed box are not on the source board. The relationships are invented or garbled.",
+          "fix": "Redraw the board's bounded-Löb formulas and the Q about CUPOD_K vs DUPOC_K. State the log condition correctly.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Plate II (Modal Agents), band_2",
+          "issue": "DUPOC is labeled '(Fairbot)' and a 'BoTS' acronym appears. The transcript describes Fairbot as a separate bot from the DUPOC definition. The slide payoffs (3/2/1/0) and the 'DUPOC (Fairbot)' label are not clearly backed by the transcript.",
+          "fix": "Define the bots as the speaker does, and drop the BoTS label and any other unsourced labels.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Plate III (Löb), band_3 matrix",
+          "issue": "The matrix includes PrudentBot and CooperateBot entries, with a mostly empty grid. The slide says 'DUPOC exploits CUPOD' and 'PrudentBot punishes CooperateBot'. The transcript only loosely supports the evolutionary part, and the grid looks unfinished.",
+          "fix": "Fill the matrix or cut it down to the cases the speaker covers, with timestamps.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Hero and Plate I, band_1",
+          "issue": "The talk's opening hook (an AI-collaboration experiment) is never mentioned. The hero timestamp is 53:02 and the slide gives no framing.",
+          "fix": "Add one line on the AI-agent-collaborated results to the hero or Plate I.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 3, Section III table",
+          "issue": "The small 'DUPOC vs CUPOD' caption in the D* cell touches and overflows the cell borders. Most cells are empty, so the table looks unfinished.",
+          "fix": "Shrink or reposition the caption inside the cell, or use a footnote. Fill or remove the empty cells.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 2, Modal agents board",
+          "issue": "The loop arrow below DUPOC does not clearly connect to anything. The '⊢ = “PA proves”' and 'DUPOC's own source code' captions float with large gaps. The caption text is small.",
+          "fix": "Anchor the arrow to the DUPOC box and the caption. Group the captions and increase their size.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 3 to 4, Section IV board",
+          "issue": "The 'cooperate (Critch)' label with its emoji crowds the Bounded Löb line. The 'proof length →' caption sits tight under the DUPOC_M box. The board is dense with formulas, and some use raw underscores ('□_k X'). The '? bounded DUPOC vs bounded CUPOD' dashed box sits tightly against its text.",
+          "fix": "Add vertical spacing and typeset the subscripts properly. Add padding inside the dashed box.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 4, Padding diagram",
+          "issue": "The pad bar is shown beside a 'Thm (2): if m ≫ k^1000, then ⊢ … = D' line, but the weaker bar has no source context, and the stray 'Z=(Y→X) Claim: Z→Z' and 'f=m−k−cst' lines are disconnected. The curved arrow to 'one more step' is decorative.",
+          "fix": "Tie the formulas to the proof steps and remove the decorative arrow.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1, Dilemma slide",
+          "issue": "The payoff grid has an overlapping 'D' and a mangled yellow arrow. A jagged red line clips the card text ('brittle: most aren't literally you'). The 'Reward' label sits awkwardly.",
+          "fix": "Fix the arrow so it points cleanly at the 3 cell, widen the card, and remove the zigzag.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1, Hero diagram",
+          "issue": "The Bot A / Bot B arrows carry the Löb formula, which implies that Löb is a message passed between the bots. That is not a real relationship.",
+          "fix": "Show the bots reading each other's code, with the formula as a separate caption.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Header eyebrows, inline '▸ 2:32' and '▸ 50:12', and the takeaways' right-aligned times",
+          "issue": "Monospace timestamp pills and labels are repeated on nearly every section. This is a prominent SaaS/video-tool tell.",
+          "fix": "Remove them, or set them as small serif italic marginalia such as 'at 53 min'.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Section 1 board, ATTEMPT cards",
+          "issue": "The red zigzag overlaps the card, and the text 'brittle: most aren't literally you' is clipped. The cream cards look like pasted UI boxes.",
+          "fix": "Draw the cards as chalk-outlined or paper-pinned notes. Fix the clipping.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Section 1 payoff matrix",
+          "issue": "The 'D' label collides with the arrow. The 'payoffs = row player's' caption and the 'Reward' label are misaligned.",
+          "fix": "Realign the labels and rework the arrow path.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Modal agents board",
+          "issue": "Large dead space and floating labels ('DUPOC's own source code', ⊢ = 'PA proves'), with a loose looping arrow.",
+          "fix": "Tighten the composition and anchor the annotations.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Löb board",
+          "issue": "The table has empty dark cells and the text 'DUPOC vs CUPOD' overflows its cell. The chart labels overlap the curves.",
+          "fix": "Fill or remove the empty cells. Reposition the labels.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Plate V, band_4",
+          "issue": "Formulas such as 'm ≫ k^1000' and 'f = m − k − cst' are on the slide but are not explained in the transcript. The 'K→M cooperate (Critch)' arrow is loosely supported.",
+          "fix": "Annotate the formulas or remove them.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Plate IV, band_4",
+          "issue": "The 'open → ? bounded DUPOC vs bounded CUPOD' box is not directly supported by the transcript.",
+          "fix": "Remove the box or state the open question as the speaker did.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Band 4, Section V board",
+          "issue": "The light-blue captions ('m > k^1000', 'log K headroom') are small, and the board has raw notation such as 'k^1000'. The 'Z = (Y → X) Claim: Z → Z' line is cryptic and sits loose. The tiny 'M > K' under the verdict roof glyph on band 5 is almost unreadable.",
+          "fix": "Increase the caption size and use proper superscripts. Enlarge the 'M > K' label.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 2-3",
+          "issue": "'DUPOC vs CUPOD' overlaps the cell edge. 'PrudentBot ↑' overlaps the curve. The loose ⊢ symbol floats without context.",
+          "fix": "Fix the spacing and anchor the labels.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Bounded agents board",
+          "issue": "The colour handshake emoji clashes with the chalk style. The text uses raw underscore notation such as '□_k' and 'DUPOC_K'.",
+          "fix": "Draw a chalk glyph. Use proper subscripts.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Band seams",
+          "issue": "Visible horizontal tone shifts between sections and a repeated red arrow flourish after every section feel templated.",
+          "fix": "Use a continuous background. Vary or reduce the arrow flourishes.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "infographic",
+        "images": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_5.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/infographic/band_5.jpg"
+        ],
+        "style_ref_path": null,
+        "style_ref_url": null,
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+        "visible_text": "[p_hero] ARGUMENT · 53:02 Bots That Read Code: Proofs, Cooperation, Exploitation How Löb's theorem and bounded proofs decide who cooperates in open-source games Code-reading agents can cooperate stably through proofs, and a bounded Löb theorem shows stronger agents can outthink weaker ones. I · The Dilemma II · Modal Agents III · Löb IV · Bounded V · New Result\n[p1] I · The Dilemma · 2:32 Cooperation Is Hard Defecting earns 3 points instead of 2 , so cooperation breaks down. Fix: let agents model each other. ▶ 2:32 So agents must reason about what opponent code does\n[p2] II · Modal Agents · 09:20 Bots That Prove Things About Bots Each bot acts on what Peano Arithmetic can prove about its opponent. Löb's theorem decides how these bots play each other\n[p3] III · Löb's Theorem 25:21 Löb: Why DUPOC Cooperates With Itself DUPOC exploits CUPOD — true, but PA cannot prove it. But unbounded proof search often never terminates\n[p4] IV · Bounded Agents Limit Thinking Time: Proof Length ≤ K □_K: “a proof of length at most K exists.” The key tool is a bounded Löb theorem. Then what happens when one agent is far stronger?\n[p5] V · New Result ▶ 50:12 The Stronger Agent Pads and Outthinks When M dwarfs K, the stronger agent pads any length-K proof into a length-M proof, then goes one step further — a new phenomenon of bounded agents. Result 2: built on Pavel Pudlák's short-proof work. Open: multi-agent bots and evolutionary dynamics. On to the verdict\n[p_footer] Verdict · Argument · 53:02 Bots That Read Code: Proofs, Cooperation, Exploitation Because M exceeds K , the stronger agent pads the weaker agent's short proofs and thinks one step further. Any length- K proof the weaker agent might find becomes a length- M proof. The log K term is the encoding headroom this needs. A second result leans on Pudlák's short proofs that no even shorter proofs of inconsistency exist. Tsimerman calls it a new phenomenon specific to bounded agents modeling each other. Takeaways i. Löb enables cooperation DUPOC cooperates with itself; CUPOD defects against itself. 27:28 ii. Bounds change outcomes Bounded agents behave differently than in the unbounded scenario. 47:16 iii. Padding beats weaker minds A longer proof budget lets the stronger agent anticipate the weaker one. 50:20 Open directions: multi-agent versions of these bots, and their evolutionary dynamics.",
+        "dom_hint": {
+          "passed": true,
+          "score": 10.0,
+          "violation_count": 0,
+          "failing_ids": [],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Chalk &amp; Vellum — Provability Monograph",
+          "style_tier": "TIER_2_PARTIAL_CUE",
+          "plate_count": 7
+        },
+        "warnings": []
+      },
+      "elapsed_s": 18.69,
+      "errors": []
+    },
+    "charts": {
+      "ok": true,
+      "vertical": "charts",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 69.0,
+      "visual_score": 76.0,
+      "overall_score": 72.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 72.0,
+          "summary": "The set follows the talk's arc: the Prisoner's Dilemma, then modal bots and Löb, then bounded Löb with padding. There is no ad contamination or entity duplication. Several claims are shaky or unverified. The chart_01 payoffs are not clearly stated in the transcript. The chart_02 \"CUPOD does not cooperate\" and its takeaway about Löb and CUPOD are muddled. The chart_03 comparison contradicts the video on which bot does what.",
+          "passed_checks": [
+            "Narrative arc matches the three chapters (motivation, modal agents, bounded agents)",
+            "No ad contamination",
+            "No entity duplication",
+            "Final chart captures the payoff: padding from K to M, log K headroom, a new phenomenon for bounded agents",
+            "Structural visuals (matrix, bot grid) suit the content"
+          ],
+          "failed_checks": [
+            "Some claims are not verifiable from the transcript or are misstated",
+            "chart_03 unbounded-vs-bounded outcome row is partly invented"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "chart_02 CUPOD row / takeaway",
+              "issue": "The chart says 'CUPOD does not cooperate' with itself and that Löb explains this. The transcript has Dupoc defecting against Cupod and Cupod cooperating with Dupoc, which is a cross-play result. The Löb explanation of CUPOD's self-play is not shown in the video.",
+              "fix": "Show the cross-play result instead (DUPOC defects vs CUPOD, CUPOD cooperates vs DUPOC), or drop the CUPOD self-play claim."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_03 Outcome row",
+              "issue": "It says 'Stronger agent anticipates and outmaneuvers the weaker one' and contrasts this with unbounded 'self-cooperation (DUPOC)'. The video's result is that the stronger CUPOD (bound M) cooperates with the weaker DUPOC (bound K) even though DUPOC defects. The 'outmaneuvers' wording is an inference. The row also gives no concrete outcome.",
+              "fix": "State the actual result: with M>K, the stronger agent's cooperation implies the weaker agent's defection. Pair that with the padding argument."
+            },
+            {
+              "severity": "low",
+              "location": "chart_01 payoffs",
+              "issue": "The 3/2/0/1 values and the 'Temptation vs reward' labels are not confirmed in the transcript, which only says 'cooperation is hard' and mentions a reward box. The values are attributed to the blackboard, and the takeaway says 'Defecting earns 3 against a cooperator, versus 2 for cooperating'. That compares DC with CC, which is not a like-for-like opponent comparison.",
+              "fix": "Phrase the takeaway as defecting beating cooperating whatever the opponent does (3>2, 1>0)."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02 PrudentBot row",
+              "issue": "The row says 'outcomes not legible', which is a visible admission of a gap in the chart. The takeaway 'PrudentBot refines this' is vague.",
+              "fix": "Omit PrudentBot or say what it does (the video describes it exploiting CooperateBots)."
+            },
+            {
+              "severity": "low",
+              "location": "chart_03 manifest vs render",
+              "issue": "The manifest row 'F = m − K − ...' is not on the rendered chart. The render says 'Proofs of length ≤ K' where the manifest says '< k'. The K versus k notation is inconsistent.",
+              "fix": "Align the notation and the rows between the render and the manifest."
+            }
+          ],
+          "evidence": [
+            "chart_01 title 'Prisoner's Dilemma payoff matrix' with key stat '3 vs 2'",
+            "chart_02 table row 'CUPOD ... Does not cooperate' and the 'DUPOC(DUPOC)=C' hero",
+            "chart_02 PrudentBot row 'Defined at 31:46; outcomes not legible'",
+            "chart_03 'Outcome: Stronger agent anticipates and outmaneuvers the weaker one'",
+            "Transcript 50:12: 'because m is bigger than k, you can take a hypothetical proof of length k and pad it to get a hypothetical proof of length m'",
+            "Transcript 51:46: 'The log K comes in from just basically the encoding stuff'",
+            "Transcript 28:02: 'Dupac defects on coupod, and coupod cooperates on Dupac'"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "The set follows the talk's arc: the Prisoner's Dilemma, then modal bots and Löb, then bounded Löb with padding. There is no ad contamination or entity duplication. Several claims are shaky or unverified. The chart_01 payoffs are not clearly stated in the transcript. The chart_02 \"CUPOD does not cooperate\" and its takeaway about Löb and CUPOD are muddled. The chart_03 comparison contradicts the video on which bot does what.",
+              "passed_checks": [
+                "Narrative arc matches the three chapters (motivation, modal agents, bounded agents)",
+                "No ad contamination",
+                "No entity duplication",
+                "Final chart captures the payoff: padding from K to M, log K headroom, a new phenomenon for bounded agents",
+                "Structural visuals (matrix, bot grid) suit the content"
+              ],
+              "failed_checks": [
+                "Some claims are not verifiable from the transcript or are misstated",
+                "chart_03 unbounded-vs-bounded outcome row is partly invented"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "chart_02 CUPOD row / takeaway",
+                  "issue": "The chart says 'CUPOD does not cooperate' with itself and that Löb explains this. The transcript has Dupoc defecting against Cupod and Cupod cooperating with Dupoc, which is a cross-play result. The Löb explanation of CUPOD's self-play is not shown in the video.",
+                  "fix": "Show the cross-play result instead (DUPOC defects vs CUPOD, CUPOD cooperates vs DUPOC), or drop the CUPOD self-play claim."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_03 Outcome row",
+                  "issue": "It says 'Stronger agent anticipates and outmaneuvers the weaker one' and contrasts this with unbounded 'self-cooperation (DUPOC)'. The video's result is that the stronger CUPOD (bound M) cooperates with the weaker DUPOC (bound K) even though DUPOC defects. The 'outmaneuvers' wording is an inference. The row also gives no concrete outcome.",
+                  "fix": "State the actual result: with M>K, the stronger agent's cooperation implies the weaker agent's defection. Pair that with the padding argument."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_01 payoffs",
+                  "issue": "The 3/2/0/1 values and the 'Temptation vs reward' labels are not confirmed in the transcript, which only says 'cooperation is hard' and mentions a reward box. The values are attributed to the blackboard, and the takeaway says 'Defecting earns 3 against a cooperator, versus 2 for cooperating'. That compares DC with CC, which is not a like-for-like opponent comparison.",
+                  "fix": "Phrase the takeaway as defecting beating cooperating whatever the opponent does (3>2, 1>0)."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02 PrudentBot row",
+                  "issue": "The row says 'outcomes not legible', which is a visible admission of a gap in the chart. The takeaway 'PrudentBot refines this' is vague.",
+                  "fix": "Omit PrudentBot or say what it does (the video describes it exploiting CooperateBots)."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_03 manifest vs render",
+                  "issue": "The manifest row 'F = m − K − ...' is not on the rendered chart. The render says 'Proofs of length ≤ K' where the manifest says '< k'. The K versus k notation is inconsistent.",
+                  "fix": "Align the notation and the rows between the render and the manifest."
+                }
+              ],
+              "evidence": [
+                "chart_01 title 'Prisoner's Dilemma payoff matrix' with key stat '3 vs 2'",
+                "chart_02 table row 'CUPOD ... Does not cooperate' and the 'DUPOC(DUPOC)=C' hero",
+                "chart_02 PrudentBot row 'Defined at 31:46; outcomes not legible'",
+                "chart_03 'Outcome: Stronger agent anticipates and outmaneuvers the weaker one'",
+                "Transcript 50:12: 'because m is bigger than k, you can take a hypothetical proof of length k and pad it to get a hypothetical proof of length m'",
+                "Transcript 51:46: 'The log K comes in from just basically the encoding stuff'",
+                "Transcript 28:02: 'Dupac defects on coupod, and coupod cooperates on Dupac'"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 14.21
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.34
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 72.0,
+          "summary": "The charts are mostly clean and readable, with no text-on-text collisions. They share polish gaps: a tight footer in chart 3, a tiny italic caption in chart 2, a muddled red highlight in chart 1, and cramped bottom margins.",
+          "passed_checks": [
+            "No text overlaps text in any of the three charts",
+            "Dark-on-light and light-on-dark body text has strong contrast",
+            "No clipped words or cut-off cards",
+            "Clear title, subtitle and kicker hierarchy"
+          ],
+          "failed_checks": [
+            "Chart 3 footer crowds the table's bottom edge",
+            "Chart 2 PrudentBot italic caption is small and low-contrast",
+            "Chart 1 highlight semantics and vertical-line alignment",
+            "Bottom margins are tight on charts 2 and 3"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Chart 3, footer 'Hero: M > K — the stronger agent's proof bound'",
+              "issue": "The italic gray footer sits about 15px under the table bottom and the brown bar, and almost touches the bottom canvas edge. It reads as cramped and nearly clipped.",
+              "fix": "Add 24-32px of space between the table and footer, and increase the bottom padding."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 3, table bottom edge",
+              "issue": "The left light columns end at y≈980 with a gray rule, while the dark column extends to ≈992 with a brown cap. The two bottom edges are misaligned.",
+              "fix": "Align the bottom edges and apply the same border treatment across all columns."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 2, PrudentBot self-play cell 'Defined at 31:46; outcomes not legible'",
+              "issue": "Small, dim gray italic text on dark charcoal has low contrast and is much smaller than the other cells. The two lines also sit tight against the row rule above.",
+              "fix": "Use a lighter color and a larger size, or replace it with a short 'Not shown' value."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 1, red 3 cell and 'Reward' label",
+              "issue": "The red fill on D/C=3 has no label, while the small 'Reward' label sits under the 2 in the C/C cell. The highlight is unexplained. The vertical divider also runs past the red box's right edge with a slight gap, and the fill is inset from the grid lines.",
+              "fix": "Label the 'Temptation' cell, align the fill to the grid lines, and make the labeling consistent."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 1, right panel and 'ROW PLAYER' label",
+              "issue": "The right panel has a large empty lower area. The small light-blue vertical 'ROW PLAYER' and 'COLUMN PLAYER' labels are low-contrast and small. The 'D vs C: 3' line is dark italic on cream and visually weak.",
+              "fix": "Enlarge and brighten the axis labels, and rebalance the right panel."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 2, footer band",
+              "issue": "The 'HERO · SELF-PLAY OUTCOME' kicker and the DUPOC(DUPOC)=C value sit flush to the right edge, close to the canvas boundary. The □ glyph in the Löb formula also looks like a rendering box.",
+              "fix": "Add right padding and use a proper modal box symbol."
+            }
+          ],
+          "evidence": [
+            "Chart 1: all text is separate and legible, but the red cell at lower left has no label and the vertical divider extends past it.",
+            "Chart 2: the 'Defined at 31:46; outcomes not legible' caption is small gray italic on dark; the footer value ends at x≈1850, near the canvas edge.",
+            "Chart 3: the footer at y≈1020 sits right under the table bottom at y≈990, and the table columns end at different heights."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "The charts are mostly clean and readable, with no text-on-text collisions. They share polish gaps: a tight footer in chart 3, a tiny italic caption in chart 2, a muddled red highlight in chart 1, and cramped bottom margins.",
+              "passed_checks": [
+                "No text overlaps text in any of the three charts",
+                "Dark-on-light and light-on-dark body text has strong contrast",
+                "No clipped words or cut-off cards",
+                "Clear title, subtitle and kicker hierarchy"
+              ],
+              "failed_checks": [
+                "Chart 3 footer crowds the table's bottom edge",
+                "Chart 2 PrudentBot italic caption is small and low-contrast",
+                "Chart 1 highlight semantics and vertical-line alignment",
+                "Bottom margins are tight on charts 2 and 3"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Chart 3, footer 'Hero: M > K — the stronger agent's proof bound'",
+                  "issue": "The italic gray footer sits about 15px under the table bottom and the brown bar, and almost touches the bottom canvas edge. It reads as cramped and nearly clipped.",
+                  "fix": "Add 24-32px of space between the table and footer, and increase the bottom padding."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 3, table bottom edge",
+                  "issue": "The left light columns end at y≈980 with a gray rule, while the dark column extends to ≈992 with a brown cap. The two bottom edges are misaligned.",
+                  "fix": "Align the bottom edges and apply the same border treatment across all columns."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 2, PrudentBot self-play cell 'Defined at 31:46; outcomes not legible'",
+                  "issue": "Small, dim gray italic text on dark charcoal has low contrast and is much smaller than the other cells. The two lines also sit tight against the row rule above.",
+                  "fix": "Use a lighter color and a larger size, or replace it with a short 'Not shown' value."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 1, red 3 cell and 'Reward' label",
+                  "issue": "The red fill on D/C=3 has no label, while the small 'Reward' label sits under the 2 in the C/C cell. The highlight is unexplained. The vertical divider also runs past the red box's right edge with a slight gap, and the fill is inset from the grid lines.",
+                  "fix": "Label the 'Temptation' cell, align the fill to the grid lines, and make the labeling consistent."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 1, right panel and 'ROW PLAYER' label",
+                  "issue": "The right panel has a large empty lower area. The small light-blue vertical 'ROW PLAYER' and 'COLUMN PLAYER' labels are low-contrast and small. The 'D vs C: 3' line is dark italic on cream and visually weak.",
+                  "fix": "Enlarge and brighten the axis labels, and rebalance the right panel."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 2, footer band",
+                  "issue": "The 'HERO · SELF-PLAY OUTCOME' kicker and the DUPOC(DUPOC)=C value sit flush to the right edge, close to the canvas boundary. The □ glyph in the Löb formula also looks like a rendering box.",
+                  "fix": "Add right padding and use a proper modal box symbol."
+                }
+              ],
+              "evidence": [
+                "Chart 1: all text is separate and legible, but the red cell at lower left has no label and the vertical divider extends past it.",
+                "Chart 2: the 'Defined at 31:46; outcomes not legible' caption is small gray italic on dark; the footer value ends at x≈1850, near the canvas edge.",
+                "Chart 3: the footer at y≈1020 sits right under the table bottom at y≈990, and the table columns end at different heights."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 14.1
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.24
+        },
+        "charts_substance": {
+          "axis": "charts_substance",
+          "label": "Charts Substance",
+          "title": "Substantive Data & Chart Validity",
+          "group": "content",
+          "score": 66.0,
+          "summary": "The three charts are substantive Mode B structures, not filler, and they are grounded in real board content. Chart 1's payoff matrix is correct. Chart 2 states CUPOD's self-play outcome incorrectly and leaves PrudentBot half-defined. Chart 3 is a conceptual table, and its bounded-agent claims are only loosely tied to the board. The manifest's ordinal \"values\" (1, 2, 3, 4) carry no meaning.",
+          "passed_checks": [
+            "No filler or meta-speech charts; all three use board mathematics (Mode B).",
+            "Chart 1 payoff matrix (CC=2, CD=0, DC=3, DD=1) is the standard Prisoner's Dilemma, and the 3-vs-2 highlight is accurate.",
+            "Chart 2 correctly states Löb's theorem and DUPOC(DUPOC)=C.",
+            "Chart 3 faithfully reflects the board's Critch-style bounded bots, the M>K padding idea and the log K headroom.",
+            "No scientific-notation or unit-formatting problems.",
+            "Clean, legible editorial styling, and the diagram refs sheet confirms the source frames exist."
+          ],
+          "failed_checks": [
+            "Chart 2 claims CUPOD 'does not cooperate' with itself. Its fixed point is not provably cooperative or defecting, and the transcript calls it 'some middle thing where you just don't know'. The takeaway repeats the error.",
+            "Chart 2's PrudentBot row is truncated: the definition omits the X(DB)=D condition, and the outcome cell reads 'outcomes not legible', which leaves a visible gap.",
+            "Chart 1 labels only the Reward cell. Temptation, Sucker and Punishment are unlabeled, so the 'Temptation vs reward' stat is only half-anchored, and the matrix shows only the row player's payoffs.",
+            "Chart 3's takeaway text carries claims and open directions that the table does not show. Its 'Outcome' row compares unlike things (DUPOC self-cooperation versus a vague statement about stronger agents), and the bounds are inconsistent ('< k' on the board versus '≤ K' in the chart).",
+            "The manifest data_rows use meaningless ordinal values (1, 2, 3, 4) with timestamps, and the same 'F = m − K − ...' fragment is shown as truncated, which is not real data.",
+            "Layout polish: chart 3's table has misaligned bottom edges and an uneven column split, and chart 1 has large dead space on the right."
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "chart_02 CUPOD row and takeaway",
+              "issue": "Asserts that CUPOD does not cooperate with itself. CUPOD(CUPOD) is independent of PA in the Löb sense, which the transcript's 'middle thing' remark reflects. The claim is misleading.",
+              "fix": "Write 'Undetermined / not provable' for CUPOD self-play. Reword the takeaway to say Löb gives DUPOC self-cooperation while CUPOD gets no such guarantee."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_02 PrudentBot row",
+              "issue": "The rule is truncated and the outcome cell says 'outcomes not legible'. It reads as unfinished.",
+              "fix": "Give the full definition (C iff ⊢ X(PB)=C and ⊢ X(DB)=D) and its self-play result, or drop the row."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_03",
+              "issue": "The table is conceptual and not fully grounded in the board. The takeaway has claims the table does not show, and the Outcome row is not a like-for-like comparison.",
+              "fix": "Show the bounded Löb statement from the board (the min(k,m) / max statement), the padding inequality, and parallel outcome rows."
+            },
+            {
+              "severity": "low",
+              "location": "chart_01",
+              "issue": "Only the row player's payoffs are shown, the cells are not labeled T/R/P/S, and the right side is largely empty.",
+              "fix": "Label all four cells as Temptation, Reward, Punishment and Sucker, and use the space for the dominance explanation."
+            },
+            {
+              "severity": "low",
+              "location": "manifest data_rows",
+              "issue": "Ordinal 'values' (1, 2, 3, 4) are placeholders, not data.",
+              "fix": "Omit numeric values for the structural charts."
+            }
+          ],
+          "evidence": [
+            "chart_01: matrix shows 2/0/3/1 with the DC cell highlighted red, and only the CC cell is labeled 'Reward'.",
+            "chart_02: row 'CUPOD – Cooperate unless proof of defection – Does not cooperate'; PrudentBot row says 'Defined at 31:46; outcomes not legible'.",
+            "chart_03: 'Proofs of length ≤ K' where the board and data row say '< k'; the bottom edges of the table columns do not align.",
+            "Transcript 21:43: 'you can in fact prove you can cooperate or some middle thing where you just don't know'.",
+            "diagram_refs_sheet shows board frames for Löb (25:21), padding (51:24), bounded agents (37:47) and PrudentBot (32:17)."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "The three charts are substantive Mode B structures, not filler, and they are grounded in real board content. Chart 1's payoff matrix is correct. Chart 2 states CUPOD's self-play outcome incorrectly and leaves PrudentBot half-defined. Chart 3 is a conceptual table, and its bounded-agent claims are only loosely tied to the board. The manifest's ordinal \"values\" (1, 2, 3, 4) carry no meaning.",
+              "passed_checks": [
+                "No filler or meta-speech charts; all three use board mathematics (Mode B).",
+                "Chart 1 payoff matrix (CC=2, CD=0, DC=3, DD=1) is the standard Prisoner's Dilemma, and the 3-vs-2 highlight is accurate.",
+                "Chart 2 correctly states Löb's theorem and DUPOC(DUPOC)=C.",
+                "Chart 3 faithfully reflects the board's Critch-style bounded bots, the M>K padding idea and the log K headroom.",
+                "No scientific-notation or unit-formatting problems.",
+                "Clean, legible editorial styling, and the diagram refs sheet confirms the source frames exist."
+              ],
+              "failed_checks": [
+                "Chart 2 claims CUPOD 'does not cooperate' with itself. Its fixed point is not provably cooperative or defecting, and the transcript calls it 'some middle thing where you just don't know'. The takeaway repeats the error.",
+                "Chart 2's PrudentBot row is truncated: the definition omits the X(DB)=D condition, and the outcome cell reads 'outcomes not legible', which leaves a visible gap.",
+                "Chart 1 labels only the Reward cell. Temptation, Sucker and Punishment are unlabeled, so the 'Temptation vs reward' stat is only half-anchored, and the matrix shows only the row player's payoffs.",
+                "Chart 3's takeaway text carries claims and open directions that the table does not show. Its 'Outcome' row compares unlike things (DUPOC self-cooperation versus a vague statement about stronger agents), and the bounds are inconsistent ('< k' on the board versus '≤ K' in the chart).",
+                "The manifest data_rows use meaningless ordinal values (1, 2, 3, 4) with timestamps, and the same 'F = m − K − ...' fragment is shown as truncated, which is not real data.",
+                "Layout polish: chart 3's table has misaligned bottom edges and an uneven column split, and chart 1 has large dead space on the right."
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "chart_02 CUPOD row and takeaway",
+                  "issue": "Asserts that CUPOD does not cooperate with itself. CUPOD(CUPOD) is independent of PA in the Löb sense, which the transcript's 'middle thing' remark reflects. The claim is misleading.",
+                  "fix": "Write 'Undetermined / not provable' for CUPOD self-play. Reword the takeaway to say Löb gives DUPOC self-cooperation while CUPOD gets no such guarantee."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_02 PrudentBot row",
+                  "issue": "The rule is truncated and the outcome cell says 'outcomes not legible'. It reads as unfinished.",
+                  "fix": "Give the full definition (C iff ⊢ X(PB)=C and ⊢ X(DB)=D) and its self-play result, or drop the row."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_03",
+                  "issue": "The table is conceptual and not fully grounded in the board. The takeaway has claims the table does not show, and the Outcome row is not a like-for-like comparison.",
+                  "fix": "Show the bounded Löb statement from the board (the min(k,m) / max statement), the padding inequality, and parallel outcome rows."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_01",
+                  "issue": "Only the row player's payoffs are shown, the cells are not labeled T/R/P/S, and the right side is largely empty.",
+                  "fix": "Label all four cells as Temptation, Reward, Punishment and Sucker, and use the space for the dominance explanation."
+                },
+                {
+                  "severity": "low",
+                  "location": "manifest data_rows",
+                  "issue": "Ordinal 'values' (1, 2, 3, 4) are placeholders, not data.",
+                  "fix": "Omit numeric values for the structural charts."
+                }
+              ],
+              "evidence": [
+                "chart_01: matrix shows 2/0/3/1 with the DC cell highlighted red, and only the CC cell is labeled 'Reward'.",
+                "chart_02: row 'CUPOD – Cooperate unless proof of defection – Does not cooperate'; PrudentBot row says 'Defined at 31:46; outcomes not legible'.",
+                "chart_03: 'Proofs of length ≤ K' where the board and data row say '< k'; the bottom edges of the table columns do not align.",
+                "Transcript 21:43: 'you can in fact prove you can cooperate or some middle thing where you just don't know'.",
+                "diagram_refs_sheet shows board frames for Löb (25:21), padding (51:24), bounded agents (37:47) and PrudentBot (32:17)."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 23.3
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 23.43
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 80.0,
+          "summary": "The set reads as a coherent editorial system. It uses a cream paper ground, a chalkboard-green panel with a wood frame, a serif headline, and a rust and mustard accent pair. That fits a blackboard lecture well and avoids most SaaS tells. There are no timestamp pills, KPI tile grids or icon cards. The remaining weaknesses are a \"KEY STAT\" callout that behaves like a KPI tile, a layout that changes from chart to chart, a few awkward details, and no style reference sheet to check against.",
+          "passed_checks": [
+            "Cohesive palette: cream, chalkboard green, wood brown, rust and mustard",
+            "Blackboard motif is faithful to the lecture source",
+            "Serif headline with spaced mono eyebrow gives an editorial feel",
+            "No timestamp pills, icon-badge footer cards or generic rounded white boxes",
+            "Dark and light polarity is used deliberately, with a chalkboard panel on cream"
+          ],
+          "failed_checks": [
+            "Chart 1 'KEY STAT 3 vs 2' callout is a KPI-tile pattern",
+            "Layout margins and structure are inconsistent across the three charts",
+            "No style reference sheet, so same-team fidelity could not be confirmed",
+            "Chart 3 table is cramped against the bottom edge"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Chart 1 right column",
+              "issue": "The 'KEY STAT' label with a large '3 vs 2' figure and a divider rule is a dashboard KPI trope. The callout also repeats the matrix data and sits in a mostly empty column.",
+              "fix": "Remove the callout and annotate the matrix directly with a chalk-style arrow, or use the space for a short caption."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 2 bottom row",
+              "issue": "The 'HERO · SELF-PLAY OUTCOME' label is template jargon. The Löb formula renders a missing-glyph box for □ and uses low-contrast small type.",
+              "fix": "Rename the label to something editorial, such as 'Result', and use a proper modal box glyph in a math font."
+            },
+            {
+              "severity": "medium",
+              "location": "Chart 2 PrudentBot row",
+              "issue": "The row reads 'Defined at 31:46; outcomes not legible', which exposes pipeline and timestamp metadata. The italic note is also small and dim.",
+              "fix": "State the fact plainly, for example 'Outcome not shown on the board', and drop the timestamp."
+            },
+            {
+              "severity": "low",
+              "location": "Chart 3",
+              "issue": "The footer caption is cramped at the bottom edge. The table's header and left half are light while the right half is dark, which splits the visual weight. The yellow top bar appears only on this chart, and 'Hero:' is internal jargon.",
+              "fix": "Add bottom padding, apply one framing device across all three charts, and rewrite the caption."
+            },
+            {
+              "severity": "low",
+              "location": "Charts 1–3",
+              "issue": "Left margins differ (100px on chart 1, 60px on chart 2 and chart 3), so the set feels less like a single series.",
+              "fix": "Use a shared grid and margin across all charts."
+            }
+          ],
+          "evidence": [
+            "Chart 1: cream ground, wood-framed chalkboard matrix, rust highlight on the D/C cell",
+            "Chart 1: 'KEY STAT' with large red '3 vs 2' on the right",
+            "Chart 2: 'Defined at 31:46; outcomes not legible' in the PrudentBot row",
+            "Chart 2: the □ in 'If ⊢ □P→P' renders as an empty box",
+            "Chart 3: gold top bar, split light and dark table, caption touching the bottom edge"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The set reads as a coherent editorial system. It uses a cream paper ground, a chalkboard-green panel with a wood frame, a serif headline, and a rust and mustard accent pair. That fits a blackboard lecture well and avoids most SaaS tells. There are no timestamp pills, KPI tile grids or icon cards. The remaining weaknesses are a \"KEY STAT\" callout that behaves like a KPI tile, a layout that changes from chart to chart, a few awkward details, and no style reference sheet to check against.",
+              "passed_checks": [
+                "Cohesive palette: cream, chalkboard green, wood brown, rust and mustard",
+                "Blackboard motif is faithful to the lecture source",
+                "Serif headline with spaced mono eyebrow gives an editorial feel",
+                "No timestamp pills, icon-badge footer cards or generic rounded white boxes",
+                "Dark and light polarity is used deliberately, with a chalkboard panel on cream"
+              ],
+              "failed_checks": [
+                "Chart 1 'KEY STAT 3 vs 2' callout is a KPI-tile pattern",
+                "Layout margins and structure are inconsistent across the three charts",
+                "No style reference sheet, so same-team fidelity could not be confirmed",
+                "Chart 3 table is cramped against the bottom edge"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Chart 1 right column",
+                  "issue": "The 'KEY STAT' label with a large '3 vs 2' figure and a divider rule is a dashboard KPI trope. The callout also repeats the matrix data and sits in a mostly empty column.",
+                  "fix": "Remove the callout and annotate the matrix directly with a chalk-style arrow, or use the space for a short caption."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 2 bottom row",
+                  "issue": "The 'HERO · SELF-PLAY OUTCOME' label is template jargon. The Löb formula renders a missing-glyph box for □ and uses low-contrast small type.",
+                  "fix": "Rename the label to something editorial, such as 'Result', and use a proper modal box glyph in a math font."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Chart 2 PrudentBot row",
+                  "issue": "The row reads 'Defined at 31:46; outcomes not legible', which exposes pipeline and timestamp metadata. The italic note is also small and dim.",
+                  "fix": "State the fact plainly, for example 'Outcome not shown on the board', and drop the timestamp."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chart 3",
+                  "issue": "The footer caption is cramped at the bottom edge. The table's header and left half are light while the right half is dark, which splits the visual weight. The yellow top bar appears only on this chart, and 'Hero:' is internal jargon.",
+                  "fix": "Add bottom padding, apply one framing device across all three charts, and rewrite the caption."
+                },
+                {
+                  "severity": "low",
+                  "location": "Charts 1–3",
+                  "issue": "Left margins differ (100px on chart 1, 60px on chart 2 and chart 3), so the set feels less like a single series.",
+                  "fix": "Use a shared grid and margin across all charts."
+                }
+              ],
+              "evidence": [
+                "Chart 1: cream ground, wood-framed chalkboard matrix, rust highlight on the D/C cell",
+                "Chart 1: 'KEY STAT' with large red '3 vs 2' on the right",
+                "Chart 2: 'Defined at 31:46; outcomes not legible' in the PrudentBot row",
+                "Chart 2: the □ in 'If ⊢ □P→P' renders as an empty box",
+                "Chart 3: gold top bar, split light and dark table, caption touching the bottom edge"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 13.43
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 13.57
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "chart_02 CUPOD row and takeaway",
+          "issue": "Asserts that CUPOD does not cooperate with itself. CUPOD(CUPOD) is independent of PA in the Löb sense, which the transcript's 'middle thing' remark reflects. The claim is misleading.",
+          "fix": "Write 'Undetermined / not provable' for CUPOD self-play. Reword the takeaway to say Löb gives DUPOC self-cooperation while CUPOD gets no such guarantee.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_02 CUPOD row / takeaway",
+          "issue": "The chart says 'CUPOD does not cooperate' with itself and that Löb explains this. The transcript has Dupoc defecting against Cupod and Cupod cooperating with Dupoc, which is a cross-play result. The Löb explanation of CUPOD's self-play is not shown in the video.",
+          "fix": "Show the cross-play result instead (DUPOC defects vs CUPOD, CUPOD cooperates vs DUPOC), or drop the CUPOD self-play claim.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 Outcome row",
+          "issue": "It says 'Stronger agent anticipates and outmaneuvers the weaker one' and contrasts this with unbounded 'self-cooperation (DUPOC)'. The video's result is that the stronger CUPOD (bound M) cooperates with the weaker DUPOC (bound K) even though DUPOC defects. The 'outmaneuvers' wording is an inference. The row also gives no concrete outcome.",
+          "fix": "State the actual result: with M>K, the stronger agent's cooperation implies the weaker agent's defection. Pair that with the padding argument.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 3, footer 'Hero: M > K — the stronger agent's proof bound'",
+          "issue": "The italic gray footer sits about 15px under the table bottom and the brown bar, and almost touches the bottom canvas edge. It reads as cramped and nearly clipped.",
+          "fix": "Add 24-32px of space between the table and footer, and increase the bottom padding.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 3, table bottom edge",
+          "issue": "The left light columns end at y≈980 with a gray rule, while the dark column extends to ≈992 with a brown cap. The two bottom edges are misaligned.",
+          "fix": "Align the bottom edges and apply the same border treatment across all columns.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 2, PrudentBot self-play cell 'Defined at 31:46; outcomes not legible'",
+          "issue": "Small, dim gray italic text on dark charcoal has low contrast and is much smaller than the other cells. The two lines also sit tight against the row rule above.",
+          "fix": "Use a lighter color and a larger size, or replace it with a short 'Not shown' value.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 1, red 3 cell and 'Reward' label",
+          "issue": "The red fill on D/C=3 has no label, while the small 'Reward' label sits under the 2 in the C/C cell. The highlight is unexplained. The vertical divider also runs past the red box's right edge with a slight gap, and the fill is inset from the grid lines.",
+          "fix": "Label the 'Temptation' cell, align the fill to the grid lines, and make the labeling consistent.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_02 PrudentBot row",
+          "issue": "The rule is truncated and the outcome cell says 'outcomes not legible'. It reads as unfinished.",
+          "fix": "Give the full definition (C iff ⊢ X(PB)=C and ⊢ X(DB)=D) and its self-play result, or drop the row.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03",
+          "issue": "The table is conceptual and not fully grounded in the board. The takeaway has claims the table does not show, and the Outcome row is not a like-for-like comparison.",
+          "fix": "Show the bounded Löb statement from the board (the min(k,m) / max statement), the padding inequality, and parallel outcome rows.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 1 right column",
+          "issue": "The 'KEY STAT' label with a large '3 vs 2' figure and a divider rule is a dashboard KPI trope. The callout also repeats the matrix data and sits in a mostly empty column.",
+          "fix": "Remove the callout and annotate the matrix directly with a chalk-style arrow, or use the space for a short caption.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 2 bottom row",
+          "issue": "The 'HERO · SELF-PLAY OUTCOME' label is template jargon. The Löb formula renders a missing-glyph box for □ and uses low-contrast small type.",
+          "fix": "Rename the label to something editorial, such as 'Result', and use a proper modal box glyph in a math font.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Chart 2 PrudentBot row",
+          "issue": "The row reads 'Defined at 31:46; outcomes not legible', which exposes pipeline and timestamp metadata. The italic note is also small and dim.",
+          "fix": "State the fact plainly, for example 'Outcome not shown on the board', and drop the timestamp.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01 payoffs",
+          "issue": "The 3/2/0/1 values and the 'Temptation vs reward' labels are not confirmed in the transcript, which only says 'cooperation is hard' and mentions a reward box. The values are attributed to the blackboard, and the takeaway says 'Defecting earns 3 against a cooperator, versus 2 for cooperating'. That compares DC with CC, which is not a like-for-like opponent comparison.",
+          "fix": "Phrase the takeaway as defecting beating cooperating whatever the opponent does (3>2, 1>0).",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02 PrudentBot row",
+          "issue": "The row says 'outcomes not legible', which is a visible admission of a gap in the chart. The takeaway 'PrudentBot refines this' is vague.",
+          "fix": "Omit PrudentBot or say what it does (the video describes it exploiting CooperateBots).",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "chart_03 manifest vs render",
+          "issue": "The manifest row 'F = m − K − ...' is not on the rendered chart. The render says 'Proofs of length ≤ K' where the manifest says '< k'. The K versus k notation is inconsistent.",
+          "fix": "Align the notation and the rows between the render and the manifest.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 1, right panel and 'ROW PLAYER' label",
+          "issue": "The right panel has a large empty lower area. The small light-blue vertical 'ROW PLAYER' and 'COLUMN PLAYER' labels are low-contrast and small. The 'D vs C: 3' line is dark italic on cream and visually weak.",
+          "fix": "Enlarge and brighten the axis labels, and rebalance the right panel.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 2, footer band",
+          "issue": "The 'HERO · SELF-PLAY OUTCOME' kicker and the DUPOC(DUPOC)=C value sit flush to the right edge, close to the canvas boundary. The □ glyph in the Löb formula also looks like a rendering box.",
+          "fix": "Add right padding and use a proper modal box symbol.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01",
+          "issue": "Only the row player's payoffs are shown, the cells are not labeled T/R/P/S, and the right side is largely empty.",
+          "fix": "Label all four cells as Temptation, Reward, Punishment and Sucker, and use the space for the dominance explanation.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "manifest data_rows",
+          "issue": "Ordinal 'values' (1, 2, 3, 4) are placeholders, not data.",
+          "fix": "Omit numeric values for the structural charts.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "Chart 3",
+          "issue": "The footer caption is cramped at the bottom edge. The table's header and left half are light while the right half is dark, which splits the visual weight. The yellow top bar appears only on this chart, and 'Hero:' is internal jargon.",
+          "fix": "Add bottom padding, apply one framing device across all three charts, and rewrite the caption.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Charts 1–3",
+          "issue": "Left margins differ (100px on chart 1, 60px on chart 2 and chart 3), so the set feels less like a single series.",
+          "fix": "Use a shared grid and margin across all charts.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "charts",
+        "images": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_03.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_03.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_03.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/eval_visuals/charts/chart_03.jpg"
+        ],
+        "style_ref_path": null,
+        "style_ref_url": null,
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_210827_8ce2bd530b6e/session/diagram_refs_sheet.jpg",
+        "visible_text": "[chart_01 | html_svg/payoff_matrix] Prisoner's Dilemma payoff matrix — Defecting earns 3 against a cooperator, versus 2 for cooperating. So cooperation is hard unless agents can model each other. | rows=[{\"label\": \"Payoff matrix (row player)\", \"value\": 2.0, \"unit\": \"\", \"display_text\": \"CC=2, CD=0, DC=3, DD=1\", \"timestamp\": \"04:31\"}]\n[chart_02 | html_svg/comparison_grid] Modal bots and the Löb tool — Löb's theorem explains why DUPOC cooperates with itself while CUPOD does not. PrudentBot refines this. | rows=[{\"label\": \"CooperateBot / DefectBot\", \"value\": 1.0, \"unit\": \"\", \"display_text\": \"CB(X)=C; DB(X)=D\", \"timestamp\": \"09:20\"}, {\"label\": \"DUPOC definition\", \"value\": 2.0, \"unit\": \"\", \"display_text\": \"Defect unless proof of cooperation\", \"timestamp\": \"19:34\"}, {\"label\": \"Löb's theorem\", \"value\": 3.0, \"unit\": \"\", \"display_text\": \"If ⊢ □P→P then ⊢ P\", \"timestamp\": \"25:21\"}, {\"label\": \"PrudentBot\", \"value\": 4.0, \"unit\": \"\", \"display_text\": \"C if ⊢ X(PB)=C else D\", \"timestamp\": \"31:46\"}]\n[chart_03 | html_svg/comparison_grid] Unbounded vs bounded Löb — Because M > K, the stronger agent can pad any length-K proof the weaker agent might find into a length-M proof, then go one step further. The log K term comes from encoding headroom. This is a new phenomenon specific to bounded agents modeling each other. Open directions are multi-agent versions and their evolutionary dynamics. | rows=[{\"label\": \"Bounded agents setup\", \"value\": 1.0, \"unit\": \"\", \"display_text\": \"Proof of length < k\", \"timestamp\": \"37:47\"}, {\"label\": \"Bounded Löb idea\", \"value\": 2.0, \"unit\": \"\", \"display_text\": \"Bounded Löb with sizes k and m\", \"timestamp\": \"44:39\"}, {\"label\": \"Padding argument M>K\", \"value\": 3.0, \"unit\": \"\", \"display_text\": \"F = m − K − ...\", \"timestamp\": \"51:24\"}]",
+        "dom_hint": null,
+        "manifest_summary": {
+          "tier": "T0",
+          "chart_strategy": "VISUAL_MATRICES_AND_STRUCTURES",
+          "data_policy": "standard",
+          "honest_notice": null,
+          "chart_count": 3,
+          "charts": [
+            {
+              "chart_id": "chart_01",
+              "title": "Prisoner's Dilemma payoff matrix",
+              "subtitle": "Row player's payoffs, as drawn on the blackboard",
+              "takeaway": "Defecting earns 3 against a cooperator, versus 2 for cooperating. So cooperation is hard unless agents can model each other.",
+              "chart_kind": "payoff_matrix",
+              "render_kind": "html_svg",
+              "tier": "T0",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Payoff matrix (row player)",
+                  "value": 2.0,
+                  "unit": "",
+                  "display_text": "CC=2, CD=0, DC=3, DD=1",
+                  "timestamp": "04:31"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_02",
+              "title": "Modal bots and the Löb tool",
+              "subtitle": "Bot definitions from the blackboard and the role of Löb's theorem",
+              "takeaway": "Löb's theorem explains why DUPOC cooperates with itself while CUPOD does not. PrudentBot refines this.",
+              "chart_kind": "comparison_grid",
+              "render_kind": "html_svg",
+              "tier": "T0",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "CooperateBot / DefectBot",
+                  "value": 1.0,
+                  "unit": "",
+                  "display_text": "CB(X)=C; DB(X)=D",
+                  "timestamp": "09:20"
+                },
+                {
+                  "label": "DUPOC definition",
+                  "value": 2.0,
+                  "unit": "",
+                  "display_text": "Defect unless proof of cooperation",
+                  "timestamp": "19:34"
+                },
+                {
+                  "label": "Löb's theorem",
+                  "value": 3.0,
+                  "unit": "",
+                  "display_text": "If ⊢ □P→P then ⊢ P",
+                  "timestamp": "25:21"
+                },
+                {
+                  "label": "PrudentBot",
+                  "value": 4.0,
+                  "unit": "",
+                  "display_text": "C if ⊢ X(PB)=C else D",
+                  "timestamp": "31:46"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_03",
+              "title": "Unbounded vs bounded Löb",
+              "subtitle": "Proof-length bounds K and M with M > K",
+              "takeaway": "Because M > K, the stronger agent can pad any length-K proof the weaker agent might find into a length-M proof, then go one step further. The log K term comes from encoding headroom. This is a new phenomenon specific to bounded agents modeling each other. Open directions are multi-agent versions and their evolutionary dynamics.",
+              "chart_kind": "comparison_grid",
+              "render_kind": "html_svg",
+              "tier": "T0",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Bounded agents setup",
+                  "value": 1.0,
+                  "unit": "",
+                  "display_text": "Proof of length < k",
+                  "timestamp": "37:47"
+                },
+                {
+                  "label": "Bounded Löb idea",
+                  "value": 2.0,
+                  "unit": "",
+                  "display_text": "Bounded Löb with sizes k and m",
+                  "timestamp": "44:39"
+                },
+                {
+                  "label": "Padding argument M>K",
+                  "value": 3.0,
+                  "unit": "",
+                  "display_text": "F = m − K − ...",
+                  "timestamp": "51:24"
+                }
+              ]
+            }
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 23.51,
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,2301 @@
+{
+  "ok": true,
+  "status": "ok",
+  "tier": "T2",
+  "mode": "QUANTITATIVE_SERIES",
+  "slug": "2c037db8_f1_classics_1995_european_",
+  "title": "Nürburgring 1995: How Schumacher Overturned Alesi's 30-Second Lead",
+  "summary": "Jean Alesi led by about 30 seconds after 20 laps. Michael Schumacher closed that gap in the second half of the race. He won by 2.684s after 67 laps and also set the fastest lap, a 1:21.180. Every number below comes from the official timing graphics.",
+  "narrative_arc": "Chase begins with 30 laps to go → top-five speeds only a few km/h apart → final gaps of 2.684s and 35.382s → result confirmed by Schumacher's winning time and fastest lap.",
+  "story_acts": [
+    "01 · THE CHASE",
+    "02 · SPEED",
+    "03 · THE MARGIN",
+    "04 · PAYOFF"
+  ],
+  "spec_hash": "0085e5b7030329a09e5bc783add9aebeb66a0735213026a502247772cfd8817f",
+  "kit_hash": "e7784332b98ec425e79ac73e612ad72055695a675d81531f97beafe34078fd39",
+  "style_kit_used": true,
+  "archetype_id": "campaign-impact",
+  "data_policy": "standard",
+  "theme_family": "campaign-impact",
+  "style_tokens": {
+    "bg_canvas": "#0d0e12",
+    "surface": "#15161e",
+    "surface_alt": "#1f212d",
+    "dark_panel": "#090a0d",
+    "ink_surface": "#f5f6fa",
+    "ink_muted": "#aab0c0",
+    "ink_dark": "#ffffff",
+    "line": "#303344",
+    "accent": "#ff6b57",
+    "accent_fill": "#f2d21b",
+    "metric_surface": "#f2d21b",
+    "brand_mode": "ARCHETYPE_DEFAULT",
+    "warm": "#f4efe0",
+    "cool": "#e8b812",
+    "chart_grid": "#2a2d3d",
+    "pos_green": "#2fd696",
+    "neg_red": "#ff6b57",
+    "chart_categorical": [
+      "#f2d21b",
+      "#e8b812",
+      "#f4efe0",
+      "#3aa6f5",
+      "#f56a38",
+      "#1fd6a6"
+    ]
+  },
+  "fonts": {
+    "display": "Barlow Condensed",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "dropped_fact_ids": [],
+  "key_figures": [
+    {
+      "fact_id": "F001",
+      "entity": "SCHUMACHER",
+      "period": "Lap 4",
+      "display_text": "0.584",
+      "value": 0.584,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 826.4,
+        "timecode": "13:46",
+        "shot_id": "C02F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.4208,
+          0.8054,
+          0.0918,
+          0.0448
+        ],
+        "thumb": "thumbs/C02F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 13:46"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 826.4,
+          "shot_id": "C02F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.4208,
+            0.8054,
+            0.0918,
+            0.0448
+          ],
+          "thumb": "thumbs/C02F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F002",
+      "entity": "SCHUMACHER",
+      "period": "4,830",
+      "display_text": "5.314",
+      "value": 5.314,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 826.4,
+        "timecode": "13:46",
+        "shot_id": "C02F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.8375,
+          0.8056,
+          0.0917,
+          0.0444
+        ],
+        "thumb": "thumbs/C02F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 13:46"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 826.4,
+          "shot_id": "C02F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.8375,
+            0.8056,
+            0.0917,
+            0.0444
+          ],
+          "thumb": "thumbs/C02F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F003",
+      "entity": "HILL",
+      "period": "4,830",
+      "display_text": "5.915",
+      "value": 5.915,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 826.4,
+        "timecode": "13:46",
+        "shot_id": "C02F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.8374,
+          0.8553,
+          0.0918,
+          0.0449
+        ],
+        "thumb": "thumbs/C02F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 13:46"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 826.4,
+          "shot_id": "C02F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.8374,
+            0.8553,
+            0.0918,
+            0.0449
+          ],
+          "thumb": "thumbs/C02F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F004",
+      "entity": "SCHUMACHER",
+      "period": "8 Laps",
+      "display_text": "1,746",
+      "value": 1746.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1527.2,
+        "timecode": "25:27",
+        "shot_id": "C03F1",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.4206,
+          0.8048,
+          0.0921,
+          0.0459
+        ],
+        "thumb": "thumbs/C03F1.jpg",
+        "quote": "",
+        "label": "⊞ Source table 25:27"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 1527.2,
+          "shot_id": "C03F1",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.4206,
+            0.8048,
+            0.0921,
+            0.0459
+          ],
+          "thumb": "thumbs/C03F1.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F005",
+      "entity": "SCHUMACHER",
+      "period": "14.918",
+      "display_text": "15",
+      "value": 15.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1527.2,
+        "timecode": "25:27",
+        "shot_id": "C03F1",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.8207,
+          0.8049,
+          0.1086,
+          0.0457
+        ],
+        "thumb": "thumbs/C03F1.jpg",
+        "quote": "",
+        "label": "⊞ Source table 25:27"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 1527.2,
+          "shot_id": "C03F1",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.8207,
+            0.8049,
+            0.1086,
+            0.0457
+          ],
+          "thumb": "thumbs/C03F1.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F006",
+      "entity": "3 HILL",
+      "period": "8 Laps",
+      "display_text": "2.147",
+      "value": 2.147,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1527.2,
+        "timecode": "25:27",
+        "shot_id": "C03F1",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.4208,
+          0.8556,
+          0.0917,
+          0.0444
+        ],
+        "thumb": "thumbs/C03F1.jpg",
+        "quote": "",
+        "label": "⊞ Source table 25:27"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 1527.2,
+          "shot_id": "C03F1",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.4208,
+            0.8556,
+            0.0917,
+            0.0444
+          ],
+          "thumb": "thumbs/C03F1.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F007",
+      "entity": "3 HILL",
+      "period": "14.918",
+      "display_text": "17,886",
+      "value": 17886.0,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 1527.2,
+        "timecode": "25:27",
+        "shot_id": "C03F1",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.8208,
+          0.8611,
+          0.1083,
+          0.0389
+        ],
+        "thumb": "thumbs/C03F1.jpg",
+        "quote": "",
+        "label": "⊞ Source table 25:27"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 1527.2,
+          "shot_id": "C03F1",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.8208,
+            0.8611,
+            0.1083,
+            0.0389
+          ],
+          "thumb": "thumbs/C03F1.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F008",
+      "entity": "REMAINING CAMPAN mov",
+      "period": "",
+      "display_text": "30 LAPS",
+      "value": 30.0,
+      "unit": "LAPS",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 4272.9,
+        "timecode": "1:11:13",
+        "shot_id": "C04F1",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.2875,
+          0.8833,
+          0.4333,
+          0.05
+        ],
+        "thumb": "thumbs/C04F1.jpg",
+        "quote": "",
+        "label": "▤ Source slide 1:11:13"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 4272.9,
+          "shot_id": "C04F1",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.2875,
+            0.8833,
+            0.4333,
+            0.05
+          ],
+          "thumb": "thumbs/C04F1.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F009",
+      "entity": "Agip Agip Agip",
+      "period": "",
+      "display_text": "1:21.180",
+      "value": 81.18,
+      "unit": "s",
+      "value_format": "duration_mmss_ms",
+      "polarity_dir": "lower_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 5897.4,
+        "timecode": "1:38:17",
+        "shot_id": "C04F3",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.6167,
+          0.8222,
+          0.2917,
+          0.0556
+        ],
+        "thumb": "thumbs/C04F3.jpg",
+        "quote": "",
+        "label": "▤ Source slide 1:38:17"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 5897.4,
+          "shot_id": "C04F3",
+          "frame_kind": "frame_ocr",
+          "bbox": [
+            0.6167,
+            0.8222,
+            0.2917,
+            0.0556
+          ],
+          "thumb": "thumbs/C04F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F010",
+      "entity": "M. SCHUMACHER",
+      "period": "",
+      "display_text": "39:59.044",
+      "value": 2399.044,
+      "unit": "s",
+      "value_format": "duration_mmss_ms",
+      "polarity_dir": "lower_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.5583,
+          0.3222,
+          0.2,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.5583,
+            0.3222,
+            0.2,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F011",
+      "entity": "M. SCHUMACHER",
+      "period": "",
+      "display_text": "183.2",
+      "value": 183.18,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7832,
+          0.3216,
+          0.1336,
+          0.0458
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7832,
+            0.3216,
+            0.1336,
+            0.0458
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F012",
+      "entity": "J. ALESI",
+      "period": "",
+      "display_text": "2.684",
+      "value": 2.684,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.6665,
+          0.3712,
+          0.0921,
+          0.0354
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.6665,
+            0.3712,
+            0.0921,
+            0.0354
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F013",
+      "entity": "J. ALESI",
+      "period": "",
+      "display_text": "183.1",
+      "value": 183.098,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7874,
+          0.3716,
+          0.1294,
+          0.0401
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7874,
+            0.3716,
+            0.1294,
+            0.0401
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F014",
+      "entity": "D. COULTHARD",
+      "period": "",
+      "display_text": "35.38",
+      "value": 35.382,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.6458,
+          0.4164,
+          0.1126,
+          0.045
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.6458,
+            0.4164,
+            0.1126,
+            0.045
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F015",
+      "entity": "D. COULTHARD",
+      "period": "",
+      "display_text": "182.1",
+      "value": 182.106,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7833,
+          0.4167,
+          0.1333,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7833,
+            0.4167,
+            0.1333,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F016",
+      "entity": "R. BARRICHELLO",
+      "period": "",
+      "display_text": "178.8",
+      "value": 178.789,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7833,
+          0.4667,
+          0.1333,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7833,
+            0.4667,
+            0.1333,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F017",
+      "entity": "J. HERBERT",
+      "period": "",
+      "display_text": "178.1",
+      "value": 178.099,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7875,
+          0.5167,
+          0.1292,
+          0.0333
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7875,
+            0.5167,
+            0.1292,
+            0.0333
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F018",
+      "entity": "E. IRVINE",
+      "period": "",
+      "display_text": "178",
+      "value": 177.996,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7832,
+          0.5605,
+          0.1336,
+          0.0457
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7832,
+            0.5605,
+            0.1336,
+            0.0457
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F019",
+      "entity": "M. BRUNDLE",
+      "period": "",
+      "display_text": "178",
+      "value": 177.961,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7874,
+          0.605,
+          0.1294,
+          0.0511
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7874,
+            0.605,
+            0.1294,
+            0.0511
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F020",
+      "entity": "M. HAKKINEN",
+      "period": "",
+      "display_text": "2 laps",
+      "value": 2.0,
+      "unit": "laps",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.6667,
+          0.6556,
+          0.0958,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.6667,
+            0.6556,
+            0.0958,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F021",
+      "entity": "M. HAKKINEN",
+      "period": "",
+      "display_text": "177.6",
+      "value": 177.578,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7832,
+          0.655,
+          0.1335,
+          0.0455
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7832,
+            0.655,
+            0.1335,
+            0.0455
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F022",
+      "entity": "P. LAMY",
+      "period": "",
+      "display_text": "3 laps",
+      "value": 3.0,
+      "unit": "laps",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.6708,
+          0.7,
+          0.0917,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.6708,
+            0.7,
+            0.0917,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F023",
+      "entity": "P. LAMY",
+      "period": "",
+      "display_text": "174.5",
+      "value": 174.522,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7833,
+          0.7,
+          0.1375,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7833,
+            0.7,
+            0.1375,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F024",
+      "entity": "M. SALO",
+      "period": "",
+      "display_text": "3 laps",
+      "value": 3.0,
+      "unit": "laps",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.6655,
+          0.7541,
+          0.0975,
+          0.0393
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.6655,
+            0.7541,
+            0.0975,
+            0.0393
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F025",
+      "entity": "M. SALO",
+      "period": "",
+      "display_text": "174",
+      "value": 174.022,
+      "unit": "number",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "visual",
+      "primary_jump_source": "visual",
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7875,
+          0.75,
+          0.1333,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": {
+          "t_s": 6859.6,
+          "shot_id": "C05F3",
+          "frame_kind": "frame_table",
+          "bbox": [
+            0.7875,
+            0.75,
+            0.1333,
+            0.0444
+          ],
+          "thumb": "thumbs/C05F3.jpg",
+          "ocr_conf": 1.0
+        },
+        "spoken": null
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    }
+  ],
+  "seconds": 139.2,
+  "charts": [
+    {
+      "chart_id": "chart_01",
+      "title": "30 Laps Left to Close the Gap",
+      "subtitle": "Lap counter shown during the chase",
+      "takeaway": "With 30 laps still to run, Schumacher had plenty of race left to go after Alesi.",
+      "chart_kind": "table_card",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "1:11:13",
+      "timestamp_s": 4272.9,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 4272.9,
+        "timecode": "1:11:13",
+        "shot_id": "C04F1",
+        "frame_kind": "frame_ocr",
+        "bbox": [
+          0.2875,
+          0.8833,
+          0.4333,
+          0.05
+        ],
+        "thumb": "thumbs/C04F1.jpg",
+        "quote": "",
+        "label": "▤ Source slide 1:11:13"
+      },
+      "source_quote": "30 LAPS REMAINING",
+      "svg_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_01.svg?v=1796772813458",
+      "png_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_01_2x.png?v=1796772813458",
+      "csv_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_01.csv?v=1796772813458",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"30 laps remaining\"><defs><style><![CDATA[\n:root{--vb-bg:#0d0e12;--vb-band:rgba(43,45,51,.88);--vb-asphalt:#3a3c42;--vb-ink:#f4efe0;--vb-muted:#aab0c0;--vb-accent:#f2d21b;--vb-accent-deep:#e8b812;--vb-cyan:#5fd0e0;--vb-grass:#4e7a3a;--vb-red:#d9241c;--vb-line:#303344;--vb-font-display:'Barlow Condensed',sans-serif;--vb-font-body:'Inter',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:2px;--vb-shadow:0 6px 16px rgba(0,0,0,.36)}\n.slide{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-scan::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}\n.vb-band{background:var(--vb-band);box-shadow:var(--vb-shadow);border-top:3px solid var(--vb-accent)}\n.vb-chip{display:inline-flex;align-items:center;justify-content:center;background:var(--vb-accent);color:#0d0e12;font-family:var(--vb-font-display);font-weight:800;border-radius:var(--vb-radius);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}\n.vb-name{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--vb-ink)}\n.vb-time{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent);font-variant-numeric:tabular-nums}\n.vb-cyan{color:var(--vb-cyan)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}\n.vb-pill{display:inline-block;font-family:var(--vb-font-display);font-weight:600;text-transform:uppercase;letter-spacing:.12em;padding:8px 18px;background:var(--vb-band);border-left:6px solid var(--vb-accent);color:var(--vb-ink)}\n.vb-stripe{height:8px;background:linear-gradient(90deg,var(--vb-red) 0 33%,var(--vb-accent) 33% 66%,var(--vb-cyan) 66%)}\n.vb-gapbar{background:linear-gradient(90deg,transparent,var(--vb-accent-deep) 60%,var(--vb-accent))}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;background:#0d0e12;color:#f4efe0;position:relative;overflow:hidden}.vb-chart svg{display:block}[data-t]{cursor:pointer}\n]]></style></defs><rect width=\"760\" height=\"420\" fill=\"#0d0e12\"/><rect width=\"760\" height=\"4\" fill=\"#f2d21b\"/><text x=\"36\" y=\"46\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"40\" fill=\"#f4efe0\">30 LAPS LEFT TO CLOSE <tspan fill=\"#f2d21b\">THE GAP</tspan></text><text x=\"36\" y=\"72\" font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"18\" letter-spacing=\"2.2\" fill=\"#5fd0e0\">LAP COUNTER SHOWN DURING THE CHASE</text><g font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"16\" letter-spacing=\"2\" fill=\"#aab0c0\"><text x=\"36\" y=\"126\">MEASURE</text><text x=\"330\" y=\"126\">READOUT</text><text x=\"550\" y=\"126\">RACE CLOCK</text></g><line x1=\"36\" y1=\"138\" x2=\"724\" y2=\"138\" stroke=\"#f2d21b\" stroke-width=\"2\"/><g data-t=\"4272.9\" data-fact-id=\"F008\"><rect x=\"36\" y=\"150\" width=\"688\" height=\"72\" fill=\"#2b2d33\" opacity=\".88\"/><rect x=\"36\" y=\"150\" width=\"6\" height=\"72\" fill=\"#f2d21b\"/><rect x=\"58\" y=\"168\" width=\"36\" height=\"36\" fill=\"#f2d21b\"/><text x=\"76\" y=\"196\" text-anchor=\"middle\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"28\" fill=\"#0d0e12\">1</text><text x=\"108\" y=\"196\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"28\" fill=\"#f4efe0\" letter-spacing=\".5\">LAPS REMAINING</text><text x=\"330\" y=\"198\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"28\" fill=\"#f2d21b\">30 LAPS</text><text x=\"550\" y=\"198\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"24\" fill=\"#5fd0e0\">1:11:13</text></g><line x1=\"36\" y1=\"234\" x2=\"724\" y2=\"234\" stroke=\"#303344\" stroke-width=\"1.5\"/><text x=\"36\" y=\"318\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"84\" fill=\"#f2d21b\">30</text><text x=\"156\" y=\"290\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"36\" fill=\"#f4efe0\">LAPS</text><text x=\"156\" y=\"316\" font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"18\" letter-spacing=\"2.2\" fill=\"#5fd0e0\">REMAINING</text><rect x=\"36\" y=\"340\" width=\"229\" height=\"8\" fill=\"#d9241c\"/><rect x=\"265\" y=\"340\" width=\"230\" height=\"8\" fill=\"#f2d21b\"/><rect x=\"495\" y=\"340\" width=\"229\" height=\"8\" fill=\"#5fd0e0\"/><text x=\"36\" y=\"388\" font-family=\"Inter\" font-size=\"14\" fill=\"#aab0c0\">Lowest count is the winner: fewer laps left</text></svg>",
+      "data_rows": [
+        {
+          "label": "Laps remaining",
+          "fact_id": "F008",
+          "fact_ids": [
+            "F008"
+          ],
+          "formula": "",
+          "value": 30.0,
+          "unit": "LAPS",
+          "display_text": "30 LAPS",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 4272.9,
+            "timecode": "1:11:13",
+            "shot_id": "C04F1",
+            "frame_kind": "frame_ocr",
+            "bbox": [
+              0.2875,
+              0.8833,
+              0.4333,
+              0.05
+            ],
+            "thumb": "thumbs/C04F1.jpg",
+            "quote": "",
+            "label": "▤ Source slide 1:11:13"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 4272.9,
+              "shot_id": "C04F1",
+              "frame_kind": "frame_ocr",
+              "bbox": [
+                0.2875,
+                0.8833,
+                0.4333,
+                0.05
+              ],
+              "thumb": "thumbs/C04F1.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:11:13",
+          "t_s": 4272.9
+        }
+      ],
+      "table_card": {
+        "title": "30 Laps Left to Close the Gap",
+        "columns": [
+          "Item",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          {
+            "fact_id": "F008",
+            "label": "Laps remaining",
+            "display_text": "30 LAPS",
+            "value": 30.0,
+            "unit": "LAPS",
+            "basis": "",
+            "source_label": "▤ Source slide 1:11:13",
+            "t_s": 4272.9,
+            "conflict_badge": null
+          }
+        ],
+        "footnote": ""
+      },
+      "story_step": 1,
+      "act_label": "01 · THE CHASE",
+      "key_stat": "30 laps",
+      "key_stat_label": "remaining",
+      "narrative_bridge": "How evenly matched were the cars at the front?",
+      "highlight_label": "Laps remaining",
+      "polarity_dir": "lower_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": true,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_01.html?v=1796772813458"
+    },
+    {
+      "chart_id": "chart_02",
+      "title": "Top Five Covered by About 5 km/h",
+      "subtitle": "Average race speed, km/h",
+      "takeaway": "Schumacher's 183.180 km/h average was only 0.082 km/h faster than Alesi's.",
+      "chart_kind": "dot_plot",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "1:54:20",
+      "timestamp_s": 6859.6,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.7832,
+          0.3216,
+          0.1336,
+          0.0458
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "source_quote": "1 M. SCHUMACHER 183.180 ; 2 J. ALESI 183.098 ; 3 D. COULTHARD 182.106",
+      "svg_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_02.svg?v=1796772813458",
+      "png_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_02_2x.png?v=1796772813458",
+      "csv_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_02.csv?v=1796772813458",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Average race speed, km/h, top five\"><defs><style><![CDATA[\n:root{--vb-bg:#0d0e12;--vb-band:rgba(43,45,51,.88);--vb-asphalt:#3a3c42;--vb-ink:#f4efe0;--vb-muted:#aab0c0;--vb-accent:#f2d21b;--vb-accent-deep:#e8b812;--vb-cyan:#5fd0e0;--vb-grass:#4e7a3a;--vb-red:#d9241c;--vb-line:#303344;--vb-font-display:'Barlow Condensed',sans-serif;--vb-font-body:'Inter',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:2px;--vb-shadow:0 6px 16px rgba(0,0,0,.36)}\n.slide{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-scan::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}\n.vb-band{background:var(--vb-band);box-shadow:var(--vb-shadow);border-top:3px solid var(--vb-accent)}\n.vb-chip{display:inline-flex;align-items:center;justify-content:center;background:var(--vb-accent);color:#0d0e12;font-family:var(--vb-font-display);font-weight:800;border-radius:var(--vb-radius);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}\n.vb-name{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--vb-ink)}\n.vb-time{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent);font-variant-numeric:tabular-nums}\n.vb-cyan{color:var(--vb-cyan)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}\n.vb-pill{display:inline-block;font-family:var(--vb-font-display);font-weight:600;text-transform:uppercase;letter-spacing:.12em;padding:8px 18px;background:var(--vb-band);border-left:6px solid var(--vb-accent);color:var(--vb-ink)}\n.vb-stripe{height:8px;background:linear-gradient(90deg,var(--vb-red) 0 33%,var(--vb-accent) 33% 66%,var(--vb-cyan) 66%)}\n.vb-gapbar{background:linear-gradient(90deg,transparent,var(--vb-accent-deep) 60%,var(--vb-accent))}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;background:#0d0e12;color:#f4efe0;font-family:'Inter',sans-serif;overflow:hidden}.vb-chart svg{display:block}[data-t]{cursor:pointer}\n]]></style></defs><rect width=\"760\" height=\"420\" fill=\"#0d0e12\"/><rect width=\"760\" height=\"4\" fill=\"#f2d21b\"/><text x=\"24\" y=\"46\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"40\" fill=\"#f4efe0\" text-transform=\"uppercase\">TOP FIVE COVERED BY ABOUT <tspan fill=\"#f2d21b\">5 KM/H</tspan></text><text x=\"24\" y=\"72\" font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"20\" letter-spacing=\"2.4\" fill=\"#5fd0e0\">AVERAGE RACE SPEED, KM/H</text><g stroke=\"#303344\" stroke-width=\"1.5\"><line x1=\"230\" y1=\"108\" x2=\"230\" y2=\"366\"/><line x1=\"310\" y1=\"108\" x2=\"310\" y2=\"366\"/><line x1=\"390\" y1=\"108\" x2=\"390\" y2=\"366\"/><line x1=\"470\" y1=\"108\" x2=\"470\" y2=\"366\"/><line x1=\"550\" y1=\"108\" x2=\"550\" y2=\"366\"/><line x1=\"630\" y1=\"108\" x2=\"630\" y2=\"366\"/></g><g font-family=\"JetBrains Mono\" font-size=\"14\" fill=\"#aab0c0\" text-anchor=\"middle\"><text x=\"230\" y=\"388\">178</text><text x=\"310\" y=\"388\">179</text><text x=\"390\" y=\"388\">180</text><text x=\"470\" y=\"388\">181</text><text x=\"550\" y=\"388\">182</text><text x=\"630\" y=\"388\">183</text></g><g font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"24\"><g data-t=\"6859.6\" data-fact-id=\"F011\"><rect x=\"24\" y=\"118\" width=\"28\" height=\"28\" fill=\"#f2d21b\"/><text x=\"38\" y=\"141\" text-anchor=\"middle\" fill=\"#0d0e12\">1</text><text x=\"62\" y=\"141\" fill=\"#f4efe0\">SCHUMACHER</text><line x1=\"230\" y1=\"132\" x2=\"644\" y2=\"132\" stroke=\"#e8b812\" stroke-width=\"3\"/><circle cx=\"644\" cy=\"132\" r=\"11\" fill=\"#f2d21b\"/><text x=\"664\" y=\"140\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"22\" fill=\"#f2d21b\">183.2</text></g><g data-t=\"6859.6\" data-fact-id=\"F013\"><rect x=\"24\" y=\"170\" width=\"28\" height=\"28\" fill=\"#3a3c42\"/><text x=\"38\" y=\"193\" text-anchor=\"middle\" fill=\"#f4efe0\">2</text><text x=\"62\" y=\"193\" fill=\"#f4efe0\">ALESI</text><line x1=\"230\" y1=\"184\" x2=\"638\" y2=\"184\" stroke=\"#3a3c42\" stroke-width=\"3\"/><circle cx=\"638\" cy=\"184\" r=\"8\" fill=\"#f4efe0\"/><text x=\"656\" y=\"191\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"20\" fill=\"#f4efe0\">183.1</text></g><g data-t=\"6859.6\" data-fact-id=\"F015\"><rect x=\"24\" y=\"222\" width=\"28\" height=\"28\" fill=\"#3a3c42\"/><text x=\"38\" y=\"245\" text-anchor=\"middle\" fill=\"#f4efe0\">3</text><text x=\"62\" y=\"245\" fill=\"#f4efe0\">COULTHARD</text><line x1=\"230\" y1=\"236\" x2=\"558\" y2=\"236\" stroke=\"#3a3c42\" stroke-width=\"3\"/><circle cx=\"558\" cy=\"236\" r=\"8\" fill=\"#f4efe0\"/><text x=\"576\" y=\"243\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"20\" fill=\"#f4efe0\">182.1</text></g><g data-t=\"6859.6\" data-fact-id=\"F016\"><rect x=\"24\" y=\"274\" width=\"28\" height=\"28\" fill=\"#3a3c42\"/><text x=\"38\" y=\"297\" text-anchor=\"middle\" fill=\"#f4efe0\">4</text><text x=\"62\" y=\"297\" fill=\"#f4efe0\">BARRICHELLO</text><line x1=\"230\" y1=\"288\" x2=\"293\" y2=\"288\" stroke=\"#3a3c42\" stroke-width=\"3\"/><circle cx=\"293\" cy=\"288\" r=\"8\" fill=\"#f4efe0\"/><text x=\"311\" y=\"295\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"20\" fill=\"#f4efe0\">178.8</text></g><g data-t=\"6859.6\" data-fact-id=\"F017\"><rect x=\"24\" y=\"326\" width=\"28\" height=\"28\" fill=\"#3a3c42\"/><text x=\"38\" y=\"349\" text-anchor=\"middle\" fill=\"#f4efe0\">5</text><text x=\"62\" y=\"349\" fill=\"#f4efe0\">HERBERT</text><circle cx=\"238\" cy=\"340\" r=\"8\" fill=\"#f4efe0\"/><text x=\"256\" y=\"347\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"20\" fill=\"#f4efe0\">178.1</text></g></g></svg>",
+      "data_rows": [
+        {
+          "label": "Schumacher",
+          "fact_id": "F011",
+          "fact_ids": [
+            "F011"
+          ],
+          "formula": "",
+          "value": 183.18,
+          "unit": "number",
+          "display_text": "183.2",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.7832,
+              0.3216,
+              0.1336,
+              0.0458
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.7832,
+                0.3216,
+                0.1336,
+                0.0458
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        },
+        {
+          "label": "Alesi",
+          "fact_id": "F013",
+          "fact_ids": [
+            "F013"
+          ],
+          "formula": "",
+          "value": 183.098,
+          "unit": "number",
+          "display_text": "183.1",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.7874,
+              0.3716,
+              0.1294,
+              0.0401
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.7874,
+                0.3716,
+                0.1294,
+                0.0401
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        },
+        {
+          "label": "Coulthard",
+          "fact_id": "F015",
+          "fact_ids": [
+            "F015"
+          ],
+          "formula": "",
+          "value": 182.106,
+          "unit": "number",
+          "display_text": "182.1",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.7833,
+              0.4167,
+              0.1333,
+              0.0444
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.7833,
+                0.4167,
+                0.1333,
+                0.0444
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        },
+        {
+          "label": "Barrichello",
+          "fact_id": "F016",
+          "fact_ids": [
+            "F016"
+          ],
+          "formula": "",
+          "value": 178.789,
+          "unit": "number",
+          "display_text": "178.8",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.7833,
+              0.4667,
+              0.1333,
+              0.0444
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.7833,
+                0.4667,
+                0.1333,
+                0.0444
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        },
+        {
+          "label": "Herbert",
+          "fact_id": "F017",
+          "fact_ids": [
+            "F017"
+          ],
+          "formula": "",
+          "value": 178.099,
+          "unit": "number",
+          "display_text": "178.1",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.7875,
+              0.5167,
+              0.1292,
+              0.0333
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.7875,
+                0.5167,
+                0.1292,
+                0.0333
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        }
+      ],
+      "table_card": null,
+      "story_step": 2,
+      "act_label": "02 · SPEED",
+      "key_stat": "183.180 km/h",
+      "key_stat_label": "Schumacher's average speed",
+      "narrative_bridge": "That small speed advantage decided the gaps at the flag.",
+      "highlight_label": "Schumacher",
+      "polarity_dir": "higher_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_02.html?v=1796772813458"
+    },
+    {
+      "chart_id": "chart_03",
+      "title": "Alesi 2.7s Back, Coulthard 35s",
+      "subtitle": "Gap to the winner at the finish, seconds",
+      "takeaway": "Alesi finished just 2.684s behind Schumacher. Coulthard was 35.382s back.",
+      "chart_kind": "bar",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "1:54:20",
+      "timestamp_s": 6859.6,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.6665,
+          0.3712,
+          0.0921,
+          0.0354
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "source_quote": "2 J. ALESI 2.684 ; 3 D. COULTHARD 35.382",
+      "svg_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_03.svg?v=1796772813458",
+      "png_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_03_2x.png?v=1796772813458",
+      "csv_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_03.csv?v=1796772813458",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Gap to the winner at the finish: Alesi 2.684 seconds, Coulthard 35.38 seconds\"><defs><style><![CDATA[\n:root{--vb-bg:#0d0e12;--vb-band:rgba(43,45,51,.88);--vb-asphalt:#3a3c42;--vb-ink:#f4efe0;--vb-muted:#aab0c0;--vb-accent:#f2d21b;--vb-accent-deep:#e8b812;--vb-cyan:#5fd0e0;--vb-grass:#4e7a3a;--vb-red:#d9241c;--vb-line:#303344;--vb-font-display:'Barlow Condensed',sans-serif;--vb-font-body:'Inter',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:2px;--vb-shadow:0 6px 16px rgba(0,0,0,.36)}\n.slide{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-scan::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}\n.vb-band{background:var(--vb-band);box-shadow:var(--vb-shadow);border-top:3px solid var(--vb-accent)}\n.vb-chip{display:inline-flex;align-items:center;justify-content:center;background:var(--vb-accent);color:#0d0e12;font-family:var(--vb-font-display);font-weight:800;border-radius:var(--vb-radius);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}\n.vb-name{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--vb-ink)}\n.vb-time{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent);font-variant-numeric:tabular-nums}\n.vb-cyan{color:var(--vb-cyan)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}\n.vb-pill{display:inline-block;font-family:var(--vb-font-display);font-weight:600;text-transform:uppercase;letter-spacing:.12em;padding:8px 18px;background:var(--vb-band);border-left:6px solid var(--vb-accent);color:var(--vb-ink)}\n.vb-stripe{height:8px;background:linear-gradient(90deg,var(--vb-red) 0 33%,var(--vb-accent) 33% 66%,var(--vb-cyan) 66%)}\n.vb-gapbar{background:linear-gradient(90deg,transparent,var(--vb-accent-deep) 60%,var(--vb-accent))}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;background:#0d0e12;color:#f4efe0;font-family:Inter,sans-serif;overflow:hidden}.vb-chart svg{display:block}.vb-chart [data-t]{cursor:pointer}\n]]></style></defs><defs><linearGradient id=\"cb\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#e8b812\" stop-opacity=\".25\"/><stop offset=\"1\" stop-color=\"#f2d21b\"/></linearGradient></defs><rect width=\"760\" height=\"420\" fill=\"#0d0e12\"/><rect width=\"760\" height=\"4\" fill=\"#f2d21b\"/><text x=\"36\" y=\"48\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"40\" fill=\"#f4efe0\" style=\"text-transform:uppercase\">Alesi 2.7s Back, <tspan fill=\"#f2d21b\">Coulthard 35s</tspan></text><text x=\"36\" y=\"74\" font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"20\" letter-spacing=\"2.4\" fill=\"#5fd0e0\" style=\"text-transform:uppercase\">Gap to the winner at the finish, seconds</text><g stroke=\"#303344\" stroke-width=\"1.5\"><line x1=\"200\" y1=\"132\" x2=\"200\" y2=\"268\"/><line x1=\"290\" y1=\"132\" x2=\"290\" y2=\"268\"/><line x1=\"380\" y1=\"132\" x2=\"380\" y2=\"268\"/><line x1=\"470\" y1=\"132\" x2=\"470\" y2=\"268\"/><line x1=\"560\" y1=\"132\" x2=\"560\" y2=\"268\"/></g><g font-family=\"JetBrains Mono\" font-size=\"14\" fill=\"#aab0c0\" text-anchor=\"middle\"><text x=\"200\" y=\"122\">0</text><text x=\"290\" y=\"122\">10</text><text x=\"380\" y=\"122\">20</text><text x=\"470\" y=\"122\">30</text><text x=\"560\" y=\"122\">40</text></g><g font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"28\" text-transform=\"uppercase\"><g data-t=\"6859.6\" data-fact-id=\"F012\"><rect x=\"36\" y=\"150\" width=\"36\" height=\"36\" fill=\"#f2d21b\"/><text x=\"54\" y=\"178\" text-anchor=\"middle\" fill=\"#0d0e12\">2</text><text x=\"84\" y=\"178\" fill=\"#f4efe0\">ALESI</text><rect x=\"200\" y=\"150\" width=\"24.2\" height=\"36\" fill=\"#f2d21b\"/><text x=\"236\" y=\"177\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"22\" fill=\"#f2d21b\">2.684</text></g><g data-t=\"6859.6\" data-fact-id=\"F014\"><rect x=\"36\" y=\"218\" width=\"36\" height=\"36\" fill=\"#3a3c42\"/><text x=\"54\" y=\"246\" text-anchor=\"middle\" fill=\"#f4efe0\">3</text><text x=\"84\" y=\"246\" fill=\"#f4efe0\">COULTHARD</text><rect x=\"200\" y=\"218\" width=\"318.4\" height=\"36\" fill=\"url(#cb)\" opacity=\".8\"/><text x=\"530\" y=\"245\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"22\" fill=\"#f4efe0\">35.38</text></g></g><g font-family=\"Barlow Condensed\" font-weight=\"800\" text-transform=\"uppercase\"><g data-t=\"6859.6\" data-fact-id=\"F012\"><rect x=\"36\" y=\"296\" width=\"332\" height=\"84\" fill=\"#2b2d33\"/><rect x=\"36\" y=\"296\" width=\"332\" height=\"3\" fill=\"#f2d21b\"/><text x=\"54\" y=\"326\" font-size=\"20\" fill=\"#5fd0e0\">ALESI · GAP TO SCHUMACHER</text><text x=\"54\" y=\"364\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"34\" fill=\"#f2d21b\">2.684s</text></g><g data-t=\"6859.6\" data-fact-id=\"F014\"><rect x=\"396\" y=\"296\" width=\"332\" height=\"84\" fill=\"#2b2d33\"/><rect x=\"396\" y=\"296\" width=\"332\" height=\"3\" fill=\"#3a3c42\"/><text x=\"414\" y=\"326\" font-size=\"20\" fill=\"#5fd0e0\">COULTHARD · GAP TO SCHUMACHER</text><text x=\"414\" y=\"364\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"34\" fill=\"#f4efe0\">35.38s</text></g></g></svg>",
+      "data_rows": [
+        {
+          "label": "Alesi",
+          "fact_id": "F012",
+          "fact_ids": [
+            "F012"
+          ],
+          "formula": "",
+          "value": 2.684,
+          "unit": "number",
+          "display_text": "2.684",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.6665,
+              0.3712,
+              0.0921,
+              0.0354
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.6665,
+                0.3712,
+                0.0921,
+                0.0354
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        },
+        {
+          "label": "Coulthard",
+          "fact_id": "F014",
+          "fact_ids": [
+            "F014"
+          ],
+          "formula": "",
+          "value": 35.382,
+          "unit": "number",
+          "display_text": "35.38",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.6458,
+              0.4164,
+              0.1126,
+              0.045
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.6458,
+                0.4164,
+                0.1126,
+                0.045
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        }
+      ],
+      "table_card": null,
+      "story_step": 3,
+      "act_label": "03 · THE MARGIN",
+      "key_stat": "2.684s",
+      "key_stat_label": "Alesi's gap to Schumacher",
+      "narrative_bridge": "The official classification confirms how the race was won.",
+      "highlight_label": "Alesi",
+      "polarity_dir": "lower_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_03.html?v=1796772813458"
+    },
+    {
+      "chart_id": "chart_04",
+      "title": "Schumacher's Win and Fastest Lap",
+      "subtitle": "Official classification after 67 laps",
+      "takeaway": "Schumacher won in 1h39:59.044 and set the fastest lap, a 1:21.180 at 202.039 km/h. He turned Alesi's 30-second lead from the middle of the race into a 2.684s defeat.",
+      "chart_kind": "table_card",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "1:54:20",
+      "timestamp_s": 6859.6,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 6859.6,
+        "timecode": "1:54:20",
+        "shot_id": "C05F3",
+        "frame_kind": "frame_table",
+        "bbox": [
+          0.5583,
+          0.3222,
+          0.2,
+          0.0444
+        ],
+        "thumb": "thumbs/C05F3.jpg",
+        "quote": "",
+        "label": "⊞ Source table 1:54:20"
+      },
+      "source_quote": "FASTEST LAP M. SCHUMACHER 1:21.180 202.039",
+      "svg_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_04.svg?v=1796772813458",
+      "png_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_04_2x.png?v=1796772813458",
+      "csv_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_04.csv?v=1796772813458",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schumacher's Win and Fastest Lap\"><defs><style><![CDATA[\n:root{--vb-bg:#0d0e12;--vb-band:rgba(43,45,51,.88);--vb-asphalt:#3a3c42;--vb-ink:#f4efe0;--vb-muted:#aab0c0;--vb-accent:#f2d21b;--vb-accent-deep:#e8b812;--vb-cyan:#5fd0e0;--vb-grass:#4e7a3a;--vb-red:#d9241c;--vb-line:#303344;--vb-font-display:'Barlow Condensed',sans-serif;--vb-font-body:'Inter',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:2px;--vb-shadow:0 6px 16px rgba(0,0,0,.36)}\n.slide{background:var(--vb-bg);color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-scan::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}\n.vb-band{background:var(--vb-band);box-shadow:var(--vb-shadow);border-top:3px solid var(--vb-accent)}\n.vb-chip{display:inline-flex;align-items:center;justify-content:center;background:var(--vb-accent);color:#0d0e12;font-family:var(--vb-font-display);font-weight:800;border-radius:var(--vb-radius);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}\n.vb-name{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:var(--vb-ink)}\n.vb-time{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent);font-variant-numeric:tabular-nums}\n.vb-cyan{color:var(--vb-cyan)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}\n.vb-pill{display:inline-block;font-family:var(--vb-font-display);font-weight:600;text-transform:uppercase;letter-spacing:.12em;padding:8px 18px;background:var(--vb-band);border-left:6px solid var(--vb-accent);color:var(--vb-ink)}\n.vb-stripe{height:8px;background:linear-gradient(90deg,var(--vb-red) 0 33%,var(--vb-accent) 33% 66%,var(--vb-cyan) 66%)}\n.vb-gapbar{background:linear-gradient(90deg,transparent,var(--vb-accent-deep) 60%,var(--vb-accent))}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;background:#0d0e12;color:#f4efe0;font-family:'Inter',sans-serif;overflow:hidden}.vb-chart svg{display:block}[data-t]{cursor:pointer}\n]]></style></defs><rect width=\"760\" height=\"420\" fill=\"#0d0e12\"/><rect width=\"760\" height=\"4\" fill=\"#f2d21b\"/><text x=\"36\" y=\"48\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"40\" fill=\"#f4efe0\" letter-spacing=\"0.4\">SCHUMACHER'S WIN AND <tspan fill=\"#f2d21b\">FASTEST LAP</tspan></text><text x=\"36\" y=\"74\" font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"18\" letter-spacing=\"2.2\" fill=\"#5fd0e0\">OFFICIAL CLASSIFICATION AFTER 67 LAPS</text><g font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"16\" letter-spacing=\"2\" fill=\"#aab0c0\"><text x=\"36\" y=\"124\">MEASURE</text><text x=\"250\" y=\"124\">DRIVER</text><text x=\"724\" y=\"124\" text-anchor=\"end\">TIME</text></g><line x1=\"36\" y1=\"136\" x2=\"724\" y2=\"136\" stroke=\"#f2d21b\" stroke-width=\"2\"/><g data-t=\"5897.4\" data-fact-id=\"F009\"><rect x=\"36\" y=\"148\" width=\"688\" height=\"82\" fill=\"rgba(43,45,51,.88)\"/><rect x=\"36\" y=\"148\" width=\"6\" height=\"82\" fill=\"#f2d21b\"/><text x=\"60\" y=\"198\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"32\" fill=\"#f4efe0\">FASTEST LAP</text><text x=\"250\" y=\"198\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"28\" fill=\"#f4efe0\" letter-spacing=\"0.6\">M. SCHUMACHER</text><text x=\"724\" y=\"200\" text-anchor=\"end\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"38\" fill=\"#f2d21b\">1:21.180</text></g><g data-t=\"6859.6\" data-fact-id=\"F010\"><rect x=\"36\" y=\"244\" width=\"688\" height=\"82\" fill=\"rgba(43,45,51,.55)\"/><rect x=\"36\" y=\"244\" width=\"6\" height=\"82\" fill=\"#3a3c42\"/><text x=\"60\" y=\"294\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"32\" fill=\"#f4efe0\">WINNING TIME</text><text x=\"250\" y=\"294\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"28\" fill=\"#f4efe0\" letter-spacing=\"0.6\">M. SCHUMACHER</text><text x=\"724\" y=\"296\" text-anchor=\"end\" font-family=\"JetBrains Mono\" font-weight=\"700\" font-size=\"38\" fill=\"#f4efe0\">39:59.044</text></g><line x1=\"36\" y1=\"338\" x2=\"724\" y2=\"338\" stroke=\"#303344\" stroke-width=\"1.5\"/><rect x=\"36\" y=\"358\" width=\"140\" height=\"32\" fill=\"#f2d21b\"/><text x=\"106\" y=\"380\" text-anchor=\"middle\" font-family=\"Barlow Condensed\" font-weight=\"800\" font-size=\"18\" letter-spacing=\"1.5\" fill=\"#0d0e12\">FASTEST LAP</text><text x=\"196\" y=\"380\" font-family=\"Barlow Condensed\" font-weight=\"600\" font-size=\"17\" letter-spacing=\"1.8\" fill=\"#aab0c0\">LOWER TIME WINS · BEST SINGLE LAP HIGHLIGHTED</text></svg>",
+      "data_rows": [
+        {
+          "label": "Fastest lap",
+          "fact_id": "F009",
+          "fact_ids": [
+            "F009"
+          ],
+          "formula": "",
+          "value": 81.18,
+          "unit": "s",
+          "display_text": "1:21.180",
+          "value_format": "duration_mmss_ms",
+          "polarity_dir": "lower_better",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 5897.4,
+            "timecode": "1:38:17",
+            "shot_id": "C04F3",
+            "frame_kind": "frame_ocr",
+            "bbox": [
+              0.6167,
+              0.8222,
+              0.2917,
+              0.0556
+            ],
+            "thumb": "thumbs/C04F3.jpg",
+            "quote": "",
+            "label": "▤ Source slide 1:38:17"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 5897.4,
+              "shot_id": "C04F3",
+              "frame_kind": "frame_ocr",
+              "bbox": [
+                0.6167,
+                0.8222,
+                0.2917,
+                0.0556
+              ],
+              "thumb": "thumbs/C04F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:38:17",
+          "t_s": 5897.4
+        },
+        {
+          "label": "Winning time",
+          "fact_id": "F010",
+          "fact_ids": [
+            "F010"
+          ],
+          "formula": "",
+          "value": 2399.044,
+          "unit": "s",
+          "display_text": "39:59.044",
+          "value_format": "duration_mmss_ms",
+          "polarity_dir": "lower_better",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "visual",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 6859.6,
+            "timecode": "1:54:20",
+            "shot_id": "C05F3",
+            "frame_kind": "frame_table",
+            "bbox": [
+              0.5583,
+              0.3222,
+              0.2,
+              0.0444
+            ],
+            "thumb": "thumbs/C05F3.jpg",
+            "quote": "",
+            "label": "⊞ Source table 1:54:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": {
+              "t_s": 6859.6,
+              "shot_id": "C05F3",
+              "frame_kind": "frame_table",
+              "bbox": [
+                0.5583,
+                0.3222,
+                0.2,
+                0.0444
+              ],
+              "thumb": "thumbs/C05F3.jpg",
+              "ocr_conf": 1.0
+            },
+            "spoken": null
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null,
+            "visual_text": null,
+            "spoken_text": null
+          },
+          "conflict_badge": null,
+          "timestamp": "1:54:20",
+          "t_s": 6859.6
+        }
+      ],
+      "table_card": {
+        "title": "Schumacher's Win and Fastest Lap",
+        "columns": [
+          "Item",
+          "Value",
+          "Source"
+        ],
+        "rows": [
+          {
+            "fact_id": "F009",
+            "label": "Fastest lap",
+            "display_text": "1:21.180",
+            "value": 81.18,
+            "unit": "s",
+            "basis": "",
+            "source_label": "▤ Source slide 1:38:17",
+            "t_s": 5897.4,
+            "conflict_badge": null
+          },
+          {
+            "fact_id": "F010",
+            "label": "Winning time",
+            "display_text": "39:59.044",
+            "value": 2399.044,
+            "unit": "s",
+            "basis": "",
+            "source_label": "⊞ Source table 1:54:20",
+            "t_s": 6859.6,
+            "conflict_badge": null
+          }
+        ],
+        "footnote": ""
+      },
+      "story_step": 4,
+      "act_label": "04 · PAYOFF",
+      "key_stat": "1:21.180",
+      "key_stat_label": "Schumacher's fastest lap",
+      "narrative_bridge": "Schumacher won by 2.684s from Alesi, with Coulthard third, ending a race in which Alesi had once led by 30 seconds.",
+      "highlight_label": "Fastest lap",
+      "polarity_dir": "lower_better",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/2c037db8_f1_classics_1995_european_/charts/chart_04.html?v=1796772813458"
+    }
+  ],
+  "chart_strategy": "QUANTITATIVE_SERIES",
+  "video_brief_used": true,
+  "visual_facts_used": true
+}

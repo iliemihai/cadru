@@ -1,0 +1,2209 @@
+{
+  "ok": true,
+  "status": "ok",
+  "tier": "T2",
+  "mode": "STORY_AND_PACING_TELEMETRY",
+  "slug": "4a90c198_steve_vai_guitar_lesson",
+  "title": "Steve Vai Guitar Lesson — Story & Pacing Telemetry",
+  "summary": "Narrative-driven video — showing verified structural pacing, audio dynamics & act breakdown instead of forced dialog stats",
+  "narrative_arc": "Editing Rhythm -> Audio & Spoken Pacing -> Act Structure Breakdown",
+  "story_acts": [
+    "01 · EDITING RHYTHM",
+    "02 · AUDIO & PACING",
+    "03 · ACT BREAKDOWN"
+  ],
+  "spec_hash": "8e40633fb638eacfb0d92cbdc86ba589993b9596c9cd78e59272c4fc0d55f5e8",
+  "kit_hash": "5e9d6b6190a93d1759866f720b99f539c76eb0de9c3658f3e77265a8aec38ffe",
+  "style_kit_used": true,
+  "archetype_id": "product-spotlight",
+  "data_policy": "standard",
+  "theme_family": "product-spotlight",
+  "style_tokens": {
+    "bg_canvas": "#f5f6fb",
+    "surface": "#ffffff",
+    "surface_alt": "#eef0fb",
+    "dark_panel": "#131629",
+    "ink_surface": "#141828",
+    "ink_muted": "#4c5368",
+    "ink_dark": "#f6f7fc",
+    "line": "#d3d8ec",
+    "accent": "#3f38c9",
+    "accent_fill": "#1d2438",
+    "metric_surface": "#1d2438",
+    "brand_mode": "ARCHETYPE_DEFAULT",
+    "warm": "#4b5163",
+    "cool": "#1b2030",
+    "chart_grid": "#e0e4f2",
+    "pos_green": "#0a704a",
+    "neg_red": "#be1f3c",
+    "chart_categorical": [
+      "#1d2438",
+      "#1b2030",
+      "#4b5163",
+      "#174ea6",
+      "#d94f15",
+      "#007a8c"
+    ]
+  },
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "dropped_fact_ids": [],
+  "key_figures": [
+    {
+      "fact_id": "F001",
+      "entity": "it's pushing",
+      "period": "",
+      "display_text": "90%",
+      "value": 90.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 712.3,
+        "timecode": "11:52",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "And it's hard to do sometimes, because we're always, you know, can be uptight, we play hard, and we push hard, but it's pushing 90%, and not 100%.",
+        "speaker": null,
+        "label": "🎙 Spoken 11:52"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 712.3,
+          "quote": "And it's hard to do sometimes, because we're always, you know, can be uptight, we play hard, and we push hard, but it's pushing 90%, and not 100%.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F002",
+      "entity": "I played guitar",
+      "period": "",
+      "display_text": "7 years",
+      "value": 7.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1109.3,
+        "timecode": "18:29",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I played the guitar for seven years before I understood what it meant to lock with a groove.",
+        "speaker": null,
+        "label": "🎙 Spoken 18:29"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1109.3,
+          "quote": "I played the guitar for seven years before I understood what it meant to lock with a groove.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F003",
+      "entity": "That's really",
+      "period": "",
+      "display_text": "99%",
+      "value": 99.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1211.8,
+        "timecode": "20:12",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "That's really 99% of it.",
+        "speaker": null,
+        "label": "🎙 Spoken 20:12"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1211.8,
+          "quote": "That's really 99% of it.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F004",
+      "entity": "what all mental",
+      "period": "",
+      "display_text": "99%",
+      "value": 99.0,
+      "unit": "%",
+      "value_format": "percent",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1213.1,
+        "timecode": "20:13",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "99% of what you do is all mental, because the physical is more of an expression of what you're thinking.",
+        "speaker": null,
+        "label": "🎙 Spoken 20:13"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1213.1,
+          "quote": "99% of what you do is all mental, because the physical is more of an expression of what you're thinking.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F005",
+      "entity": "",
+      "period": "",
+      "display_text": "30 min",
+      "value": 30.0,
+      "unit": "min",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1407.0,
+        "timecode": "23:27",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "See, if I do this long enough, 15, 20, 30 minutes, eventually, I'm gonna come up with some really cool stuff, you know?",
+        "speaker": null,
+        "label": "🎙 Spoken 23:27"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1407.0,
+          "quote": "See, if I do this long enough, 15, 20, 30 minutes, eventually, I'm gonna come up with some really cool stuff, you know?",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F006",
+      "entity": "",
+      "period": "",
+      "display_text": "2 minutes",
+      "value": 2.0,
+      "unit": "minutes",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 1648.4,
+        "timecode": "27:28",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "or two minutes, it's hard.",
+        "speaker": null,
+        "label": "🎙 Spoken 27:28"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 1648.4,
+          "quote": "or two minutes, it's hard.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F007",
+      "entity": "",
+      "period": "",
+      "display_text": "31 years",
+      "value": 31.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 2578.1,
+        "timecode": "42:58",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I gotta tell you, you know, I've been in the music business for 30, 31 years, and I like it.",
+        "speaker": null,
+        "label": "🎙 Spoken 42:58"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 2578.1,
+          "quote": "I gotta tell you, you know, I've been in the music business for 30, 31 years, and I like it.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F008",
+      "entity": "I listened music least",
+      "period": "",
+      "display_text": "9 years",
+      "value": 9.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 2878.2,
+        "timecode": "47:58",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "I'm your big fan, and I listened to your music for at least nine years since when I started to play guitar also.",
+        "speaker": null,
+        "label": "🎙 Spoken 47:58"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 2878.2,
+          "quote": "I'm your big fan, and I listened to your music for at least nine years since when I started to play guitar also.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F009",
+      "entity": "I've playing seven",
+      "period": "",
+      "display_text": "8 years",
+      "value": 8.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "higher_better",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 2896.4,
+        "timecode": "48:16",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "But, you know, I've been playing for seven or eight years, but I didn't see any progress that I expected to see, such as my speed on tabs and accuracy of playing.",
+        "speaker": null,
+        "label": "🎙 Spoken 48:16"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 2896.4,
+          "quote": "But, you know, I've been playing for seven or eight years, but I didn't see any progress that I expected to see, such as my speed on tabs and accuracy of playing.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F010",
+      "entity": "ago",
+      "period": "",
+      "display_text": "30 years",
+      "value": 30.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 3159.1,
+        "timecode": "52:39",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "This was 30 years ago.",
+        "speaker": null,
+        "label": "🎙 Spoken 52:39"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 3159.1,
+          "quote": "This was 30 years ago.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    },
+    {
+      "fact_id": "F011",
+      "entity": "ago",
+      "period": "",
+      "display_text": "31 years",
+      "value": 31.0,
+      "unit": "years",
+      "value_format": "number",
+      "polarity_dir": "neutral",
+      "basis": null,
+      "accounting_basis": null,
+      "primary_value_source": "spoken",
+      "primary_jump_source": "spoken",
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 3160.6,
+        "timecode": "52:41",
+        "shot_id": null,
+        "frame_kind": "spoken",
+        "bbox": null,
+        "thumb": null,
+        "quote": "And 31 years ago.",
+        "speaker": null,
+        "label": "🎙 Spoken 52:41"
+      },
+      "secondary_jump": null,
+      "anchors": {
+        "visual": null,
+        "spoken": {
+          "t_s": 3160.6,
+          "quote": "And 31 years ago.",
+          "speaker": null
+        }
+      },
+      "conflict": {
+        "flag": false,
+        "visual_value": null,
+        "spoken_value": null,
+        "visual_text": null,
+        "spoken_text": null
+      },
+      "conflict_badge": null
+    }
+  ],
+  "seconds": 66.6,
+  "charts": [
+    {
+      "chart_id": "chart_01",
+      "title": "Editing Rhythm — Cuts per Minute by Segment",
+      "subtitle": "Deterministic shot-cut cadence across 31 detected shots (avg 0.7 cuts/min)",
+      "takeaway": "'Section 2 (04:13–08:25)' has the briskest visual pacing at 0.7 cuts/min.",
+      "chart_kind": "video_telemetry",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "04:13",
+      "timestamp_s": 252.7,
+      "primary_jump": {
+        "source": "visual",
+        "t_s": 252.7,
+        "timecode": "04:13",
+        "shot_id": null,
+        "frame_kind": "chapter",
+        "thumb": null,
+        "quote": "Section 2 (04:13–08:25)",
+        "label": "▶ 04:13"
+      },
+      "source_quote": "31 shots across 10 segments",
+      "svg_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01.svg?v=1796764508505",
+      "png_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01_2x.png?v=1796764508505",
+      "csv_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01.csv?v=1796764508505",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" font-family=\"JetBrains Mono\" xmlns=\"http://www.w3.org/2000/svg\"><defs><style><![CDATA[\n:root{--vb-bg:#fef7e8;--vb-bg2:#faeccc;--vb-paper:#f7edd8;--vb-dark:#1d2438;--vb-ink:#1b2030;--vb-muted:#4b5163;--vb-cream:#fffcf5;--vb-accent:#d94e0f;--vb-accent-text:#b03600;--vb-wood:#5a3424;--vb-gold:#c9a23a;--vb-blue:#174ea6;--vb-teal:#007a8c;--vb-plum:#882255;--vb-grid:#e8ddc6;--vb-font-display:'Bricolage Grotesque',sans-serif;--vb-font-body:'Plus Jakarta Sans',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:14px;--vb-shadow:4px 5px 0 rgba(27,32,48,.9)}\n.slide{background:linear-gradient(160deg,var(--vb-bg),var(--vb-bg2));color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;letter-spacing:-.02em;line-height:.95;color:var(--vb-ink)}\n.vb-card{background:var(--vb-paper);border:3px solid var(--vb-ink);border-radius:var(--vb-radius);box-shadow:var(--vb-shadow)}\n.vb-dark{background:var(--vb-dark);color:var(--vb-cream);border:3px solid var(--vb-ink);border-radius:var(--vb-radius);box-shadow:var(--vb-shadow)}\n.vb-pill{display:inline-block;font-family:var(--vb-font-mono);font-weight:700;border:3px solid var(--vb-ink);border-radius:999px;padding:8px 22px;background:var(--vb-accent);color:var(--vb-cream);box-shadow:3px 4px 0 var(--vb-ink)}\n.vb-mono{font-family:var(--vb-font-mono)}\n.vb-kicker{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent-text);letter-spacing:.12em;text-transform:uppercase}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;box-sizing:border-box;position:relative;box-shadow:4px 5px 0 rgba(27,32,48,.9);border-radius:14px;font-family:'Plus Jakarta Sans',sans-serif}.vb-chart svg{display:block}.vb-chart [data-t]{cursor:pointer}\n]]></style></defs><rect x=\"1.5\" y=\"1.5\" width=\"757\" height=\"417\" rx=\"14\" fill=\"#fef7e8\" stroke=\"#1b2030\" stroke-width=\"3\"/><text x=\"28\" y=\"30\" font-size=\"13\" font-weight=\"700\" fill=\"#b03600\" letter-spacing=\"1.6\">VIDEO TELEMETRY · SHOT-CUT CADENCE</text><text x=\"28\" y=\"58\" font-size=\"26\" font-weight=\"800\" fill=\"#1b2030\" font-family=\"Bricolage Grotesque\">Editing Rhythm — Cuts per Minute by Segment</text><text x=\"28\" y=\"77\" font-size=\"12\" fill=\"#4b5163\" font-family=\"Plus Jakarta Sans\">Deterministic shot-cut cadence across 31 detected shots (avg 0.7 cuts/min)</text><g stroke=\"#e8ddc6\" stroke-width=\"2\"><line x1=\"36\" y1=\"225\" x2=\"724\" y2=\"225\"/></g><text x=\"724\" y=\"219\" font-size=\"10\" fill=\"#4b5163\" text-anchor=\"end\">0.5</text><line x1=\"36\" y1=\"350\" x2=\"724\" y2=\"350\" stroke=\"#1b2030\" stroke-width=\"3\"/><rect x=\"396\" y=\"108\" width=\"320\" height=\"34\" rx=\"10\" fill=\"#1d2438\" stroke=\"#1b2030\" stroke-width=\"3\"/><text x=\"410\" y=\"131\" font-size=\"18\" font-weight=\"800\" fill=\"#fffcf5\">0.7/m</text><text x=\"480\" y=\"130\" font-size=\"12\" font-weight=\"700\" fill=\"#fffcf5\">Section 2 (04:13–08:25)</text><g stroke=\"#1b2030\" stroke-width=\"3\"><rect data-t=\"0.0\" data-fact-id=\"TEL_CUT_01\" x=\"54.5\" y=\"225\" width=\"46\" height=\"125\" rx=\"6\" fill=\"#5a3424\"/><rect data-t=\"252.7\" data-fact-id=\"TEL_CUT_02\" x=\"121.5\" y=\"175\" width=\"46\" height=\"175\" rx=\"6\" fill=\"#d94e0f\"/><rect data-t=\"505.4\" data-fact-id=\"TEL_CUT_03\" x=\"188.5\" y=\"175\" width=\"46\" height=\"175\" rx=\"6\" fill=\"#174ea6\"/><rect data-t=\"758.2\" data-fact-id=\"TEL_CUT_04\" x=\"255.5\" y=\"225\" width=\"46\" height=\"125\" rx=\"6\" fill=\"#5a3424\"/><rect data-t=\"1010.9\" data-fact-id=\"TEL_CUT_05\" x=\"322.5\" y=\"225\" width=\"46\" height=\"125\" rx=\"6\" fill=\"#5a3424\"/><rect data-t=\"1263.6\" data-fact-id=\"TEL_CUT_06\" x=\"389.5\" y=\"225\" width=\"46\" height=\"125\" rx=\"6\" fill=\"#5a3424\"/><rect data-t=\"1516.3\" data-fact-id=\"TEL_CUT_07\" x=\"456.5\" y=\"175\" width=\"46\" height=\"175\" rx=\"6\" fill=\"#174ea6\"/><rect data-t=\"1769.1\" data-fact-id=\"TEL_CUT_08\" x=\"523.5\" y=\"175\" width=\"46\" height=\"175\" rx=\"6\" fill=\"#174ea6\"/><rect data-t=\"2021.8\" data-fact-id=\"TEL_CUT_09\" x=\"590.5\" y=\"225\" width=\"46\" height=\"125\" rx=\"6\" fill=\"#5a3424\"/><rect data-t=\"2274.5\" data-fact-id=\"TEL_CUT_10\" x=\"657.5\" y=\"225\" width=\"46\" height=\"125\" rx=\"6\" fill=\"#5a3424\"/></g><g font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" text-anchor=\"middle\"><text x=\"77.5\" y=\"217\">0.5</text><text x=\"144.5\" y=\"167\" fill=\"#b03600\">0.7</text><text x=\"211.5\" y=\"167\">0.7</text><text x=\"278.5\" y=\"217\">0.5</text><text x=\"345.5\" y=\"217\">0.5</text><text x=\"412.5\" y=\"217\">0.5</text><text x=\"479.5\" y=\"167\">0.7</text><text x=\"546.5\" y=\"167\">0.7</text><text x=\"613.5\" y=\"217\">0.5</text><text x=\"680.5\" y=\"217\">0.5</text></g><g font-size=\"11\" font-weight=\"700\" fill=\"#1b2030\" text-anchor=\"middle\"><text x=\"77.5\" y=\"370\">S1</text><text x=\"144.5\" y=\"370\" fill=\"#b03600\">S2</text><text x=\"211.5\" y=\"370\">S3</text><text x=\"278.5\" y=\"370\">S4</text><text x=\"345.5\" y=\"370\">S5</text><text x=\"412.5\" y=\"370\">S6</text><text x=\"479.5\" y=\"370\">S7</text><text x=\"546.5\" y=\"370\">S8</text><text x=\"613.5\" y=\"370\">S9</text><text x=\"680.5\" y=\"370\">S10</text></g><g font-size=\"10\" fill=\"#4b5163\" text-anchor=\"middle\"><text x=\"77.5\" y=\"386\">00:00</text><text x=\"144.5\" y=\"386\">04:13</text><text x=\"211.5\" y=\"386\">08:25</text><text x=\"278.5\" y=\"386\">12:38</text><text x=\"345.5\" y=\"386\">16:51</text><text x=\"412.5\" y=\"386\">21:04</text><text x=\"479.5\" y=\"386\">25:16</text><text x=\"546.5\" y=\"386\">29:29</text><text x=\"613.5\" y=\"386\">33:42</text><text x=\"680.5\" y=\"386\">37:54</text></g><text x=\"28\" y=\"407\" font-size=\"10\" fill=\"#4b5163\">cuts/min · 2 shots = 0.5, 3 shots = 0.7 per section</text></svg>",
+      "data_rows": [
+        {
+          "label": "Section 1 (00:00–04:13)",
+          "fact_id": "TEL_CUT_01",
+          "fact_ids": [
+            "TEL_CUT_01"
+          ],
+          "formula": "",
+          "value": 0.5,
+          "unit": "cuts/min",
+          "display_text": "0.5 cuts/min (2 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 0.0,
+            "timecode": "00:00",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 1 (00:00–04:13)",
+            "label": "▶ 00:00"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 0.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "00:00",
+          "t_s": 0.0
+        },
+        {
+          "label": "Section 2 (04:13–08:25)",
+          "fact_id": "TEL_CUT_02",
+          "fact_ids": [
+            "TEL_CUT_02"
+          ],
+          "formula": "",
+          "value": 0.7,
+          "unit": "cuts/min",
+          "display_text": "0.7 cuts/min (3 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 252.7,
+            "timecode": "04:13",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 2 (04:13–08:25)",
+            "label": "▶ 04:13"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 252.7,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "04:13",
+          "t_s": 252.7
+        },
+        {
+          "label": "Section 3 (08:25–12:38)",
+          "fact_id": "TEL_CUT_03",
+          "fact_ids": [
+            "TEL_CUT_03"
+          ],
+          "formula": "",
+          "value": 0.7,
+          "unit": "cuts/min",
+          "display_text": "0.7 cuts/min (3 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 505.4,
+            "timecode": "08:25",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 3 (08:25–12:38)",
+            "label": "▶ 08:25"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 505.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "08:25",
+          "t_s": 505.4
+        },
+        {
+          "label": "Section 4 (12:38–16:51)",
+          "fact_id": "TEL_CUT_04",
+          "fact_ids": [
+            "TEL_CUT_04"
+          ],
+          "formula": "",
+          "value": 0.5,
+          "unit": "cuts/min",
+          "display_text": "0.5 cuts/min (2 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 758.2,
+            "timecode": "12:38",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 4 (12:38–16:51)",
+            "label": "▶ 12:38"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 758.2,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "12:38",
+          "t_s": 758.2
+        },
+        {
+          "label": "Section 5 (16:51–21:04)",
+          "fact_id": "TEL_CUT_05",
+          "fact_ids": [
+            "TEL_CUT_05"
+          ],
+          "formula": "",
+          "value": 0.5,
+          "unit": "cuts/min",
+          "display_text": "0.5 cuts/min (2 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1010.9,
+            "timecode": "16:51",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 5 (16:51–21:04)",
+            "label": "▶ 16:51"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1010.9,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "16:51",
+          "t_s": 1010.9
+        },
+        {
+          "label": "Section 6 (21:04–25:16)",
+          "fact_id": "TEL_CUT_06",
+          "fact_ids": [
+            "TEL_CUT_06"
+          ],
+          "formula": "",
+          "value": 0.5,
+          "unit": "cuts/min",
+          "display_text": "0.5 cuts/min (2 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1263.6,
+            "timecode": "21:04",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 6 (21:04–25:16)",
+            "label": "▶ 21:04"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1263.6,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "21:04",
+          "t_s": 1263.6
+        },
+        {
+          "label": "Section 7 (25:16–29:29)",
+          "fact_id": "TEL_CUT_07",
+          "fact_ids": [
+            "TEL_CUT_07"
+          ],
+          "formula": "",
+          "value": 0.7,
+          "unit": "cuts/min",
+          "display_text": "0.7 cuts/min (3 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1516.3,
+            "timecode": "25:16",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 7 (25:16–29:29)",
+            "label": "▶ 25:16"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1516.3,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "25:16",
+          "t_s": 1516.3
+        },
+        {
+          "label": "Section 8 (29:29–33:42)",
+          "fact_id": "TEL_CUT_08",
+          "fact_ids": [
+            "TEL_CUT_08"
+          ],
+          "formula": "",
+          "value": 0.7,
+          "unit": "cuts/min",
+          "display_text": "0.7 cuts/min (3 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 1769.1,
+            "timecode": "29:29",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 8 (29:29–33:42)",
+            "label": "▶ 29:29"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1769.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "29:29",
+          "t_s": 1769.1
+        },
+        {
+          "label": "Section 9 (33:42–37:54)",
+          "fact_id": "TEL_CUT_09",
+          "fact_ids": [
+            "TEL_CUT_09"
+          ],
+          "formula": "",
+          "value": 0.5,
+          "unit": "cuts/min",
+          "display_text": "0.5 cuts/min (2 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2021.8,
+            "timecode": "33:42",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 9 (33:42–37:54)",
+            "label": "▶ 33:42"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2021.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "33:42",
+          "t_s": 2021.8
+        },
+        {
+          "label": "Section 10 (37:54–42:07)",
+          "fact_id": "TEL_CUT_10",
+          "fact_ids": [
+            "TEL_CUT_10"
+          ],
+          "formula": "",
+          "value": 0.5,
+          "unit": "cuts/min",
+          "display_text": "0.5 cuts/min (2 shots)",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "visual",
+          "primary_jump": {
+            "source": "visual",
+            "t_s": 2274.5,
+            "timecode": "37:54",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 10 (37:54–42:07)",
+            "label": "▶ 37:54"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2274.5,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "37:54",
+          "t_s": 2274.5
+        }
+      ],
+      "table_card": null,
+      "story_step": 1,
+      "act_label": "01 · EDITING RHYTHM",
+      "key_stat": "0.7/m",
+      "key_stat_label": "peak in Section 2 (04:13–08:",
+      "narrative_bridge": "Comparing visual cut cadence against spoken & audio intensity.",
+      "highlight_label": "Section 2 (04:13–08:25)",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_01.html?v=1796764508505"
+    },
+    {
+      "chart_id": "chart_02",
+      "title": "Audio Energy & Spoken Pacing Curve",
+      "subtitle": "Transcript words-per-minute & audio-peak dynamics across the video timeline",
+      "takeaway": "Peak intensity occurs in 'Section 1 (00:00–04:13)' (188 wpm · -0.85σ).",
+      "chart_kind": "video_telemetry",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "00:00",
+      "timestamp_s": 0.0,
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 0.0,
+        "timecode": "00:00",
+        "shot_id": null,
+        "frame_kind": "chapter",
+        "thumb": null,
+        "quote": "Section 1 (00:00–04:13)",
+        "label": "▶ 00:00"
+      },
+      "source_quote": "629 transcript segments · 678 audio peaks",
+      "svg_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02.svg?v=1796764508505",
+      "png_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02_2x.png?v=1796764508505",
+      "csv_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02.csv?v=1796764508505",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" font-family=\"JetBrains Mono\" xmlns=\"http://www.w3.org/2000/svg\"><defs><style><![CDATA[\n:root{--vb-bg:#fef7e8;--vb-bg2:#faeccc;--vb-paper:#f7edd8;--vb-dark:#1d2438;--vb-ink:#1b2030;--vb-muted:#4b5163;--vb-cream:#fffcf5;--vb-accent:#d94e0f;--vb-accent-text:#b03600;--vb-wood:#5a3424;--vb-gold:#c9a23a;--vb-blue:#174ea6;--vb-teal:#007a8c;--vb-plum:#882255;--vb-grid:#e8ddc6;--vb-font-display:'Bricolage Grotesque',sans-serif;--vb-font-body:'Plus Jakarta Sans',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:14px;--vb-shadow:4px 5px 0 rgba(27,32,48,.9)}\n.slide{background:linear-gradient(160deg,var(--vb-bg),var(--vb-bg2));color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;letter-spacing:-.02em;line-height:.95;color:var(--vb-ink)}\n.vb-card{background:var(--vb-paper);border:3px solid var(--vb-ink);border-radius:var(--vb-radius);box-shadow:var(--vb-shadow)}\n.vb-dark{background:var(--vb-dark);color:var(--vb-cream);border:3px solid var(--vb-ink);border-radius:var(--vb-radius);box-shadow:var(--vb-shadow)}\n.vb-pill{display:inline-block;font-family:var(--vb-font-mono);font-weight:700;border:3px solid var(--vb-ink);border-radius:999px;padding:8px 22px;background:var(--vb-accent);color:var(--vb-cream);box-shadow:3px 4px 0 var(--vb-ink)}\n.vb-mono{font-family:var(--vb-font-mono)}\n.vb-kicker{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent-text);letter-spacing:.12em;text-transform:uppercase}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;background:#fef7e8;border:3px solid #1b2030;border-radius:14px;box-shadow:4px 5px 0 #1b2030;font-family:'Plus Jakarta Sans',sans-serif;box-sizing:border-box;position:relative;overflow:hidden}\n.vb-chart .vb-k{position:absolute;left:30px;top:10px;font-size:12px;font-family:'JetBrains Mono';color:#b03600;font-weight:700;letter-spacing:.12em}\n.vb-chart .vb-h{position:absolute;left:30px;top:28px;margin:0;font-family:'Bricolage Grotesque';font-weight:800;font-size:28px;line-height:1;color:#1b2030;letter-spacing:-.02em}\n.vb-chart .vb-sub{position:absolute;left:30px;top:62px;font-size:12px;color:#4b5163}\n.vb-chart svg{position:absolute;left:-3px;top:-3px}\n.vb-chart [data-t]{cursor:pointer}\n]]></style></defs><line x1=\"30\" y1=\"340\" x2=\"732\" y2=\"340\" stroke=\"#1b2030\" stroke-width=\"3\"/><g stroke-width=\"3\" stroke=\"#1b2030\"><g data-t=\"0.0\" data-fact-id=\"TEL_AUD_01\"><rect x=\"50.5\" y=\"152\" width=\"48\" height=\"188\" rx=\"6\" fill=\"#d94e0f\"/><text x=\"74.5\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#b03600\" stroke=\"none\" text-anchor=\"middle\">188</text></g><g data-t=\"252.7\" data-fact-id=\"TEL_AUD_02\"><rect x=\"119.5\" y=\"152\" width=\"48\" height=\"188\" rx=\"6\" fill=\"#174ea6\"/><text x=\"143.5\" y=\"140\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">188</text></g><g data-t=\"505.4\" data-fact-id=\"TEL_AUD_03\"><rect x=\"188.5\" y=\"194\" width=\"48\" height=\"146\" rx=\"6\" fill=\"#007a8c\"/><text x=\"212.5\" y=\"182\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">146</text></g><g data-t=\"758.2\" data-fact-id=\"TEL_AUD_04\"><rect x=\"257.5\" y=\"214\" width=\"48\" height=\"126\" rx=\"6\" fill=\"#882255\"/><text x=\"281.5\" y=\"202\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">126</text></g><g data-t=\"1010.9\" data-fact-id=\"TEL_AUD_05\"><rect x=\"326.5\" y=\"160\" width=\"48\" height=\"180\" rx=\"6\" fill=\"#174ea6\"/><text x=\"350.5\" y=\"148\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">180</text></g><g data-t=\"1263.6\" data-fact-id=\"TEL_AUD_06\"><rect x=\"395.5\" y=\"217\" width=\"48\" height=\"123\" rx=\"6\" fill=\"#882255\"/><text x=\"419.5\" y=\"205\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">123</text></g><g data-t=\"1516.3\" data-fact-id=\"TEL_AUD_07\"><rect x=\"464.5\" y=\"186\" width=\"48\" height=\"154\" rx=\"6\" fill=\"#007a8c\"/><text x=\"488.5\" y=\"174\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">154</text></g><g data-t=\"1769.1\" data-fact-id=\"TEL_AUD_08\"><rect x=\"533.5\" y=\"197\" width=\"48\" height=\"143\" rx=\"6\" fill=\"#174ea6\"/><text x=\"557.5\" y=\"185\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">143</text></g><g data-t=\"2021.8\" data-fact-id=\"TEL_AUD_09\"><rect x=\"602.5\" y=\"248\" width=\"48\" height=\"92\" rx=\"6\" fill=\"#882255\"/><text x=\"626.5\" y=\"236\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">92</text></g><g data-t=\"2274.5\" data-fact-id=\"TEL_AUD_10\"><rect x=\"671.5\" y=\"216\" width=\"48\" height=\"124\" rx=\"6\" fill=\"#007a8c\"/><text x=\"695.5\" y=\"204\" font-size=\"16\" font-weight=\"700\" fill=\"#1b2030\" stroke=\"none\" text-anchor=\"middle\">124</text></g></g><g font-size=\"12\" fill=\"#4b5163\" text-anchor=\"middle\"><text x=\"74.5\" y=\"359\">00:00</text><text x=\"143.5\" y=\"359\">04:13</text><text x=\"212.5\" y=\"359\">08:25</text><text x=\"281.5\" y=\"359\">12:38</text><text x=\"350.5\" y=\"359\">16:51</text><text x=\"419.5\" y=\"359\">21:04</text><text x=\"488.5\" y=\"359\">25:16</text><text x=\"557.5\" y=\"359\">29:29</text><text x=\"626.5\" y=\"359\">33:42</text><text x=\"695.5\" y=\"359\">37:54</text></g><g font-size=\"12\" font-weight=\"700\" fill=\"#1b2030\" text-anchor=\"middle\"><text x=\"74.5\" y=\"377\">S1</text><text x=\"143.5\" y=\"377\">S2</text><text x=\"212.5\" y=\"377\">S3</text><text x=\"281.5\" y=\"377\">S4</text><text x=\"350.5\" y=\"377\">S5</text><text x=\"419.5\" y=\"377\">S6</text><text x=\"488.5\" y=\"377\">S7</text><text x=\"557.5\" y=\"377\">S8</text><text x=\"626.5\" y=\"377\">S9</text><text x=\"695.5\" y=\"377\">S10</text></g><text x=\"30\" y=\"404\" font-size=\"12\" fill=\"#4b5163\">Words per minute by section · bar labels in wpm</text><g><rect x=\"436\" y=\"112\" width=\"288\" height=\"62\" rx=\"14\" fill=\"#1d2438\" stroke=\"#1b2030\" stroke-width=\"3\"/><text x=\"454\" y=\"136\" font-size=\"12\" font-weight=\"700\" fill=\"#c9a23a\">HERO · Section 1 (00:00–04:13)</text><text x=\"454\" y=\"162\" font-size=\"22\" font-weight=\"700\" fill=\"#fffcf5\" font-family=\"Bricolage Grotesque\">188 wpm · -0.85σ</text></g></svg>",
+      "data_rows": [
+        {
+          "label": "Section 1 (00:00–04:13)",
+          "fact_id": "TEL_AUD_01",
+          "fact_ids": [
+            "TEL_AUD_01"
+          ],
+          "formula": "",
+          "value": 188.0,
+          "unit": "wpm",
+          "display_text": "188 wpm · -0.85σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 0.0,
+            "timecode": "00:00",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 1 (00:00–04:13)",
+            "label": "▶ 00:00"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 0.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "00:00",
+          "t_s": 0.0
+        },
+        {
+          "label": "Section 2 (04:13–08:25)",
+          "fact_id": "TEL_AUD_02",
+          "fact_ids": [
+            "TEL_AUD_02"
+          ],
+          "formula": "",
+          "value": 188.0,
+          "unit": "wpm",
+          "display_text": "188 wpm · 2.11σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 252.7,
+            "timecode": "04:13",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 2 (04:13–08:25)",
+            "label": "▶ 04:13"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 252.7,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "04:13",
+          "t_s": 252.7
+        },
+        {
+          "label": "Section 3 (08:25–12:38)",
+          "fact_id": "TEL_AUD_03",
+          "fact_ids": [
+            "TEL_AUD_03"
+          ],
+          "formula": "",
+          "value": 146.0,
+          "unit": "wpm",
+          "display_text": "146 wpm · 2.25σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 505.4,
+            "timecode": "08:25",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 3 (08:25–12:38)",
+            "label": "▶ 08:25"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 505.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "08:25",
+          "t_s": 505.4
+        },
+        {
+          "label": "Section 4 (12:38–16:51)",
+          "fact_id": "TEL_AUD_04",
+          "fact_ids": [
+            "TEL_AUD_04"
+          ],
+          "formula": "",
+          "value": 126.0,
+          "unit": "wpm",
+          "display_text": "126 wpm · 1.47σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 758.2,
+            "timecode": "12:38",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 4 (12:38–16:51)",
+            "label": "▶ 12:38"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 758.2,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "12:38",
+          "t_s": 758.2
+        },
+        {
+          "label": "Section 5 (16:51–21:04)",
+          "fact_id": "TEL_AUD_05",
+          "fact_ids": [
+            "TEL_AUD_05"
+          ],
+          "formula": "",
+          "value": 180.0,
+          "unit": "wpm",
+          "display_text": "180 wpm · -1.31σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1010.9,
+            "timecode": "16:51",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 5 (16:51–21:04)",
+            "label": "▶ 16:51"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1010.9,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "16:51",
+          "t_s": 1010.9
+        },
+        {
+          "label": "Section 6 (21:04–25:16)",
+          "fact_id": "TEL_AUD_06",
+          "fact_ids": [
+            "TEL_AUD_06"
+          ],
+          "formula": "",
+          "value": 123.0,
+          "unit": "wpm",
+          "display_text": "123 wpm · 1.09σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1263.6,
+            "timecode": "21:04",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 6 (21:04–25:16)",
+            "label": "▶ 21:04"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1263.6,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "21:04",
+          "t_s": 1263.6
+        },
+        {
+          "label": "Section 7 (25:16–29:29)",
+          "fact_id": "TEL_AUD_07",
+          "fact_ids": [
+            "TEL_AUD_07"
+          ],
+          "formula": "",
+          "value": 154.0,
+          "unit": "wpm",
+          "display_text": "154 wpm · 0.93σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1516.3,
+            "timecode": "25:16",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 7 (25:16–29:29)",
+            "label": "▶ 25:16"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1516.3,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "25:16",
+          "t_s": 1516.3
+        },
+        {
+          "label": "Section 8 (29:29–33:42)",
+          "fact_id": "TEL_AUD_08",
+          "fact_ids": [
+            "TEL_AUD_08"
+          ],
+          "formula": "",
+          "value": 143.0,
+          "unit": "wpm",
+          "display_text": "143 wpm · 0.66σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1769.1,
+            "timecode": "29:29",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 8 (29:29–33:42)",
+            "label": "▶ 29:29"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1769.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "29:29",
+          "t_s": 1769.1
+        },
+        {
+          "label": "Section 9 (33:42–37:54)",
+          "fact_id": "TEL_AUD_09",
+          "fact_ids": [
+            "TEL_AUD_09"
+          ],
+          "formula": "",
+          "value": 92.0,
+          "unit": "wpm",
+          "display_text": "92 wpm · 0.79σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 2021.8,
+            "timecode": "33:42",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 9 (33:42–37:54)",
+            "label": "▶ 33:42"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2021.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "33:42",
+          "t_s": 2021.8
+        },
+        {
+          "label": "Section 10 (37:54–42:07)",
+          "fact_id": "TEL_AUD_10",
+          "fact_ids": [
+            "TEL_AUD_10"
+          ],
+          "formula": "",
+          "value": 124.0,
+          "unit": "wpm",
+          "display_text": "124 wpm · 0.07σ",
+          "value_format": "number",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 2274.5,
+            "timecode": "37:54",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 10 (37:54–42:07)",
+            "label": "▶ 37:54"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2274.5,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "37:54",
+          "t_s": 2274.5
+        }
+      ],
+      "table_card": null,
+      "story_step": 2,
+      "act_label": "02 · AUDIO & PACING",
+      "key_stat": "188 wpm",
+      "key_stat_label": "peak in Section 1 (00:00–04:",
+      "narrative_bridge": "Examining overall act & runtime allocation.",
+      "highlight_label": "Section 1 (00:00–04:13)",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_02.html?v=1796764508505"
+    },
+    {
+      "chart_id": "chart_03",
+      "title": "Act & Chapter Structure Breakdown",
+      "subtitle": "Proportional runtime share across narrative segments (click to seek)",
+      "takeaway": "'Section 1 (00:00–04:13)' spans 7.1% of the runtime.",
+      "chart_kind": "video_telemetry",
+      "render_kind": "html_svg",
+      "transparent_vl": false,
+      "timestamp": "00:00",
+      "timestamp_s": 0.0,
+      "primary_jump": {
+        "source": "spoken",
+        "t_s": 0.0,
+        "timecode": "00:00",
+        "shot_id": null,
+        "frame_kind": "chapter",
+        "thumb": null,
+        "quote": "Section 1 (00:00–04:13)",
+        "label": "▶ 00:00"
+      },
+      "source_quote": "12 structural segments",
+      "svg_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_03.svg?v=1796764508505",
+      "png_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_03_2x.png?v=1796764508505",
+      "csv_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_03.csv?v=1796764508505",
+      "svg_inline": "<svg viewBox=\"0 0 760 420\" width=\"760\" height=\"420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"JetBrains Mono\"><defs><style><![CDATA[\n:root{--vb-bg:#fef7e8;--vb-bg2:#faeccc;--vb-paper:#f7edd8;--vb-dark:#1d2438;--vb-ink:#1b2030;--vb-muted:#4b5163;--vb-cream:#fffcf5;--vb-accent:#d94e0f;--vb-accent-text:#b03600;--vb-wood:#5a3424;--vb-gold:#c9a23a;--vb-blue:#174ea6;--vb-teal:#007a8c;--vb-plum:#882255;--vb-grid:#e8ddc6;--vb-font-display:'Bricolage Grotesque',sans-serif;--vb-font-body:'Plus Jakarta Sans',sans-serif;--vb-font-mono:'JetBrains Mono',monospace;--vb-radius:14px;--vb-shadow:4px 5px 0 rgba(27,32,48,.9)}\n.slide{background:linear-gradient(160deg,var(--vb-bg),var(--vb-bg2));color:var(--vb-ink);font-family:var(--vb-font-body)}\n.vb-display{font-family:var(--vb-font-display);font-weight:800;letter-spacing:-.02em;line-height:.95;color:var(--vb-ink)}\n.vb-card{background:var(--vb-paper);border:3px solid var(--vb-ink);border-radius:var(--vb-radius);box-shadow:var(--vb-shadow)}\n.vb-dark{background:var(--vb-dark);color:var(--vb-cream);border:3px solid var(--vb-ink);border-radius:var(--vb-radius);box-shadow:var(--vb-shadow)}\n.vb-pill{display:inline-block;font-family:var(--vb-font-mono);font-weight:700;border:3px solid var(--vb-ink);border-radius:999px;padding:8px 22px;background:var(--vb-accent);color:var(--vb-cream);box-shadow:3px 4px 0 var(--vb-ink)}\n.vb-mono{font-family:var(--vb-font-mono)}\n.vb-kicker{font-family:var(--vb-font-mono);font-weight:700;color:var(--vb-accent-text);letter-spacing:.12em;text-transform:uppercase}\n[data-t]{cursor:pointer}\n.vb-chart{width:760px;height:420px;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}.vb-chart svg{display:block}.vb-chart [data-t]{cursor:pointer}\n]]></style></defs><rect x=\"2\" y=\"2\" width=\"752\" height=\"412\" rx=\"14\" fill=\"#fef7e8\" stroke=\"#1b2030\" stroke-width=\"3\"/><text x=\"30\" y=\"34\" font-size=\"13\" font-weight=\"700\" letter-spacing=\"1.5\" fill=\"#b03600\">VIDEO TELEMETRY · 50:33 RUNTIME</text><text x=\"30\" y=\"64\" font-size=\"29\" font-weight=\"800\" fill=\"#1b2030\" font-family=\"Bricolage Grotesque\">Act &amp; Chapter Structure Breakdown</text><text x=\"30\" y=\"82\" font-size=\"12\" fill=\"#4b5163\" font-family=\"Plus Jakarta Sans\">Proportional runtime share across narrative segments (click to seek)</text><g stroke=\"#1b2030\" stroke-width=\"3\"><g data-t=\"0.0\" data-fact-id=\"TEL_ACT_01\"><rect x=\"30\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#d94e0f\"/><text x=\"58\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"58\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"252.7\" data-fact-id=\"TEL_ACT_02\"><rect x=\"88.3\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"116.3\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"116.3\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"505.4\" data-fact-id=\"TEL_ACT_03\"><rect x=\"146.7\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"174.7\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"174.7\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"758.2\" data-fact-id=\"TEL_ACT_04\"><rect x=\"205\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"233\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"233\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"1010.9\" data-fact-id=\"TEL_ACT_05\"><rect x=\"263.3\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"291.3\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"291.3\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"1263.6\" data-fact-id=\"TEL_ACT_06\"><rect x=\"321.7\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"349.7\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"349.7\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"1516.3\" data-fact-id=\"TEL_ACT_07\"><rect x=\"380\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"408\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"408\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"1769.1\" data-fact-id=\"TEL_ACT_08\"><rect x=\"438.3\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"466.3\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"466.3\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"2021.8\" data-fact-id=\"TEL_ACT_09\"><rect x=\"496.7\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"524.7\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"524.7\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"2274.5\" data-fact-id=\"TEL_ACT_10\"><rect x=\"555\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"583\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"583\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"2527.2\" data-fact-id=\"TEL_ACT_11\"><rect x=\"613.3\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"641.3\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"641.3\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g><g data-t=\"2779.9\" data-fact-id=\"TEL_ACT_12\"><rect x=\"671.7\" y=\"140\" width=\"56\" height=\"130\" rx=\"6\" fill=\"#1d2438\"/><text x=\"699.7\" y=\"196\" font-size=\"14\" font-weight=\"700\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">7.1%</text><text x=\"699.7\" y=\"216\" font-size=\"12\" fill=\"#fffcf5\" text-anchor=\"middle\" stroke=\"none\">4.2m</text></g></g><g font-size=\"11\" font-weight=\"700\" fill=\"#1b2030\" text-anchor=\"middle\"><text x=\"58\" y=\"132\" fill=\"#b03600\">SEC 1</text><text x=\"116.3\" y=\"132\">2</text><text x=\"174.7\" y=\"132\">3</text><text x=\"233\" y=\"132\">4</text><text x=\"291.3\" y=\"132\">5</text><text x=\"349.7\" y=\"132\">6</text><text x=\"408\" y=\"132\">7</text><text x=\"466.3\" y=\"132\">8</text><text x=\"524.7\" y=\"132\">9</text><text x=\"583\" y=\"132\">10</text><text x=\"641.3\" y=\"132\">11</text><text x=\"699.7\" y=\"132\">12</text></g><g font-size=\"11\" fill=\"#4b5163\" text-anchor=\"middle\"><text x=\"58\" y=\"292\">00:00</text><text x=\"116.3\" y=\"292\">04:13</text><text x=\"174.7\" y=\"292\">08:25</text><text x=\"233\" y=\"292\">12:38</text><text x=\"291.3\" y=\"292\">16:51</text><text x=\"349.7\" y=\"292\">21:04</text><text x=\"408\" y=\"292\">25:16</text><text x=\"466.3\" y=\"292\">29:29</text><text x=\"524.7\" y=\"292\">33:42</text><text x=\"583\" y=\"292\">37:54</text><text x=\"641.3\" y=\"292\">42:07</text><text x=\"699.7\" y=\"292\">46:20</text></g><rect x=\"30\" y=\"316\" width=\"700\" height=\"78\" rx=\"14\" fill=\"#1d2438\" stroke=\"#1b2030\" stroke-width=\"3\"/><text x=\"50\" y=\"368\" font-size=\"44\" font-weight=\"800\" fill=\"#fffcf5\" font-family=\"Bricolage Grotesque\">7.1%</text><text x=\"170\" y=\"347\" font-size=\"12\" font-weight=\"700\" fill=\"#c9a23a\" letter-spacing=\"1.2\">HERO · SECTION 1 (00:00–04:13)</text><text x=\"170\" y=\"370\" font-size=\"13\" fill=\"#fffcf5\" font-family=\"Plus Jakarta Sans\">Every section runs 7.1% (4.2m) of the video, an even twelve-part split.</text></svg>",
+      "data_rows": [
+        {
+          "label": "Section 1 (00:00–04:13)",
+          "fact_id": "TEL_ACT_01",
+          "fact_ids": [
+            "TEL_ACT_01"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 0.0,
+            "timecode": "00:00",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 1 (00:00–04:13)",
+            "label": "▶ 00:00"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 0.0,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "00:00",
+          "t_s": 0.0
+        },
+        {
+          "label": "Section 2 (04:13–08:25)",
+          "fact_id": "TEL_ACT_02",
+          "fact_ids": [
+            "TEL_ACT_02"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 252.7,
+            "timecode": "04:13",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 2 (04:13–08:25)",
+            "label": "▶ 04:13"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 252.7,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "04:13",
+          "t_s": 252.7
+        },
+        {
+          "label": "Section 3 (08:25–12:38)",
+          "fact_id": "TEL_ACT_03",
+          "fact_ids": [
+            "TEL_ACT_03"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 505.4,
+            "timecode": "08:25",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 3 (08:25–12:38)",
+            "label": "▶ 08:25"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 505.4,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "08:25",
+          "t_s": 505.4
+        },
+        {
+          "label": "Section 4 (12:38–16:51)",
+          "fact_id": "TEL_ACT_04",
+          "fact_ids": [
+            "TEL_ACT_04"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 758.2,
+            "timecode": "12:38",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 4 (12:38–16:51)",
+            "label": "▶ 12:38"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 758.2,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "12:38",
+          "t_s": 758.2
+        },
+        {
+          "label": "Section 5 (16:51–21:04)",
+          "fact_id": "TEL_ACT_05",
+          "fact_ids": [
+            "TEL_ACT_05"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1010.9,
+            "timecode": "16:51",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 5 (16:51–21:04)",
+            "label": "▶ 16:51"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1010.9,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "16:51",
+          "t_s": 1010.9
+        },
+        {
+          "label": "Section 6 (21:04–25:16)",
+          "fact_id": "TEL_ACT_06",
+          "fact_ids": [
+            "TEL_ACT_06"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1263.6,
+            "timecode": "21:04",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 6 (21:04–25:16)",
+            "label": "▶ 21:04"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1263.6,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "21:04",
+          "t_s": 1263.6
+        },
+        {
+          "label": "Section 7 (25:16–29:29)",
+          "fact_id": "TEL_ACT_07",
+          "fact_ids": [
+            "TEL_ACT_07"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1516.3,
+            "timecode": "25:16",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 7 (25:16–29:29)",
+            "label": "▶ 25:16"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1516.3,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "25:16",
+          "t_s": 1516.3
+        },
+        {
+          "label": "Section 8 (29:29–33:42)",
+          "fact_id": "TEL_ACT_08",
+          "fact_ids": [
+            "TEL_ACT_08"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 1769.1,
+            "timecode": "29:29",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 8 (29:29–33:42)",
+            "label": "▶ 29:29"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 1769.1,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "29:29",
+          "t_s": 1769.1
+        },
+        {
+          "label": "Section 9 (33:42–37:54)",
+          "fact_id": "TEL_ACT_09",
+          "fact_ids": [
+            "TEL_ACT_09"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 2021.8,
+            "timecode": "33:42",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 9 (33:42–37:54)",
+            "label": "▶ 33:42"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2021.8,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "33:42",
+          "t_s": 2021.8
+        },
+        {
+          "label": "Section 10 (37:54–42:07)",
+          "fact_id": "TEL_ACT_10",
+          "fact_ids": [
+            "TEL_ACT_10"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 2274.5,
+            "timecode": "37:54",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 10 (37:54–42:07)",
+            "label": "▶ 37:54"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2274.5,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "37:54",
+          "t_s": 2274.5
+        },
+        {
+          "label": "Section 11 (42:07–46:20)",
+          "fact_id": "TEL_ACT_11",
+          "fact_ids": [
+            "TEL_ACT_11"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 2527.2,
+            "timecode": "42:07",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 11 (42:07–46:20)",
+            "label": "▶ 42:07"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2527.2,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "42:07",
+          "t_s": 2527.2
+        },
+        {
+          "label": "Section 12 (46:20–50:33)",
+          "fact_id": "TEL_ACT_12",
+          "fact_ids": [
+            "TEL_ACT_12"
+          ],
+          "formula": "",
+          "value": 7.1,
+          "unit": "%",
+          "display_text": "7.1% (4.2m)",
+          "value_format": "percent",
+          "polarity_dir": "neutral",
+          "basis": null,
+          "accounting_basis": null,
+          "currency": null,
+          "primary_value_source": "spoken",
+          "primary_jump_source": "spoken",
+          "primary_jump": {
+            "source": "spoken",
+            "t_s": 2779.9,
+            "timecode": "46:20",
+            "shot_id": null,
+            "frame_kind": "chapter",
+            "thumb": null,
+            "quote": "Section 12 (46:20–50:33)",
+            "label": "▶ 46:20"
+          },
+          "secondary_jump": null,
+          "anchors": {
+            "visual": null,
+            "spoken": {
+              "t_s": 2779.9,
+              "quote": "",
+              "speaker": null
+            }
+          },
+          "conflict": {
+            "flag": false,
+            "visual_value": null,
+            "spoken_value": null
+          },
+          "conflict_badge": null,
+          "timestamp": "46:20",
+          "t_s": 2779.9
+        }
+      ],
+      "table_card": null,
+      "story_step": 3,
+      "act_label": "03 · ACT BREAKDOWN",
+      "key_stat": "7.1%",
+      "key_stat_label": "Section 1 (00:00–04:13)",
+      "narrative_bridge": "",
+      "highlight_label": "Section 1 (00:00–04:13)",
+      "polarity_dir": "neutral",
+      "policy_note": null,
+      "conflicts": [],
+      "compile_ok": true,
+      "repaired": false,
+      "fallback_used": false,
+      "editorial_tier": null,
+      "prior_error": null,
+      "html_url": "/runs/4a90c198_steve_vai_guitar_lesson/charts/chart_03.html?v=1796764508505"
+    }
+  ],
+  "honest_notice": "Narrative-driven video — showing verified structural pacing, audio dynamics & act breakdown instead of forced dialog stats",
+  "chart_strategy": "STORY_AND_PACING_TELEMETRY",
+  "video_anatomy": [
+    {
+      "chapter": "Section 1 (00:00–04:13)",
+      "start_s": 0.0,
+      "end_s": 252.7,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 2 (04:13–08:25)",
+      "start_s": 252.7,
+      "end_s": 505.4,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 3 (08:25–12:38)",
+      "start_s": 505.4,
+      "end_s": 758.2,
+      "duration_s": 252.8,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 4 (12:38–16:51)",
+      "start_s": 758.2,
+      "end_s": 1010.9,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 5 (16:51–21:04)",
+      "start_s": 1010.9,
+      "end_s": 1263.6,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 6 (21:04–25:16)",
+      "start_s": 1263.6,
+      "end_s": 1516.3,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 7 (25:16–29:29)",
+      "start_s": 1516.3,
+      "end_s": 1769.1,
+      "duration_s": 252.8,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 8 (29:29–33:42)",
+      "start_s": 1769.1,
+      "end_s": 2021.8,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 9 (33:42–37:54)",
+      "start_s": 2021.8,
+      "end_s": 2274.5,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 10 (37:54–42:07)",
+      "start_s": 2274.5,
+      "end_s": 2527.2,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 11 (42:07–46:20)",
+      "start_s": 2527.2,
+      "end_s": 2779.9,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 12 (46:20–50:33)",
+      "start_s": 2779.9,
+      "end_s": 3032.7,
+      "duration_s": 252.8,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 13 (50:33–54:45)",
+      "start_s": 3032.7,
+      "end_s": 3285.4,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    },
+    {
+      "chapter": "Section 14 (54:45–58:58)",
+      "start_s": 3285.4,
+      "end_s": 3538.1,
+      "duration_s": 252.7,
+      "share_pct": 7.1
+    }
+  ],
+  "rejected_count": 10,
+  "video_brief_used": true,
+  "visual_facts_used": true
+}

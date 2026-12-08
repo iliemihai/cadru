@@ -1,0 +1,2747 @@
+{
+  "snapshot_id": "20261208_210313_01841e631a31",
+  "slug": "8a86e049_relativity_is_so_much_weir",
+  "video_title": "Relativity is so much weirder than we thought... - Veritasium (1080p)",
+  "version_tag": "v6.3-baseline",
+  "created_at": "2026-12-08T21:03:13Z",
+  "judge_mode": "claude_sonnet",
+  "run_mode": "full_e2e",
+  "timings": {
+    "visual_brief": 0.02,
+    "gen_deck": 120.79,
+    "gen_infographic": 133.72,
+    "gen_charts": 53.02,
+    "eval_deck": 17.08,
+    "eval_infographic": 20.3,
+    "eval_charts": 17.72
+  },
+  "evaluated_verticals": [
+    "deck",
+    "infographic",
+    "charts"
+  ],
+  "scores": {
+    "deck": {
+      "content_score": 65.0,
+      "visual_score": 52.0,
+      "overall_score": 58.5
+    },
+    "infographic": {
+      "content_score": 73.0,
+      "visual_score": 62.0,
+      "overall_score": 67.5
+    },
+    "charts": {
+      "content_score": 69.0,
+      "visual_score": 58.0,
+      "overall_score": 63.5
+    }
+  },
+  "content_score": 69.0,
+  "visual_score": 57.3,
+  "overall_score": 63.2,
+  "style_ref_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+  "diagram_refs_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+  "artifact_urls": {
+    "deck": [
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_01.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_02.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_03.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_04.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_05.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_06.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_07.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_08.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_09.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_10.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_11.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_12.png"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/infographic/infographic.png"
+    ],
+    "charts": [
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/charts/chart_01_2x.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/charts/chart_02_2x.png",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/charts/chart_03_2x.png"
+    ]
+  },
+  "eval_visual_urls": {
+    "charts": [
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_01.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_02.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_03.jpg"
+    ],
+    "deck": [
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_1.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_2.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_3.jpg"
+    ],
+    "infographic": [
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_1.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_2.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_3.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_4.jpg",
+      "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_5.jpg"
+    ]
+  },
+  "eval_results": {
+    "deck": {
+      "ok": true,
+      "vertical": "deck",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 65.0,
+      "visual_score": 52.0,
+      "overall_score": 58.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 80.0,
+          "summary": "The deck covers the full arc in order. It has a real ending (Slide 12) that delivers the payoff and is not a recycled hook. No ad content appears. Causal bridges are weak, because slides read as parallel facts rather than \"but/therefore\" steps. A few claims are unsupported or garbled, and some chapter material is thin (the lattice, the comb mechanism).",
+          "passed_checks": [
+            "Opening hook (Slides 1-3) covers the two-clock experiment, the time-dilation framing and the quantum-contradiction motivation",
+            "Chapters appear in order: Intro, Clock, Climb, Count",
+            "Slide 12 delivers the real ending: link locked, 2.885e-13 prediction, 'no evidence that says no', secret digits, 10 vs 100 ppm, next step is space",
+            "No NordVPN or Ingenious promo content in any slide",
+            "Slide 8 note correctly reconciles 4,000 m with 4,326 m",
+            "Slide 10 correctly flags the Perth helicopter test as a separate experiment"
+          ],
+          "failed_checks": [
+            "Explicit but/therefore bridges between sections are weak",
+            "The Slide 3 three-part plan (Build/Climb/Compare) is not clearly followed through",
+            "The Slide 12 chart is a decorative or placeholder graphic, not matched to the transcript",
+            "Some unsupported or garbled details appear"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 3 chips '1 Build / 2 Climb / 3 Compare'",
+              "issue": "The transcript says 'three massive challenges' but never names them. The deck invents the labels, and they do not match the actual chapters (Clock, Climb, Count).",
+              "fix": "Relabel the chips as Clock / Climb / Count so the roadmap matches the chapter structure."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 12 title 'Einstein Holds, For Now'",
+              "issue": "The title and the chart overstate the result. The team said analysis is still ongoing. The chart shows a fabricated 'Timing error' line with random-looking readouts (picoseconds, LO phase values).",
+              "fix": "Title it 'No Evidence Against Einstein Yet' and use a clean schematic of the predicted slope."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 4-7, 9 narrative flow",
+              "issue": "Slides read as parallel facts, with no bridges such as 'but cesium is too coarse, therefore optical'. The Slide 9 and Slide 10 ties are thin: the Perth helicopter test is a separate lab experiment, yet it is presented as the next step in the NIST link.",
+              "fix": "Add one-line bridges to each slide, e.g. 'But the link must survive turbulence, so Perth tests it'."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 6 and Slide 9 details",
+              "issue": "Slide 6 shows '137K', '0.045 seconds' and a garbled resonant frequency. Slide 9 has a data readout of 'ROW: 100 krc, ADC MI' and '80 km' and '1 m' details. These are unsupported or noisy and not from the transcript.",
+              "fix": "Remove the decorative or erroneous readouts or replace them with transcript-backed values."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 11",
+              "issue": "The comb is explained only as a formula. The 'ruler' bridge and the problem it solves (electronics cannot count 518 trillion oscillations) are compressed. A gray overlay block also sits at the bottom left.",
+              "fix": "Add a problem-to-solution framing and remove the stray overlay."
+            }
+          ],
+          "evidence": [
+            "Slide 1 hook: Two Clocks, One Mountain, Einstein on Trial",
+            "Slide 3: 'Where Einstein Must Break' with the Build/Climb/Compare chips",
+            "Slide 8: 'Hauling the Clock to 4,326 Meters' notes 4,000 m was a rounded figure",
+            "Slide 10: Perth helicopter, 'Fuel ran low after only partial data'",
+            "Slide 12: 'We have no evidence that says no', 10 ppm vs 100 ppm, next: space",
+            "No sponsor slide is present in the 12 slides"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The deck covers the full arc in order. It has a real ending (Slide 12) that delivers the payoff and is not a recycled hook. No ad content appears. Causal bridges are weak, because slides read as parallel facts rather than \"but/therefore\" steps. A few claims are unsupported or garbled, and some chapter material is thin (the lattice, the comb mechanism).",
+              "passed_checks": [
+                "Opening hook (Slides 1-3) covers the two-clock experiment, the time-dilation framing and the quantum-contradiction motivation",
+                "Chapters appear in order: Intro, Clock, Climb, Count",
+                "Slide 12 delivers the real ending: link locked, 2.885e-13 prediction, 'no evidence that says no', secret digits, 10 vs 100 ppm, next step is space",
+                "No NordVPN or Ingenious promo content in any slide",
+                "Slide 8 note correctly reconciles 4,000 m with 4,326 m",
+                "Slide 10 correctly flags the Perth helicopter test as a separate experiment"
+              ],
+              "failed_checks": [
+                "Explicit but/therefore bridges between sections are weak",
+                "The Slide 3 three-part plan (Build/Climb/Compare) is not clearly followed through",
+                "The Slide 12 chart is a decorative or placeholder graphic, not matched to the transcript",
+                "Some unsupported or garbled details appear"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 3 chips '1 Build / 2 Climb / 3 Compare'",
+                  "issue": "The transcript says 'three massive challenges' but never names them. The deck invents the labels, and they do not match the actual chapters (Clock, Climb, Count).",
+                  "fix": "Relabel the chips as Clock / Climb / Count so the roadmap matches the chapter structure."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 12 title 'Einstein Holds, For Now'",
+                  "issue": "The title and the chart overstate the result. The team said analysis is still ongoing. The chart shows a fabricated 'Timing error' line with random-looking readouts (picoseconds, LO phase values).",
+                  "fix": "Title it 'No Evidence Against Einstein Yet' and use a clean schematic of the predicted slope."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 4-7, 9 narrative flow",
+                  "issue": "Slides read as parallel facts, with no bridges such as 'but cesium is too coarse, therefore optical'. The Slide 9 and Slide 10 ties are thin: the Perth helicopter test is a separate lab experiment, yet it is presented as the next step in the NIST link.",
+                  "fix": "Add one-line bridges to each slide, e.g. 'But the link must survive turbulence, so Perth tests it'."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 6 and Slide 9 details",
+                  "issue": "Slide 6 shows '137K', '0.045 seconds' and a garbled resonant frequency. Slide 9 has a data readout of 'ROW: 100 krc, ADC MI' and '80 km' and '1 m' details. These are unsupported or noisy and not from the transcript.",
+                  "fix": "Remove the decorative or erroneous readouts or replace them with transcript-backed values."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 11",
+                  "issue": "The comb is explained only as a formula. The 'ruler' bridge and the problem it solves (electronics cannot count 518 trillion oscillations) are compressed. A gray overlay block also sits at the bottom left.",
+                  "fix": "Add a problem-to-solution framing and remove the stray overlay."
+                }
+              ],
+              "evidence": [
+                "Slide 1 hook: Two Clocks, One Mountain, Einstein on Trial",
+                "Slide 3: 'Where Einstein Must Break' with the Build/Climb/Compare chips",
+                "Slide 8: 'Hauling the Clock to 4,326 Meters' notes 4,000 m was a rounded figure",
+                "Slide 10: Perth helicopter, 'Fuel ran low after only partial data'",
+                "Slide 12: 'We have no evidence that says no', 10 ppm vs 100 ppm, next: space",
+                "No sponsor slide is present in the 12 slides"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 14.14
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 14.26
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 38.0,
+          "summary": "Many slides have visible collisions and clipping, and small captions are hard to read. The worst problems are the clock colliding with the subtitle on Slide 01, the overlapping spectrum labels on Slide 10, and the \"100 ppm\" label hidden behind shapes on Slide 12. Slides 11 and 06 also have a stray gray rectangle and corrupted text. The deck's style is consistent, but these defects fall short of publication grade.",
+          "passed_checks": [
+            "Slide titles are large serif with good contrast on the red background (Slides 03, 04, 08)",
+            "Slide 04 and Slide 08 big-number layouts are clean and uncluttered",
+            "Slide 07 lattice diagram and feedback arrows are mostly well formed",
+            "The overall palette and card style are consistent"
+          ],
+          "failed_checks": [
+            "Text overlaps",
+            "Clipping and overflow",
+            "Malformed SVG and label tangles",
+            "Small-caption legibility",
+            "Density and breathing room"
+          ],
+          "defects": [
+            {
+              "severity": "critical",
+              "location": "Slide 01, subtitle 'Up the mountain, time itself should pass faster.'",
+              "issue": "The clock icon sits on top of the subtitle and covers the words 'should pass'.",
+              "fix": "Move the clock away from the text block, or move the subtitle clear of it."
+            },
+            {
+              "severity": "critical",
+              "location": "Slide 10, spectrum diagram",
+              "issue": "The ellipses cut through the text. The labels X-RAY, VISIBLE LIGHT, INFRARED and the frequency ticks (10¹⁸ Hz, 1 THz) collide with each other and with the ellipse strokes. Their tiny monospace type is nearly unreadable.",
+              "fix": "Redraw the spectrum with spaced labels, no ellipses crossing the text, and a larger font."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 12, 'BEST EARTH TEST' bar",
+              "issue": "The '100 ppm' label is clipped by the blue and yellow shapes. The small mono text in the right-hand block is hard to read, and the arrow and 'next: space' float loosely.",
+              "fix": "Shorten the bar or move the label and shapes so nothing overlaps. Enlarge the small text."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 11, bottom-left",
+              "issue": "A stray translucent gray rectangle covers the last bullet ('Hänsch and Hall...') and runs off the slide edge. The bullets are cramped.",
+              "fix": "Remove the rectangle and space the bullets out."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 06, 'Resonant Frequency' note and bottom chips",
+              "issue": "The frequency string is corrupted ('518,29?,000,000,000.000 HZ'). The '137K' and '0.045 seconds' chips are unexplained and tiny. The 'Lasers' label touches the card's top edge.",
+              "fix": "Fix the digits. Give the chips labels and larger text. Add padding above the 'Lasers' label."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 02, bullets and funnel card",
+              "issue": "The bullet text is very small. 'Funnel picture is misleading' is tiny, and the funnel card has a large empty area on the left.",
+              "fix": "Increase the body size to 18pt or more and balance the card."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 08, bottom note and body text",
+              "issue": "The footnote on the yellow note is very small. The body text runs close to the mountain shapes, and the note touches the mountain base.",
+              "fix": "Enlarge the footnote and add margin between the text and the mountain."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 05, 'Visible Light' chip and Yb/Cs tiles",
+              "issue": "The Cs tile overlaps the Visible Light bar, and the Yb tile crowds it. The axis labels are tiny, and the 'Frequency →' label is faint.",
+              "fix": "Separate the tiles from the bar and enlarge the labels."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 09, terminal card and captions",
+              "issue": "The terminal text is tiny. The 'Mountain', 'Denver rooftop' and 'Boulder lab' mono captions are small, and the layout has large empty areas.",
+              "fix": "Increase the font sizes and tighten the layout."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 03, bottom pills",
+              "issue": "The pills are small. The card text is small, with a blank lower half in the left card.",
+              "fix": "Enlarge the text and rebalance the cards."
+            }
+          ],
+          "evidence": [
+            "Slide 01: the clock at about (290,330) overlaps the subtitle text.",
+            "Slide 10: ellipses and labels at about y=340-400 overlap.",
+            "Slide 12: '100 pp' is cut off at about (1650,953).",
+            "Slide 11: a gray rectangle covers the lower-left corner at about (24-290, 870-1080).",
+            "Slide 06: 'Resonant Frequency: 518,29?,000...' has a corrupted digit.",
+            "The DOM hint lists failing IDs 7-12, which is consistent with the problems on Slides 10-12."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 38.0,
+              "summary": "Many slides have visible collisions and clipping, and small captions are hard to read. The worst problems are the clock colliding with the subtitle on Slide 01, the overlapping spectrum labels on Slide 10, and the \"100 ppm\" label hidden behind shapes on Slide 12. Slides 11 and 06 also have a stray gray rectangle and corrupted text. The deck's style is consistent, but these defects fall short of publication grade.",
+              "passed_checks": [
+                "Slide titles are large serif with good contrast on the red background (Slides 03, 04, 08)",
+                "Slide 04 and Slide 08 big-number layouts are clean and uncluttered",
+                "Slide 07 lattice diagram and feedback arrows are mostly well formed",
+                "The overall palette and card style are consistent"
+              ],
+              "failed_checks": [
+                "Text overlaps",
+                "Clipping and overflow",
+                "Malformed SVG and label tangles",
+                "Small-caption legibility",
+                "Density and breathing room"
+              ],
+              "defects": [
+                {
+                  "severity": "critical",
+                  "location": "Slide 01, subtitle 'Up the mountain, time itself should pass faster.'",
+                  "issue": "The clock icon sits on top of the subtitle and covers the words 'should pass'.",
+                  "fix": "Move the clock away from the text block, or move the subtitle clear of it."
+                },
+                {
+                  "severity": "critical",
+                  "location": "Slide 10, spectrum diagram",
+                  "issue": "The ellipses cut through the text. The labels X-RAY, VISIBLE LIGHT, INFRARED and the frequency ticks (10¹⁸ Hz, 1 THz) collide with each other and with the ellipse strokes. Their tiny monospace type is nearly unreadable.",
+                  "fix": "Redraw the spectrum with spaced labels, no ellipses crossing the text, and a larger font."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 12, 'BEST EARTH TEST' bar",
+                  "issue": "The '100 ppm' label is clipped by the blue and yellow shapes. The small mono text in the right-hand block is hard to read, and the arrow and 'next: space' float loosely.",
+                  "fix": "Shorten the bar or move the label and shapes so nothing overlaps. Enlarge the small text."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 11, bottom-left",
+                  "issue": "A stray translucent gray rectangle covers the last bullet ('Hänsch and Hall...') and runs off the slide edge. The bullets are cramped.",
+                  "fix": "Remove the rectangle and space the bullets out."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 06, 'Resonant Frequency' note and bottom chips",
+                  "issue": "The frequency string is corrupted ('518,29?,000,000,000.000 HZ'). The '137K' and '0.045 seconds' chips are unexplained and tiny. The 'Lasers' label touches the card's top edge.",
+                  "fix": "Fix the digits. Give the chips labels and larger text. Add padding above the 'Lasers' label."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 02, bullets and funnel card",
+                  "issue": "The bullet text is very small. 'Funnel picture is misleading' is tiny, and the funnel card has a large empty area on the left.",
+                  "fix": "Increase the body size to 18pt or more and balance the card."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 08, bottom note and body text",
+                  "issue": "The footnote on the yellow note is very small. The body text runs close to the mountain shapes, and the note touches the mountain base.",
+                  "fix": "Enlarge the footnote and add margin between the text and the mountain."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 05, 'Visible Light' chip and Yb/Cs tiles",
+                  "issue": "The Cs tile overlaps the Visible Light bar, and the Yb tile crowds it. The axis labels are tiny, and the 'Frequency →' label is faint.",
+                  "fix": "Separate the tiles from the bar and enlarge the labels."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 09, terminal card and captions",
+                  "issue": "The terminal text is tiny. The 'Mountain', 'Denver rooftop' and 'Boulder lab' mono captions are small, and the layout has large empty areas.",
+                  "fix": "Increase the font sizes and tighten the layout."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 03, bottom pills",
+                  "issue": "The pills are small. The card text is small, with a blank lower half in the left card.",
+                  "fix": "Enlarge the text and rebalance the cards."
+                }
+              ],
+              "evidence": [
+                "Slide 01: the clock at about (290,330) overlaps the subtitle text.",
+                "Slide 10: ellipses and labels at about y=340-400 overlap.",
+                "Slide 12: '100 pp' is cut off at about (1650,953).",
+                "Slide 11: a gray rectangle covers the lower-left corner at about (24-290, 870-1080).",
+                "Slide 06: 'Resonant Frequency: 518,29?,000...' has a corrupted digit.",
+                "The DOM hint lists failing IDs 7-12, which is consistent with the problems on Slides 10-12."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 16.26
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 16.37
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 50.0,
+          "summary": "The redraws reuse several reference ideas: the comb equation, the lattice with a clock laser and feedback, the EM spectrum and the Picoseconds callout. Many of them break fidelity. Slide 11 has a hand-drawn-looking diagram with a stray overlay block. Slide 10 has a smeared, overlapping spectrum. Slide 12 is a mangled timing chart. Slides 6 and 9 contain invented content and garbled text. Slide 5 puts Cs and Yb markers on the spectrum bar where they don't belong.",
+          "passed_checks": [
+            "Slide 11 comb equation f(O)=(n·f_rep)+f_beat matches the reference, with f(R), f(O), n and the beat arrow",
+            "Slide 7 includes clock laser 578 nm, a feedback loop, atoms in lattice wells and a 518,295,836,590,863.6 caption",
+            "Slide 10 reproduces the EM spectrum labels, with the microwave circle and the 5 MHz window",
+            "Slide 12 uses the Picoseconds callout and the LO phase text from the reference"
+          ],
+          "failed_checks": [
+            "Slide 11 has a stray translucent gray-purple rectangle over the bottom-left, covering the last bullet",
+            "Slide 10 spectrum is cluttered: the ellipses overlap and labels collide (INFRARED/10 GHz/MICROWAVE, VISIBLE LIGHT/X-RAY), and the label rows are mis-aligned",
+            "Slide 12 chart has a nonsensical axis (200 to -200) and unrelated gauge elements, and the '100 ppm' label is clipped",
+            "Slide 6 shows a corrupted 'Resonant Frequency 518,29?,000,000,000.000 HZ' string and unexplained '137K' and '0.045 seconds' chips, and its laser arrows are unclear",
+            "Slide 9 shows a log readout panel that has no connection to the free-space link, and the geometry is invented",
+            "Slide 5 puts Cs, Yb and Visible Light markers over the spectrum bar in places that are inconsistent with the spectrum, and the 'Visible Light' pill sits over the infrared region",
+            "Slide 7 lattice is a flat sine wave without the reference's lattice or atom pancakes, and the feedback arrows are confusing",
+            "Slide 1 has a clock overlapping the subtitle text"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Slide 11 bottom-left",
+              "issue": "A translucent gray-purple rectangle overlays the last bullet and the corner.",
+              "fix": "Remove the artifact rectangle."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 6 resonant frequency tag",
+              "issue": "The number is garbled ('518,29?,000,000,000.000 HZ'), and the 137K and 0.045 s chips are unexplained.",
+              "fix": "Use the correct frequency value, or drop the tag and the chips."
+            },
+            {
+              "severity": "high",
+              "location": "Slide 12 chart",
+              "issue": "The timing-error chart is invented. The axis is -200 to 200, and the bars, arrow and boxes are decorative. The 100 ppm label is clipped.",
+              "fix": "Draw a simple ramp toward the predicted offset and a clean 100 vs 10 ppm bar comparison."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 10 spectrum",
+              "issue": "The ellipses overlap, the labels collide and the frequency axis is mis-ordered against the reference. A mock helicopter diagram is also added.",
+              "fix": "Re-space the labels and match the reference ordering."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 9",
+              "issue": "The ADC readout panel is unrelated to the link, and the beam geometry shows a rooftop beaming back to Boulder rather than a mountain-to-Denver link.",
+              "fix": "Draw a mountain-to-Denver two-way link and drop the ADC panel."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 5",
+              "issue": "The element tiles and the Visible Light pill are placed arbitrarily on the spectrum bar, and the wave doesn't map to the clocks.",
+              "fix": "Place Cs in the microwave region and Yb in the optical region, with the correct scale."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 1",
+              "issue": "A floating clock overlaps the subtitle.",
+              "fix": "Move the clock away from the text."
+            }
+          ],
+          "evidence": [
+            "Slide 11 shows a gray-purple translucent block at bottom-left over the bullets",
+            "Slide 6 tag reads 'Resonant Frequency: 518,29?,000,000,000.000 HZ'",
+            "Slide 12 y-axis labels run 200, 100, -100, -200, and the '100 pp' label is clipped by blue bars",
+            "Slide 10 spectrum labels overlap: INFRARED/10 GHz/MICROWAVE and VISIBLE LIGHT/X-RAY",
+            "Slide 9 includes the ROW: 100 krc ADC readout from frame C05F3 as a text panel, unrelated to the link"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 50.0,
+              "summary": "The redraws reuse several reference ideas: the comb equation, the lattice with a clock laser and feedback, the EM spectrum and the Picoseconds callout. Many of them break fidelity. Slide 11 has a hand-drawn-looking diagram with a stray overlay block. Slide 10 has a smeared, overlapping spectrum. Slide 12 is a mangled timing chart. Slides 6 and 9 contain invented content and garbled text. Slide 5 puts Cs and Yb markers on the spectrum bar where they don't belong.",
+              "passed_checks": [
+                "Slide 11 comb equation f(O)=(n·f_rep)+f_beat matches the reference, with f(R), f(O), n and the beat arrow",
+                "Slide 7 includes clock laser 578 nm, a feedback loop, atoms in lattice wells and a 518,295,836,590,863.6 caption",
+                "Slide 10 reproduces the EM spectrum labels, with the microwave circle and the 5 MHz window",
+                "Slide 12 uses the Picoseconds callout and the LO phase text from the reference"
+              ],
+              "failed_checks": [
+                "Slide 11 has a stray translucent gray-purple rectangle over the bottom-left, covering the last bullet",
+                "Slide 10 spectrum is cluttered: the ellipses overlap and labels collide (INFRARED/10 GHz/MICROWAVE, VISIBLE LIGHT/X-RAY), and the label rows are mis-aligned",
+                "Slide 12 chart has a nonsensical axis (200 to -200) and unrelated gauge elements, and the '100 ppm' label is clipped",
+                "Slide 6 shows a corrupted 'Resonant Frequency 518,29?,000,000,000.000 HZ' string and unexplained '137K' and '0.045 seconds' chips, and its laser arrows are unclear",
+                "Slide 9 shows a log readout panel that has no connection to the free-space link, and the geometry is invented",
+                "Slide 5 puts Cs, Yb and Visible Light markers over the spectrum bar in places that are inconsistent with the spectrum, and the 'Visible Light' pill sits over the infrared region",
+                "Slide 7 lattice is a flat sine wave without the reference's lattice or atom pancakes, and the feedback arrows are confusing",
+                "Slide 1 has a clock overlapping the subtitle text"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Slide 11 bottom-left",
+                  "issue": "A translucent gray-purple rectangle overlays the last bullet and the corner.",
+                  "fix": "Remove the artifact rectangle."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 6 resonant frequency tag",
+                  "issue": "The number is garbled ('518,29?,000,000,000.000 HZ'), and the 137K and 0.045 s chips are unexplained.",
+                  "fix": "Use the correct frequency value, or drop the tag and the chips."
+                },
+                {
+                  "severity": "high",
+                  "location": "Slide 12 chart",
+                  "issue": "The timing-error chart is invented. The axis is -200 to 200, and the bars, arrow and boxes are decorative. The 100 ppm label is clipped.",
+                  "fix": "Draw a simple ramp toward the predicted offset and a clean 100 vs 10 ppm bar comparison."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 10 spectrum",
+                  "issue": "The ellipses overlap, the labels collide and the frequency axis is mis-ordered against the reference. A mock helicopter diagram is also added.",
+                  "fix": "Re-space the labels and match the reference ordering."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 9",
+                  "issue": "The ADC readout panel is unrelated to the link, and the beam geometry shows a rooftop beaming back to Boulder rather than a mountain-to-Denver link.",
+                  "fix": "Draw a mountain-to-Denver two-way link and drop the ADC panel."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 5",
+                  "issue": "The element tiles and the Visible Light pill are placed arbitrarily on the spectrum bar, and the wave doesn't map to the clocks.",
+                  "fix": "Place Cs in the microwave region and Yb in the optical region, with the correct scale."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 1",
+                  "issue": "A floating clock overlaps the subtitle.",
+                  "fix": "Move the clock away from the text."
+                }
+              ],
+              "evidence": [
+                "Slide 11 shows a gray-purple translucent block at bottom-left over the bullets",
+                "Slide 6 tag reads 'Resonant Frequency: 518,29?,000,000,000.000 HZ'",
+                "Slide 12 y-axis labels run 200, 100, -100, -200, and the '100 pp' label is clipped by blue bars",
+                "Slide 10 spectrum labels overlap: INFRARED/10 GHz/MICROWAVE and VISIBLE LIGHT/X-RAY",
+                "Slide 9 includes the ROW: 100 krc ADC readout from frame C05F3 as a text panel, unrelated to the link"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 16.54
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 16.65
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 66.0,
+          "summary": "The deck gets the palette and the serif title mood right. The rust red, slate blue, mustard, teal and purple layered-wave look reads as the same family as the reference chapter cards. The cut-paper feel is only partly achieved: the surfaces are flat vector with soft shadows and no paper grain. Content slides drift toward a SaaS and diagram template, with blue rounded panels, monospace tags and code-terminal boxes. Several slides also have visible defects, which break the polish.",
+          "passed_checks": [
+            "Palette matches the reference: rust red background, slate blue, mustard, teal, purple, lime",
+            "Serif title typography echoes the reference chapter cards",
+            "Layered wavy paper-hill bands at the top and bottom of every slide",
+            "Slides 1, 4 and 8 carry the cut-paper diorama language: clock, mountain, sunburst, big chapter numerals",
+            "Chapter eyebrow labels (The Clock / The Climb / The Count) reuse the video's chapter structure",
+            "Yellow sticky-note callouts feel hand-made rather than generic"
+          ],
+          "failed_checks": [
+            "No paper grain or texture; the surfaces are flat vector with soft shadows, not tactile cut paper",
+            "Dark/light polarity is uniform: every slide is the same red field with no chapter colour shifts (grey, blue) as in the reference",
+            "Slides 9, 10 and 12 are dense dashboard or technical-chart panels with tiny monospace text, unlike the sparse reference",
+            "Generic pill chips and tags: '1 · Build', '2 · Climb', '3 · Compare', 'Observatory · 4,000 m up', '0.045 seconds', '137K'",
+            "Slide 10 shows a '23:38' timestamp, and slide 12 shows a terminal-style readout",
+            "Rounded slate-blue rectangle panels repeat on most content slides, giving a template feel",
+            "'SLIDE 0X' black label tags are overlaid on every slide",
+            "Slide 11 has a stray translucent grey rectangle in the bottom-left corner",
+            "Slide 1 has a clock overlapping the subtitle text",
+            "Slide 12 has overlapping elements ('100 pp' is clipped), and slide 6 has a garbled frequency string"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 11, bottom-left",
+              "issue": "Stray translucent grey rectangle covers the last bullet and the corner",
+              "fix": "Remove the artifact, or turn it into an intentional paper-layer shape."
+            },
+            {
+              "severity": "medium",
+              "location": "Slide 1",
+              "issue": "Clock overlaps the subtitle 'Up the mountain, time itself should pass faster'",
+              "fix": "Move the clock or the text so they do not collide."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 9, 10, 12",
+              "issue": "Dense monospace terminal readouts and charts with tiny text read as a dashboard, not Veritasium cut-paper",
+              "fix": "Replace them with one large paper-cutout illustration and one key number each."
+            },
+            {
+              "severity": "medium",
+              "location": "Slides 3, 6, 10",
+              "issue": "SaaS-style chips: numbered pills, '137K', '0.045 seconds', and a '23:38' timestamp",
+              "fix": "Remove them or recast as torn-paper labels with serif type."
+            },
+            {
+              "severity": "low",
+              "location": "Slide 12",
+              "issue": "The '100 pp' label is clipped by the bar graphic",
+              "fix": "Fix the label and bar spacing."
+            },
+            {
+              "severity": "low",
+              "location": "All slides",
+              "issue": "No paper grain, and no variation in chapter background colour",
+              "fix": "Add a subtle paper texture, and shift the background by chapter as the reference does (grey, red, blue)."
+            }
+          ],
+          "evidence": [
+            "Slides 1, 4 and 8 closely echo the reference chapter-card diorama: rust field, sunburst wedges, mountain, clock, big numeral.",
+            "Slide 3 has the '1 · Build / 2 · Climb / 3 · Compare' pill row.",
+            "Slide 10 shows 'Match within ≈ 5 MHz ▸ 23:38', a timestamp-like element, and a crowded spectrum panel.",
+            "Slide 11 has a translucent grey box in the bottom-left corner.",
+            "Slide 9 has a monospace terminal data box.",
+            "The style reference shows textured paper with deep shadows and chapter-specific colour fields; the deck is flat and uniformly red."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "The deck gets the palette and the serif title mood right. The rust red, slate blue, mustard, teal and purple layered-wave look reads as the same family as the reference chapter cards. The cut-paper feel is only partly achieved: the surfaces are flat vector with soft shadows and no paper grain. Content slides drift toward a SaaS and diagram template, with blue rounded panels, monospace tags and code-terminal boxes. Several slides also have visible defects, which break the polish.",
+              "passed_checks": [
+                "Palette matches the reference: rust red background, slate blue, mustard, teal, purple, lime",
+                "Serif title typography echoes the reference chapter cards",
+                "Layered wavy paper-hill bands at the top and bottom of every slide",
+                "Slides 1, 4 and 8 carry the cut-paper diorama language: clock, mountain, sunburst, big chapter numerals",
+                "Chapter eyebrow labels (The Clock / The Climb / The Count) reuse the video's chapter structure",
+                "Yellow sticky-note callouts feel hand-made rather than generic"
+              ],
+              "failed_checks": [
+                "No paper grain or texture; the surfaces are flat vector with soft shadows, not tactile cut paper",
+                "Dark/light polarity is uniform: every slide is the same red field with no chapter colour shifts (grey, blue) as in the reference",
+                "Slides 9, 10 and 12 are dense dashboard or technical-chart panels with tiny monospace text, unlike the sparse reference",
+                "Generic pill chips and tags: '1 · Build', '2 · Climb', '3 · Compare', 'Observatory · 4,000 m up', '0.045 seconds', '137K'",
+                "Slide 10 shows a '23:38' timestamp, and slide 12 shows a terminal-style readout",
+                "Rounded slate-blue rectangle panels repeat on most content slides, giving a template feel",
+                "'SLIDE 0X' black label tags are overlaid on every slide",
+                "Slide 11 has a stray translucent grey rectangle in the bottom-left corner",
+                "Slide 1 has a clock overlapping the subtitle text",
+                "Slide 12 has overlapping elements ('100 pp' is clipped), and slide 6 has a garbled frequency string"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 11, bottom-left",
+                  "issue": "Stray translucent grey rectangle covers the last bullet and the corner",
+                  "fix": "Remove the artifact, or turn it into an intentional paper-layer shape."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slide 1",
+                  "issue": "Clock overlaps the subtitle 'Up the mountain, time itself should pass faster'",
+                  "fix": "Move the clock or the text so they do not collide."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 9, 10, 12",
+                  "issue": "Dense monospace terminal readouts and charts with tiny text read as a dashboard, not Veritasium cut-paper",
+                  "fix": "Replace them with one large paper-cutout illustration and one key number each."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Slides 3, 6, 10",
+                  "issue": "SaaS-style chips: numbered pills, '137K', '0.045 seconds', and a '23:38' timestamp",
+                  "fix": "Remove them or recast as torn-paper labels with serif type."
+                },
+                {
+                  "severity": "low",
+                  "location": "Slide 12",
+                  "issue": "The '100 pp' label is clipped by the bar graphic",
+                  "fix": "Fix the label and bar spacing."
+                },
+                {
+                  "severity": "low",
+                  "location": "All slides",
+                  "issue": "No paper grain, and no variation in chapter background colour",
+                  "fix": "Add a subtle paper texture, and shift the background by chapter as the reference does (grey, red, blue)."
+                }
+              ],
+              "evidence": [
+                "Slides 1, 4 and 8 closely echo the reference chapter-card diorama: rust field, sunburst wedges, mountain, clock, big numeral.",
+                "Slide 3 has the '1 · Build / 2 · Climb / 3 · Compare' pill row.",
+                "Slide 10 shows 'Match within ≈ 5 MHz ▸ 23:38', a timestamp-like element, and a crowded spectrum panel.",
+                "Slide 11 has a translucent grey box in the bottom-left corner.",
+                "Slide 9 has a monospace terminal data box.",
+                "The style reference shows textured paper with deep shadows and chapter-specific colour fields; the deck is flat and uniformly red."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 16.48
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 16.59
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "critical",
+          "location": "Slide 01, subtitle 'Up the mountain, time itself should pass faster.'",
+          "issue": "The clock icon sits on top of the subtitle and covers the words 'should pass'.",
+          "fix": "Move the clock away from the text block, or move the subtitle clear of it.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "critical",
+          "location": "Slide 10, spectrum diagram",
+          "issue": "The ellipses cut through the text. The labels X-RAY, VISIBLE LIGHT, INFRARED and the frequency ticks (10¹⁸ Hz, 1 THz) collide with each other and with the ellipse strokes. Their tiny monospace type is nearly unreadable.",
+          "fix": "Redraw the spectrum with spaced labels, no ellipses crossing the text, and a larger font.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 12, 'BEST EARTH TEST' bar",
+          "issue": "The '100 ppm' label is clipped by the blue and yellow shapes. The small mono text in the right-hand block is hard to read, and the arrow and 'next: space' float loosely.",
+          "fix": "Shorten the bar or move the label and shapes so nothing overlaps. Enlarge the small text.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 11, bottom-left",
+          "issue": "A stray translucent gray rectangle covers the last bullet ('Hänsch and Hall...') and runs off the slide edge. The bullets are cramped.",
+          "fix": "Remove the rectangle and space the bullets out.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 06, 'Resonant Frequency' note and bottom chips",
+          "issue": "The frequency string is corrupted ('518,29?,000,000,000.000 HZ'). The '137K' and '0.045 seconds' chips are unexplained and tiny. The 'Lasers' label touches the card's top edge.",
+          "fix": "Fix the digits. Give the chips labels and larger text. Add padding above the 'Lasers' label.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 11 bottom-left",
+          "issue": "A translucent gray-purple rectangle overlays the last bullet and the corner.",
+          "fix": "Remove the artifact rectangle.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 6 resonant frequency tag",
+          "issue": "The number is garbled ('518,29?,000,000,000.000 HZ'), and the 137K and 0.045 s chips are unexplained.",
+          "fix": "Use the correct frequency value, or drop the tag and the chips.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "high",
+          "location": "Slide 12 chart",
+          "issue": "The timing-error chart is invented. The axis is -200 to 200, and the bars, arrow and boxes are decorative. The 100 ppm label is clipped.",
+          "fix": "Draw a simple ramp toward the predicted offset and a clean 100 vs 10 ppm bar comparison.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 3 chips '1 Build / 2 Climb / 3 Compare'",
+          "issue": "The transcript says 'three massive challenges' but never names them. The deck invents the labels, and they do not match the actual chapters (Clock, Climb, Count).",
+          "fix": "Relabel the chips as Clock / Climb / Count so the roadmap matches the chapter structure.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 12 title 'Einstein Holds, For Now'",
+          "issue": "The title and the chart overstate the result. The team said analysis is still ongoing. The chart shows a fabricated 'Timing error' line with random-looking readouts (picoseconds, LO phase values).",
+          "fix": "Title it 'No Evidence Against Einstein Yet' and use a clean schematic of the predicted slope.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 4-7, 9 narrative flow",
+          "issue": "Slides read as parallel facts, with no bridges such as 'but cesium is too coarse, therefore optical'. The Slide 9 and Slide 10 ties are thin: the Perth helicopter test is a separate lab experiment, yet it is presented as the next step in the NIST link.",
+          "fix": "Add one-line bridges to each slide, e.g. 'But the link must survive turbulence, so Perth tests it'.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 02, bullets and funnel card",
+          "issue": "The bullet text is very small. 'Funnel picture is misleading' is tiny, and the funnel card has a large empty area on the left.",
+          "fix": "Increase the body size to 18pt or more and balance the card.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 08, bottom note and body text",
+          "issue": "The footnote on the yellow note is very small. The body text runs close to the mountain shapes, and the note touches the mountain base.",
+          "fix": "Enlarge the footnote and add margin between the text and the mountain.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 05, 'Visible Light' chip and Yb/Cs tiles",
+          "issue": "The Cs tile overlaps the Visible Light bar, and the Yb tile crowds it. The axis labels are tiny, and the 'Frequency →' label is faint.",
+          "fix": "Separate the tiles from the bar and enlarge the labels.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 10 spectrum",
+          "issue": "The ellipses overlap, the labels collide and the frequency axis is mis-ordered against the reference. A mock helicopter diagram is also added.",
+          "fix": "Re-space the labels and match the reference ordering.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 9",
+          "issue": "The ADC readout panel is unrelated to the link, and the beam geometry shows a rooftop beaming back to Boulder rather than a mountain-to-Denver link.",
+          "fix": "Draw a mountain-to-Denver two-way link and drop the ADC panel.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 5",
+          "issue": "The element tiles and the Visible Light pill are placed arbitrarily on the spectrum bar, and the wave doesn't map to the clocks.",
+          "fix": "Place Cs in the microwave region and Yb in the optical region, with the correct scale.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 11, bottom-left",
+          "issue": "Stray translucent grey rectangle covers the last bullet and the corner",
+          "fix": "Remove the artifact, or turn it into an intentional paper-layer shape.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 1",
+          "issue": "Clock overlaps the subtitle 'Up the mountain, time itself should pass faster'",
+          "fix": "Move the clock or the text so they do not collide.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 9, 10, 12",
+          "issue": "Dense monospace terminal readouts and charts with tiny text read as a dashboard, not Veritasium cut-paper",
+          "fix": "Replace them with one large paper-cutout illustration and one key number each.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slides 3, 6, 10",
+          "issue": "SaaS-style chips: numbered pills, '137K', '0.045 seconds', and a '23:38' timestamp",
+          "fix": "Remove them or recast as torn-paper labels with serif type.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 6 and Slide 9 details",
+          "issue": "Slide 6 shows '137K', '0.045 seconds' and a garbled resonant frequency. Slide 9 has a data readout of 'ROW: 100 krc, ADC MI' and '80 km' and '1 m' details. These are unsupported or noisy and not from the transcript.",
+          "fix": "Remove the decorative or erroneous readouts or replace them with transcript-backed values.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 11",
+          "issue": "The comb is explained only as a formula. The 'ruler' bridge and the problem it solves (electronics cannot count 518 trillion oscillations) are compressed. A gray overlay block also sits at the bottom left.",
+          "fix": "Add a problem-to-solution framing and remove the stray overlay.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 09, terminal card and captions",
+          "issue": "The terminal text is tiny. The 'Mountain', 'Denver rooftop' and 'Boulder lab' mono captions are small, and the layout has large empty areas.",
+          "fix": "Increase the font sizes and tighten the layout.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 03, bottom pills",
+          "issue": "The pills are small. The card text is small, with a blank lower half in the left card.",
+          "fix": "Enlarge the text and rebalance the cards.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 1",
+          "issue": "A floating clock overlaps the subtitle.",
+          "fix": "Move the clock away from the text.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Slide 12",
+          "issue": "The '100 pp' label is clipped by the bar graphic",
+          "fix": "Fix the label and bar spacing.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "All slides",
+          "issue": "No paper grain, and no variation in chapter background colour",
+          "fix": "Add a subtle paper texture, and shift the background by chapter as the reference does (grey, red, blue).",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "deck",
+        "images": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_3.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_12.png"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_01.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_02.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_03.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_04.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_05.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_06.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_07.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_08.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_09.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_10.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_11.png",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/slides_png/slide_12.png"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_1.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_2.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/deck/slides_sheet_3.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+        "visible_text": "[SLIDE 1 | cover | Introduction] Two Clocks, One Mountain, Einstein on Trial -- One atomic clock sits in Boulder; another sits in an observatory 4,000 m up | Up the mountain, time itself should pass faster (Note: Open with the experiment: two clocks at different heights, set up to test Einstein's gravitational time dilation.)\n[SLIDE 2 | split-insight | Introduction] Gravity Is Mostly Stretched Time -- The science-center funnel gives the wrong picture of gravity | The dominant effect: time slows near massive objects | A clock 2.7 km higher should gain about 25 ns per day (Note: Replace the curved-space intuition with time dilation. Note that 2.7 km is the height difference, not the altitude.)\n[SLIDE 3 | comparison | Introduction] Where Einstein Must Break -- Quantum particles can be in two places at once | General relativity says nothing about spacetime around a superposed mass | Precision clock tests may expose where gravity turns quantum (Note: Explain why we keep testing a proven theory: quantum superposition creates a contradiction. Then lay out the three-part plan.)\n[SLIDE 4 | chapter-opener | Chapter 1: The Clock] The Cesium Second Isn't Good Enough -- Since 1967, a second is defined by 9.19 billion cesium-133 oscillations | The best cesium clocks are 50 billion times more accurate than quartz | They reach about 1 part in 10¹⁶, still too coarse (Note: Explain what an atomic clock counts, and why cesium can't reach the precision needed to find new physics.)\n[SLIDE 5 | metric-spotlight | Chapter 1: The Clock] Ytterbium: 518 Trillion Ticks a Second -- Optical clocks tick far faster than microwave cesium | Ytterbium-171 oscillates about 518 trillion times per second | Accuracy reaches about 1 part in 10¹⁸ (Note: Higher frequency means finer ticks and more decimal places.)\n[SLIDE 6 | mechanism-flow | Chapter 1: The Clock] Taming Atoms Moving 300 Meters per Second -- Hot ytterbium gas leaves the oven at about 300 m/s | Red-detuned lasers make atoms absorb only head-on photons | Random re-emissions average out, so the atoms cool (Note: Laser cooling: the lasers are tuned just below the atoms' absorption frequency, so each absorbed photon slows the atom.)\n[SLIDE 7 | diagram-explainer | Chapter 1: The Clock] Trapped in a Lattice of Light -- A reflected beam forms a standing wave | Atoms settle in antinodes just 300 nm across | Motion is frozen, so the clock laser locks to the atom (Note: Use the marble-in-a-bowl analogy. Count about 518 trillion oscillations and you have a second.)\n[SLIDE 8 | chapter-opener | Chapter 2: The Climb] Hauling the Clock to 4,326 Meters -- The summit of Mount Blue Sky is about 14,000 ft | A different elevation means a different gravitational potential | The whole optical clock was rebuilt in a tent (Note: This is the same observatory as the 4,000 m in the hook, which was a rounded figure.)\n[SLIDE 9 | diagram-explainer | Chapter 2: The Climb (continued)] Firing Time Across the Sky -- The clock signal is beamed to a rooftop near Denver | The beam spreads to about 1 m wide: a tiny target | The lab signal returns along the same path (Note: Two-way free-space optical link. Alignment is everything.)\n[SLIDE 10 | split-insight | Chapter 2: The Climb (continued)] Perth's Helicopter Test: Partial Data -- A UWA team tries an optical link to a helicopter | A tip-tilt mirror chases atmospheric jitter | Lasers must match within about 5 MHz | Fuel ran low after only partial data (Note: This is a separate experiment from NIST. It shows the twin challenge of aligning in space and matching in frequency.)\n[SLIDE 11 | equation-breakdown | Chapter 3: The Count] Counting Light With a Frequency Comb -- No electronics can count 518 trillion oscillations per second | Beat notes, like two 440 Hz tuning forks, reveal small differences | f(O) = n·f_rep + f_beat bridges optical and microwave frequencies | Hänsch and Hall shared the 2005 Nobel Prize for it (Note: The comb is a ruler for light; its evenly spaced teeth make the measurement possible.)\n[SLIDE 12 | synthesis | Chapter 3: The Count] Einstein Holds, For Now -- Link locked; the offset ramps toward the predicted 2.885 × 10⁻¹³ s/s | \"We have no evidence that says no\"; analysis is still ongoing | Final digits are kept secret between groups until they compare | Goal: about 10 ppm versus the best Earth test of 100 ppm; next, space (Note: Deliver the payoff: Einstein is still right, they're hunting for changes at a millionth of the slope, and the next step is a link to space.)",
+        "dom_hint": {
+          "passed": false,
+          "score": 8.8,
+          "violation_count": 0,
+          "failing_ids": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Cut-Paper Spacetime — Veritasium Chapter-Card Diorama",
+          "tier": "TIER_1_RICH_VIDEO",
+          "slide_count": 12,
+          "titles": [
+            "Slide 1: Two Clocks, One Mountain, Einstein on Trial",
+            "Slide 2: Gravity Is Mostly Stretched Time",
+            "Slide 3: Where Einstein Must Break",
+            "Slide 4: The Cesium Second Isn't Good Enough",
+            "Slide 5: Ytterbium: 518 Trillion Ticks a Second",
+            "Slide 6: Taming Atoms Moving 300 Meters per Second",
+            "Slide 7: Trapped in a Lattice of Light",
+            "Slide 8: Hauling the Clock to 4,326 Meters",
+            "Slide 9: Firing Time Across the Sky",
+            "Slide 10: Perth's Helicopter Test: Partial Data",
+            "Slide 11: Counting Light With a Frequency Comb",
+            "Slide 12: Einstein Holds, For Now"
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 17.08,
+      "errors": []
+    },
+    "infographic": {
+      "ok": true,
+      "vertical": "infographic",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 73.0,
+      "visual_score": 62.0,
+      "overall_score": 67.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 80.0,
+          "summary": "The infographic covers the full arc from hook through Clock, Climb and Count to a real ending drawn from the final minutes. It has clear but/therefore connectors and no ad content. Weaknesses are thin treatment of the Count and Climb chapters, a few over-reaching or loosely supported claims, and a slight overlap between the verdict and the plate above it.",
+          "passed_checks": [
+            "Opening hook (hero stats, 'The Question' plate with the 25 ns/day, 2.7 km and superposition setup) is covered",
+            "Chapters appear in video order: Clock, Climb, Count",
+            "Real ending uses the final-3-minute payoff: 2.885e-13 s/s, 'no evidence that says no', the millionth-of-slope goal, 100 ppm vs 10 ppm, secret final digits, and the next step of a link to space",
+            "Causal bridges between sections ('Finding the failure needs a far better clock', 'So the clock has to climb', 'No electronics can count light this fast', 'Now the slope can be compared with Einstein')",
+            "No NordVPN or Ingenious promo content appears",
+            "The closing 'Einstein is still right' is not a recycled hook; it resolves the opening question"
+          ],
+          "failed_checks": [
+            "Climb chapter omits the Perth helicopter's role in motivating the link problem, and the optical-fiber and 80 km link segments",
+            "The Count chapter is compressed: it has no coverage of the tuning-fork or beat-note build-up before the comb",
+            "The verdict repeats content from the Verdict plate (p5) in the footer, so the ending is somewhat redundant",
+            "Some wording over-claims: 'the theory must fail somewhere' and 'Einstein is still right' go beyond the cautious 'no evidence that says no, still analyzing'"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "Slide 1 'The Question' (1:00) caption",
+              "issue": "States 'the theory must fail somewhere'. The transcript says gravity theory will stop working at a quantum scale and is silent on superposition. 'Must fail somewhere' is a stronger, loosely paraphrased claim.",
+              "fix": "Say 'general relativity is expected to break down at quantum scales; the experiment looks for a correction.'"
+            },
+            {
+              "severity": "medium",
+              "location": "Footer verdict 'Einstein is still right.' (34:27)",
+              "issue": "The headline is more definitive than the source, where the scientist says 'yes' but is still analyzing the data. It also stamps 34:27, the video end, which falls in the credits/promo segment.",
+              "fix": "Headline with 'No evidence against Einstein yet' and timestamp it at about 32:09."
+            },
+            {
+              "severity": "low",
+              "location": "Ch.2 plate 'Hauling a Clock to 4,326 Meters'",
+              "issue": "The Perth helicopter test is shown as a minor inset. The rationale for the link challenge (clouds, turbulence, tip-tilt tracking) is thin, and the 'heated tent' and '5 MHz' details are not clearly supported by the transcript excerpt.",
+              "fix": "Add a short but/therefore caption: air turbulence distorts the beam, so mirrors must track fast."
+            },
+            {
+              "severity": "low",
+              "location": "Ch.3 'A Frequency Comb Counts Light'",
+              "issue": "The leap from 'no electronics can count' to the comb skips the beat-note and ruler reasoning (28:24-29:23).",
+              "fix": "Add one line on the beat-note limitation and the need for a ruler spanning microwave to optical."
+            },
+            {
+              "severity": "low",
+              "location": "Chapter 1 plate time stamp 7:56 and the timing-offset chart",
+              "issue": "The chart shows an illustrative timing line with specific numbers ('LO phase: 8.930 140 811 ns', picosecond ticks) that read as real data. The plot may be illustrated rather than sourced.",
+              "fix": "Label it as illustrative or remove the invented-looking figures."
+            }
+          ],
+          "evidence": [
+            "Slide 1 hero: 'Testing Einstein With Two Clocks and a Mountain'; stats 2.7 km, 518 trillion, 4,326 m, 2.89e-13",
+            "'The Question · 1:00' plate: '+25 ns/day', 'One particle, two places'",
+            "Bridge text: 'Finding the failure needs a far better clock', 'So the clock has to climb', 'No electronics can count light this fast', 'Now the slope can be compared with Einstein'",
+            "'The Verdict · 31:23' plate: 'Predicted: 2.885 × 10⁻¹³', 'We have no evidence that says no', 'Next: link to space'",
+            "Footer: 'Einstein is still right.' plus three takeaways at 0:43, 32:19, 33:17",
+            "No NordVPN or Ingenious content appears in any band"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 80.0,
+              "summary": "The infographic covers the full arc from hook through Clock, Climb and Count to a real ending drawn from the final minutes. It has clear but/therefore connectors and no ad content. Weaknesses are thin treatment of the Count and Climb chapters, a few over-reaching or loosely supported claims, and a slight overlap between the verdict and the plate above it.",
+              "passed_checks": [
+                "Opening hook (hero stats, 'The Question' plate with the 25 ns/day, 2.7 km and superposition setup) is covered",
+                "Chapters appear in video order: Clock, Climb, Count",
+                "Real ending uses the final-3-minute payoff: 2.885e-13 s/s, 'no evidence that says no', the millionth-of-slope goal, 100 ppm vs 10 ppm, secret final digits, and the next step of a link to space",
+                "Causal bridges between sections ('Finding the failure needs a far better clock', 'So the clock has to climb', 'No electronics can count light this fast', 'Now the slope can be compared with Einstein')",
+                "No NordVPN or Ingenious promo content appears",
+                "The closing 'Einstein is still right' is not a recycled hook; it resolves the opening question"
+              ],
+              "failed_checks": [
+                "Climb chapter omits the Perth helicopter's role in motivating the link problem, and the optical-fiber and 80 km link segments",
+                "The Count chapter is compressed: it has no coverage of the tuning-fork or beat-note build-up before the comb",
+                "The verdict repeats content from the Verdict plate (p5) in the footer, so the ending is somewhat redundant",
+                "Some wording over-claims: 'the theory must fail somewhere' and 'Einstein is still right' go beyond the cautious 'no evidence that says no, still analyzing'"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "Slide 1 'The Question' (1:00) caption",
+                  "issue": "States 'the theory must fail somewhere'. The transcript says gravity theory will stop working at a quantum scale and is silent on superposition. 'Must fail somewhere' is a stronger, loosely paraphrased claim.",
+                  "fix": "Say 'general relativity is expected to break down at quantum scales; the experiment looks for a correction.'"
+                },
+                {
+                  "severity": "medium",
+                  "location": "Footer verdict 'Einstein is still right.' (34:27)",
+                  "issue": "The headline is more definitive than the source, where the scientist says 'yes' but is still analyzing the data. It also stamps 34:27, the video end, which falls in the credits/promo segment.",
+                  "fix": "Headline with 'No evidence against Einstein yet' and timestamp it at about 32:09."
+                },
+                {
+                  "severity": "low",
+                  "location": "Ch.2 plate 'Hauling a Clock to 4,326 Meters'",
+                  "issue": "The Perth helicopter test is shown as a minor inset. The rationale for the link challenge (clouds, turbulence, tip-tilt tracking) is thin, and the 'heated tent' and '5 MHz' details are not clearly supported by the transcript excerpt.",
+                  "fix": "Add a short but/therefore caption: air turbulence distorts the beam, so mirrors must track fast."
+                },
+                {
+                  "severity": "low",
+                  "location": "Ch.3 'A Frequency Comb Counts Light'",
+                  "issue": "The leap from 'no electronics can count' to the comb skips the beat-note and ruler reasoning (28:24-29:23).",
+                  "fix": "Add one line on the beat-note limitation and the need for a ruler spanning microwave to optical."
+                },
+                {
+                  "severity": "low",
+                  "location": "Chapter 1 plate time stamp 7:56 and the timing-offset chart",
+                  "issue": "The chart shows an illustrative timing line with specific numbers ('LO phase: 8.930 140 811 ns', picosecond ticks) that read as real data. The plot may be illustrated rather than sourced.",
+                  "fix": "Label it as illustrative or remove the invented-looking figures."
+                }
+              ],
+              "evidence": [
+                "Slide 1 hero: 'Testing Einstein With Two Clocks and a Mountain'; stats 2.7 km, 518 trillion, 4,326 m, 2.89e-13",
+                "'The Question · 1:00' plate: '+25 ns/day', 'One particle, two places'",
+                "Bridge text: 'Finding the failure needs a far better clock', 'So the clock has to climb', 'No electronics can count light this fast', 'Now the slope can be compared with Einstein'",
+                "'The Verdict · 31:23' plate: 'Predicted: 2.885 × 10⁻¹³', 'We have no evidence that says no', 'Next: link to space'",
+                "Footer: 'Einstein is still right.' plus three takeaways at 0:43, 32:19, 33:17",
+                "No NordVPN or Ingenious content appears in any band"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 19.79
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 19.9
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 58.0,
+          "summary": "Typography is strong overall, but there are several visible defects. The \"+25 ns/day\" tag is clipped at both edges. The \"2.7 km\" label is low-contrast and sits on the arrow. The \"short bar\" placeholder text is left in. The 2.885×10⁻¹³ label crosses the chart line. Band seams repeat content. Several overlays collide with the text and cards behind them. The DOM check reported zero violations, but the rendered pixels show real problems.",
+          "passed_checks": [
+            "Main headings are large, high-contrast cream on red and clearly legible",
+            "Stat blocks in band 1 have clear hierarchy",
+            "Frequency comb diagram in band 4 is clean, with no overlapping ticks",
+            "Numbered list in band 5 has good spacing",
+            "Cards generally have no clipped borders"
+          ],
+          "failed_checks": [
+            "Text overlaps",
+            "Clipping of tag text",
+            "Contrast of the 2.7 km label",
+            "Placeholder text left in",
+            "Label crossing chart line",
+            "Small captions"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Band 1, '+25 ns/day' tag",
+              "issue": "Text touches or clips the left and right edges of the yellow tag, with no padding.",
+              "fix": "Add horizontal padding or widen the tag."
+            },
+            {
+              "severity": "high",
+              "location": "Band 1, '2.7 km' label",
+              "issue": "Pale, thin text sits over the yellow/orange terrain and the arrow shaft runs into it. It is nearly illegible.",
+              "fix": "Move the label beside the arrow and use dark, bold text or a backing pill."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 2, 'Ticks per second' card",
+              "issue": "A 'short bar' placeholder label is visible, and the cesium bar is a tiny stub with a wavy line over the ytterbium bar.",
+              "fix": "Remove the placeholder text and label the bars properly."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 4, 'Timing offset vs time' chart",
+              "issue": "The '2.885 × 10⁻¹³ s/s' label sits on the line and the gridline. The y-axis values 200 and 100 jump to -100 and -200 without a 0 tick, and the axis caption collides with the footers.",
+              "fix": "Move the label off the line, add a 0 tick, and space out the footers."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 3, Perth helicopter test panel",
+              "issue": "The 'tip-tilt mirror' and 'lasers must match' text is cramped against the mirror glyph and the panel edge. The panel bleeds off the left edge.",
+              "fix": "Add padding and keep the panel inside the margins."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 3 to Band 4 seam, formula pill",
+              "issue": "The orange formula pill is cut at the band boundary, so f(O) is clipped in band 3. Bands 1 and 2 also repeat the same paragraph and formula chip.",
+              "fix": "Break bands between sections, not through the content."
+            },
+            {
+              "severity": "low",
+              "location": "Band 2, small captions and footnotes",
+              "issue": "Footnotes and diagram labels are about 12 px and hard to read, for example the asterisk note on the dark card.",
+              "fix": "Increase the size to at least 14 px."
+            },
+            {
+              "severity": "low",
+              "location": "Band 4, 'Locked In' header",
+              "issue": "The blue wedge cuts across the title and the descender of 'Holds', and the subtitle butts against the hero edge.",
+              "fix": "Move the decoration away from the title and add spacing below the hero."
+            }
+          ],
+          "evidence": [
+            "Band 1 y≈975: '+25 ns/day' text touches the tag edges.",
+            "Band 1 y≈1320: '2.7 km' in faint cream sits over the yellow terrain and arrow.",
+            "Band 2 y≈903: 'short bar' placeholder label.",
+            "Band 4 y≈1675: '2.885 × 10⁻¹³ s/s' crosses the chart's gridline area.",
+            "Band 3 y≈1900 and Band 4 y≈230: formula pill split across the band seam.",
+            "Band 3 y≈970: Perth panel text is crowded and the panel extends past the left edge."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 58.0,
+              "summary": "Typography is strong overall, but there are several visible defects. The \"+25 ns/day\" tag is clipped at both edges. The \"2.7 km\" label is low-contrast and sits on the arrow. The \"short bar\" placeholder text is left in. The 2.885×10⁻¹³ label crosses the chart line. Band seams repeat content. Several overlays collide with the text and cards behind them. The DOM check reported zero violations, but the rendered pixels show real problems.",
+              "passed_checks": [
+                "Main headings are large, high-contrast cream on red and clearly legible",
+                "Stat blocks in band 1 have clear hierarchy",
+                "Frequency comb diagram in band 4 is clean, with no overlapping ticks",
+                "Numbered list in band 5 has good spacing",
+                "Cards generally have no clipped borders"
+              ],
+              "failed_checks": [
+                "Text overlaps",
+                "Clipping of tag text",
+                "Contrast of the 2.7 km label",
+                "Placeholder text left in",
+                "Label crossing chart line",
+                "Small captions"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Band 1, '+25 ns/day' tag",
+                  "issue": "Text touches or clips the left and right edges of the yellow tag, with no padding.",
+                  "fix": "Add horizontal padding or widen the tag."
+                },
+                {
+                  "severity": "high",
+                  "location": "Band 1, '2.7 km' label",
+                  "issue": "Pale, thin text sits over the yellow/orange terrain and the arrow shaft runs into it. It is nearly illegible.",
+                  "fix": "Move the label beside the arrow and use dark, bold text or a backing pill."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 2, 'Ticks per second' card",
+                  "issue": "A 'short bar' placeholder label is visible, and the cesium bar is a tiny stub with a wavy line over the ytterbium bar.",
+                  "fix": "Remove the placeholder text and label the bars properly."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 4, 'Timing offset vs time' chart",
+                  "issue": "The '2.885 × 10⁻¹³ s/s' label sits on the line and the gridline. The y-axis values 200 and 100 jump to -100 and -200 without a 0 tick, and the axis caption collides with the footers.",
+                  "fix": "Move the label off the line, add a 0 tick, and space out the footers."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 3, Perth helicopter test panel",
+                  "issue": "The 'tip-tilt mirror' and 'lasers must match' text is cramped against the mirror glyph and the panel edge. The panel bleeds off the left edge.",
+                  "fix": "Add padding and keep the panel inside the margins."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 3 to Band 4 seam, formula pill",
+                  "issue": "The orange formula pill is cut at the band boundary, so f(O) is clipped in band 3. Bands 1 and 2 also repeat the same paragraph and formula chip.",
+                  "fix": "Break bands between sections, not through the content."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 2, small captions and footnotes",
+                  "issue": "Footnotes and diagram labels are about 12 px and hard to read, for example the asterisk note on the dark card.",
+                  "fix": "Increase the size to at least 14 px."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 4, 'Locked In' header",
+                  "issue": "The blue wedge cuts across the title and the descender of 'Holds', and the subtitle butts against the hero edge.",
+                  "fix": "Move the decoration away from the title and add spacing below the hero."
+                }
+              ],
+              "evidence": [
+                "Band 1 y≈975: '+25 ns/day' text touches the tag edges.",
+                "Band 1 y≈1320: '2.7 km' in faint cream sits over the yellow terrain and arrow.",
+                "Band 2 y≈903: 'short bar' placeholder label.",
+                "Band 4 y≈1675: '2.885 × 10⁻¹³ s/s' crosses the chart's gridline area.",
+                "Band 3 y≈1900 and Band 4 y≈230: formula pill split across the band seam.",
+                "Band 3 y≈970: Perth panel text is crowded and the panel extends past the left edge."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 18.56
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 18.67
+        },
+        "diagram_fidelity": {
+          "axis": "diagram_fidelity",
+          "label": "Redrawn Diagrams",
+          "title": "Redrawn Diagram Fidelity",
+          "group": "content",
+          "score": 66.0,
+          "summary": "The redrawn comb diagram follows the hand-drawn source well, and the laser/sine panel loosely follows its frame. Other diagrams show real accuracy and legibility faults. The timing chart has a broken y-axis, and the 56,000× bar comparison is not to scale. The mountain scene and several labels are invented or collide with other elements.",
+          "passed_checks": [
+            "Frequency comb diagram has the right structure: intensity vs frequency, f(R) on the left, f(O) on the right, n bracket, f_rep spacing, f_beat arrow, and the equation f(O)=(n·f_rep)+f_beat.",
+            "The carrier-envelope offset footnote is kept, as in the source frame.",
+            "The laser panel keeps the LASER box, sine wave, orange dot, and the 518,295,836,590,863.6 = 1 second text.",
+            "Key numbers (4,326 m, 2.885×10⁻¹³, 5 MHz, ~1 m) match the transcript and artifact text."
+          ],
+          "failed_checks": [
+            "Timing offset chart axis is broken: it runs 200, 100, -100, -200 with no zero, and the spacing is uneven.",
+            "The unit line 'Picoseconds · 5 ns · 52 ps · 517 ps' is garbled. It mixes ns and ps, and 'Timing error (s) (×1×10⁻¹⁵)' is confusing.",
+            "The 56,000× comparison is drawn with a 'short bar' label and a tiny swatch. The Yb bar is not shown at scale, and 'short bar' reads as leftover placeholder text.",
+            "The '2.7 km' label is faint and sits on the yellow band. The '+25 ns/day' tag clips its text at the edges.",
+            "The mountain scene invents elements: a sun, orange triangles, and a summit hut. The Denver rooftop beam is plausible, but the layout is decorative.",
+            "The 'PERTH HELICOPTER TEST' inset is cramped and overlaps the mountain art.",
+            "The optical lattice is only a small wavy line with dots, which is much simpler than the source frame. The oven '300 m/s' figure is unsupported in the excerpt.",
+            "The hero pinwheel and the sun/wave footer art are decorative shapes with no meaning.",
+            "The precision ladder bars (~100 ppm vs ~10 ppm) are not in the source frames. The same data is repeated in the verdict bars."
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Band 4, timing offset vs time chart",
+              "issue": "The y-axis jumps from 100 to -100 with no zero. The unit line is garbled and the plotted line is unexplained.",
+              "fix": "Use a linear axis with 0 shown and one unit (ps). Label the x-axis in time. Remove the garbled caption."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 2, ticks per second bars",
+              "issue": "'short bar' is placeholder text, and the 56,000× ratio is not drawn to scale.",
+              "fix": "Remove the placeholder label and use a log scale or an explicit broken-scale marker."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 1, Boulder/Mountain diagram",
+              "issue": "The '2.7 km' label is low contrast, and the '+25 ns/day' tag is clipped.",
+              "fix": "Make the label solid and high contrast, and pad the tag."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 3, mountain scene",
+              "issue": "Invented decoration (sun, triangles) and a cramped inset that overlaps the art.",
+              "fix": "Remove the decorative shapes and place the inset in its own area."
+            },
+            {
+              "severity": "low",
+              "location": "Band 2, lattice/oven strip",
+              "issue": "A simplistic schematic that does not match the lattice diagram frame. The oven speed is unsupported.",
+              "fix": "Draw an optical lattice with trapped Yb atoms, as in the source frame."
+            }
+          ],
+          "evidence": [
+            "Band 4: the comb diagram matches the hand-drawn frame C06F5 (n bracket, f_rep, f_beat, f(R), f(O)).",
+            "Band 4: timing chart y-axis labels read 200, 100, -100, -200, and the caption reads 'Picoseconds · 5 ns · 52 ps · 517 ps'.",
+            "Band 2: the cesium swatch is labeled 'short bar', and the Yb bar is a full-width bar with a wave on it.",
+            "Band 1: '+25 ns/day' is clipped at the tag edges, and '2.7 km' is faint on the yellow band.",
+            "Band 3: a sun and triangles appear in the mountain scene, and the Perth inset sits on top of the mountain art."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "The redrawn comb diagram follows the hand-drawn source well, and the laser/sine panel loosely follows its frame. Other diagrams show real accuracy and legibility faults. The timing chart has a broken y-axis, and the 56,000× bar comparison is not to scale. The mountain scene and several labels are invented or collide with other elements.",
+              "passed_checks": [
+                "Frequency comb diagram has the right structure: intensity vs frequency, f(R) on the left, f(O) on the right, n bracket, f_rep spacing, f_beat arrow, and the equation f(O)=(n·f_rep)+f_beat.",
+                "The carrier-envelope offset footnote is kept, as in the source frame.",
+                "The laser panel keeps the LASER box, sine wave, orange dot, and the 518,295,836,590,863.6 = 1 second text.",
+                "Key numbers (4,326 m, 2.885×10⁻¹³, 5 MHz, ~1 m) match the transcript and artifact text."
+              ],
+              "failed_checks": [
+                "Timing offset chart axis is broken: it runs 200, 100, -100, -200 with no zero, and the spacing is uneven.",
+                "The unit line 'Picoseconds · 5 ns · 52 ps · 517 ps' is garbled. It mixes ns and ps, and 'Timing error (s) (×1×10⁻¹⁵)' is confusing.",
+                "The 56,000× comparison is drawn with a 'short bar' label and a tiny swatch. The Yb bar is not shown at scale, and 'short bar' reads as leftover placeholder text.",
+                "The '2.7 km' label is faint and sits on the yellow band. The '+25 ns/day' tag clips its text at the edges.",
+                "The mountain scene invents elements: a sun, orange triangles, and a summit hut. The Denver rooftop beam is plausible, but the layout is decorative.",
+                "The 'PERTH HELICOPTER TEST' inset is cramped and overlaps the mountain art.",
+                "The optical lattice is only a small wavy line with dots, which is much simpler than the source frame. The oven '300 m/s' figure is unsupported in the excerpt.",
+                "The hero pinwheel and the sun/wave footer art are decorative shapes with no meaning.",
+                "The precision ladder bars (~100 ppm vs ~10 ppm) are not in the source frames. The same data is repeated in the verdict bars."
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Band 4, timing offset vs time chart",
+                  "issue": "The y-axis jumps from 100 to -100 with no zero. The unit line is garbled and the plotted line is unexplained.",
+                  "fix": "Use a linear axis with 0 shown and one unit (ps). Label the x-axis in time. Remove the garbled caption."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 2, ticks per second bars",
+                  "issue": "'short bar' is placeholder text, and the 56,000× ratio is not drawn to scale.",
+                  "fix": "Remove the placeholder label and use a log scale or an explicit broken-scale marker."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 1, Boulder/Mountain diagram",
+                  "issue": "The '2.7 km' label is low contrast, and the '+25 ns/day' tag is clipped.",
+                  "fix": "Make the label solid and high contrast, and pad the tag."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 3, mountain scene",
+                  "issue": "Invented decoration (sun, triangles) and a cramped inset that overlaps the art.",
+                  "fix": "Remove the decorative shapes and place the inset in its own area."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 2, lattice/oven strip",
+                  "issue": "A simplistic schematic that does not match the lattice diagram frame. The oven speed is unsupported.",
+                  "fix": "Draw an optical lattice with trapped Yb atoms, as in the source frame."
+                }
+              ],
+              "evidence": [
+                "Band 4: the comb diagram matches the hand-drawn frame C06F5 (n bracket, f_rep, f_beat, f(R), f(O)).",
+                "Band 4: timing chart y-axis labels read 200, 100, -100, -200, and the caption reads 'Picoseconds · 5 ns · 52 ps · 517 ps'.",
+                "Band 2: the cesium swatch is labeled 'short bar', and the Yb bar is a full-width bar with a wave on it.",
+                "Band 1: '+25 ns/day' is clipped at the tag edges, and '2.7 km' is faint on the yellow band.",
+                "Band 3: a sun and triangles appear in the mountain scene, and the Perth inset sits on top of the mountain art."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 19.49
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 19.6
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 66.0,
+          "summary": "The palette and cut-paper language clearly come from the Veritasium chapter-card world. These carry over: brick red, mustard sun, teal, navy, purple and the pinwheel. So do the layered paper hills, the clock and the serif titles. The execution is flat vector with drop shadows, so it lacks the real paper grain and the physical layering of the reference. The anti-slop purity is compromised. The page uses monospace timestamp eyebrows (\"ARGUMENT · 34:27\", \"CH.1 · THE CLOCK · 7:56\") throughout. It also has a 2x2 KPI stat grid in the first band, underlined timestamp links in the takeaway list, and sterile rounded dark and navy panels. There are visible content bugs, including a literal \"short bar\" label, a \"2.7 km\" label that is nearly invisible on the chart, and a rocket emoji. It reads as a themed dashboard more than the same production team's diorama.",
+          "passed_checks": [
+            "Palette matches the reference: brick red, mustard, teal, navy, purple, lime pinwheel",
+            "Serif chapter titles in cream echo the card typography",
+            "Layered paper-hill dividers, sun and clock motifs recur",
+            "Torn paper and sticky-note callouts add some tactile feel",
+            "Dark and warm-red polarity is consistent with the reference"
+          ],
+          "failed_checks": [
+            "Monospace timestamp eyebrows on every section (34:27, 1:00, 7:56, 13:47, 31:23)",
+            "2x2 KPI stat grid in the hero band",
+            "Rounded sterile panels (navy 'Ticks per second', black laser box, maroon cards) with soft UI shadows",
+            "Surface texture is flat vector with no paper grain, unlike the photographed cut-paper",
+            "Underlined timestamp links 0:43 / 32:19 / 33:17 in the numbered takeaway list",
+            "Placeholder 'short bar' text and an emoji rocket"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "Section eyebrows throughout",
+              "issue": "Monospace timestamp labels such as 'ARGUMENT · 34:27' and 'CH.2 THE CLIMB · 13:47' are the dashboard-style tell the rubric penalizes.",
+              "fix": "Remove the timestamps and use serif chapter labels like 'Chapter 2: The Climb', as the reference does."
+            },
+            {
+              "severity": "high",
+              "location": "Band 1 stat grid",
+              "issue": "The 2x2 grid of KPI stats (2.7 km, 518 trillion, 4,326 m, 2.89e-13) with gold left rules is a metric-tile layout.",
+              "fix": "Fold the numbers into the illustration as paper tags, or into the prose."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 2 ticks-per-second panel",
+              "issue": "Navy rounded UI card with a leftover 'short bar' label and a mono header. It looks like a SaaS widget.",
+              "fix": "Redraw it as a torn-paper strip with a real label and no rounded UI card."
+            },
+            {
+              "severity": "medium",
+              "location": "Band 1 chart",
+              "issue": "The '2.7 km' label is pale and unreadable against the yellow band, and the '+25 ns/day' tag clips its text edges.",
+              "fix": "Use a dark or cream label on a paper tag with proper padding."
+            },
+            {
+              "severity": "medium",
+              "location": "Overall surface",
+              "issue": "Flat vector with CSS shadows. There is no paper grain, no fibre texture and no stacked-layer depth like the reference.",
+              "fix": "Add a paper-grain texture and layered cut edges with soft contact shadows."
+            },
+            {
+              "severity": "low",
+              "location": "Band 5 takeaway list",
+              "issue": "Underlined timestamp links and a rocket emoji with mono 'Next: link to space' feel templated.",
+              "fix": "Drop the timestamps and the emoji."
+            }
+          ],
+          "evidence": [
+            "Band 1: 'ARGUMENT · 34:27' and 'THE QUESTION · 1:00' in monospace; 2x2 stat grid under the title",
+            "Band 2: navy 'TICKS PER SECOND' card containing the stray text 'short bar'",
+            "Band 3: mountain diorama with purple/maroon layered hills and a sun matches the reference palette",
+            "Band 4: mustard sun and teal slope on the Verdict header echo the chapter cards",
+            "Band 5: numbered list with underlined 0:43 / 32:19 / 33:17 timestamps; rocket emoji"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "The palette and cut-paper language clearly come from the Veritasium chapter-card world. These carry over: brick red, mustard sun, teal, navy, purple and the pinwheel. So do the layered paper hills, the clock and the serif titles. The execution is flat vector with drop shadows, so it lacks the real paper grain and the physical layering of the reference. The anti-slop purity is compromised. The page uses monospace timestamp eyebrows (\"ARGUMENT · 34:27\", \"CH.1 · THE CLOCK · 7:56\") throughout. It also has a 2x2 KPI stat grid in the first band, underlined timestamp links in the takeaway list, and sterile rounded dark and navy panels. There are visible content bugs, including a literal \"short bar\" label, a \"2.7 km\" label that is nearly invisible on the chart, and a rocket emoji. It reads as a themed dashboard more than the same production team's diorama.",
+              "passed_checks": [
+                "Palette matches the reference: brick red, mustard, teal, navy, purple, lime pinwheel",
+                "Serif chapter titles in cream echo the card typography",
+                "Layered paper-hill dividers, sun and clock motifs recur",
+                "Torn paper and sticky-note callouts add some tactile feel",
+                "Dark and warm-red polarity is consistent with the reference"
+              ],
+              "failed_checks": [
+                "Monospace timestamp eyebrows on every section (34:27, 1:00, 7:56, 13:47, 31:23)",
+                "2x2 KPI stat grid in the hero band",
+                "Rounded sterile panels (navy 'Ticks per second', black laser box, maroon cards) with soft UI shadows",
+                "Surface texture is flat vector with no paper grain, unlike the photographed cut-paper",
+                "Underlined timestamp links 0:43 / 32:19 / 33:17 in the numbered takeaway list",
+                "Placeholder 'short bar' text and an emoji rocket"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "Section eyebrows throughout",
+                  "issue": "Monospace timestamp labels such as 'ARGUMENT · 34:27' and 'CH.2 THE CLIMB · 13:47' are the dashboard-style tell the rubric penalizes.",
+                  "fix": "Remove the timestamps and use serif chapter labels like 'Chapter 2: The Climb', as the reference does."
+                },
+                {
+                  "severity": "high",
+                  "location": "Band 1 stat grid",
+                  "issue": "The 2x2 grid of KPI stats (2.7 km, 518 trillion, 4,326 m, 2.89e-13) with gold left rules is a metric-tile layout.",
+                  "fix": "Fold the numbers into the illustration as paper tags, or into the prose."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 2 ticks-per-second panel",
+                  "issue": "Navy rounded UI card with a leftover 'short bar' label and a mono header. It looks like a SaaS widget.",
+                  "fix": "Redraw it as a torn-paper strip with a real label and no rounded UI card."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Band 1 chart",
+                  "issue": "The '2.7 km' label is pale and unreadable against the yellow band, and the '+25 ns/day' tag clips its text edges.",
+                  "fix": "Use a dark or cream label on a paper tag with proper padding."
+                },
+                {
+                  "severity": "medium",
+                  "location": "Overall surface",
+                  "issue": "Flat vector with CSS shadows. There is no paper grain, no fibre texture and no stacked-layer depth like the reference.",
+                  "fix": "Add a paper-grain texture and layered cut edges with soft contact shadows."
+                },
+                {
+                  "severity": "low",
+                  "location": "Band 5 takeaway list",
+                  "issue": "Underlined timestamp links and a rocket emoji with mono 'Next: link to space' feel templated.",
+                  "fix": "Drop the timestamps and the emoji."
+                }
+              ],
+              "evidence": [
+                "Band 1: 'ARGUMENT · 34:27' and 'THE QUESTION · 1:00' in monospace; 2x2 stat grid under the title",
+                "Band 2: navy 'TICKS PER SECOND' card containing the stray text 'short bar'",
+                "Band 3: mountain diorama with purple/maroon layered hills and a sun matches the reference palette",
+                "Band 4: mustard sun and teal slope on the Verdict header echo the chapter cards",
+                "Band 5: numbered list with underlined 0:43 / 32:19 / 33:17 timestamps; rocket emoji"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 19.48
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 19.6
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "Band 1, '+25 ns/day' tag",
+          "issue": "Text touches or clips the left and right edges of the yellow tag, with no padding.",
+          "fix": "Add horizontal padding or widen the tag.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Band 1, '2.7 km' label",
+          "issue": "Pale, thin text sits over the yellow/orange terrain and the arrow shaft runs into it. It is nearly illegible.",
+          "fix": "Move the label beside the arrow and use dark, bold text or a backing pill.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "Band 4, timing offset vs time chart",
+          "issue": "The y-axis jumps from 100 to -100 with no zero. The unit line is garbled and the plotted line is unexplained.",
+          "fix": "Use a linear axis with 0 shown and one unit (ps). Label the x-axis in time. Remove the garbled caption.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "high",
+          "location": "Section eyebrows throughout",
+          "issue": "Monospace timestamp labels such as 'ARGUMENT · 34:27' and 'CH.2 THE CLIMB · 13:47' are the dashboard-style tell the rubric penalizes.",
+          "fix": "Remove the timestamps and use serif chapter labels like 'Chapter 2: The Climb', as the reference does.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "high",
+          "location": "Band 1 stat grid",
+          "issue": "The 2x2 grid of KPI stats (2.7 km, 518 trillion, 4,326 m, 2.89e-13) with gold left rules is a metric-tile layout.",
+          "fix": "Fold the numbers into the illustration as paper tags, or into the prose.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Slide 1 'The Question' (1:00) caption",
+          "issue": "States 'the theory must fail somewhere'. The transcript says gravity theory will stop working at a quantum scale and is silent on superposition. 'Must fail somewhere' is a stronger, loosely paraphrased claim.",
+          "fix": "Say 'general relativity is expected to break down at quantum scales; the experiment looks for a correction.'",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Footer verdict 'Einstein is still right.' (34:27)",
+          "issue": "The headline is more definitive than the source, where the scientist says 'yes' but is still analyzing the data. It also stamps 34:27, the video end, which falls in the credits/promo segment.",
+          "fix": "Headline with 'No evidence against Einstein yet' and timestamp it at about 32:09.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 2, 'Ticks per second' card",
+          "issue": "A 'short bar' placeholder label is visible, and the cesium bar is a tiny stub with a wavy line over the ytterbium bar.",
+          "fix": "Remove the placeholder text and label the bars properly.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 4, 'Timing offset vs time' chart",
+          "issue": "The '2.885 × 10⁻¹³ s/s' label sits on the line and the gridline. The y-axis values 200 and 100 jump to -100 and -200 without a 0 tick, and the axis caption collides with the footers.",
+          "fix": "Move the label off the line, add a 0 tick, and space out the footers.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 3, Perth helicopter test panel",
+          "issue": "The 'tip-tilt mirror' and 'lasers must match' text is cramped against the mirror glyph and the panel edge. The panel bleeds off the left edge.",
+          "fix": "Add padding and keep the panel inside the margins.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 3 to Band 4 seam, formula pill",
+          "issue": "The orange formula pill is cut at the band boundary, so f(O) is clipped in band 3. Bands 1 and 2 also repeat the same paragraph and formula chip.",
+          "fix": "Break bands between sections, not through the content.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 2, ticks per second bars",
+          "issue": "'short bar' is placeholder text, and the 56,000× ratio is not drawn to scale.",
+          "fix": "Remove the placeholder label and use a log scale or an explicit broken-scale marker.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1, Boulder/Mountain diagram",
+          "issue": "The '2.7 km' label is low contrast, and the '+25 ns/day' tag is clipped.",
+          "fix": "Make the label solid and high contrast, and pad the tag.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 3, mountain scene",
+          "issue": "Invented decoration (sun, triangles) and a cramped inset that overlaps the art.",
+          "fix": "Remove the decorative shapes and place the inset in its own area.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 2 ticks-per-second panel",
+          "issue": "Navy rounded UI card with a leftover 'short bar' label and a mono header. It looks like a SaaS widget.",
+          "fix": "Redraw it as a torn-paper strip with a real label and no rounded UI card.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Band 1 chart",
+          "issue": "The '2.7 km' label is pale and unreadable against the yellow band, and the '+25 ns/day' tag clips its text edges.",
+          "fix": "Use a dark or cream label on a paper tag with proper padding.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "Overall surface",
+          "issue": "Flat vector with CSS shadows. There is no paper grain, no fibre texture and no stacked-layer depth like the reference.",
+          "fix": "Add a paper-grain texture and layered cut edges with soft contact shadows.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "Ch.2 plate 'Hauling a Clock to 4,326 Meters'",
+          "issue": "The Perth helicopter test is shown as a minor inset. The rationale for the link challenge (clouds, turbulence, tip-tilt tracking) is thin, and the 'heated tent' and '5 MHz' details are not clearly supported by the transcript excerpt.",
+          "fix": "Add a short but/therefore caption: air turbulence distorts the beam, so mirrors must track fast.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Ch.3 'A Frequency Comb Counts Light'",
+          "issue": "The leap from 'no electronics can count' to the comb skips the beat-note and ruler reasoning (28:24-29:23).",
+          "fix": "Add one line on the beat-note limitation and the need for a ruler spanning microwave to optical.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Chapter 1 plate time stamp 7:56 and the timing-offset chart",
+          "issue": "The chart shows an illustrative timing line with specific numbers ('LO phase: 8.930 140 811 ns', picosecond ticks) that read as real data. The plot may be illustrated rather than sourced.",
+          "fix": "Label it as illustrative or remove the invented-looking figures.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "Band 2, small captions and footnotes",
+          "issue": "Footnotes and diagram labels are about 12 px and hard to read, for example the asterisk note on the dark card.",
+          "fix": "Increase the size to at least 14 px.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 4, 'Locked In' header",
+          "issue": "The blue wedge cuts across the title and the descender of 'Holds', and the subtitle butts against the hero edge.",
+          "fix": "Move the decoration away from the title and add spacing below the hero.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "Band 2, lattice/oven strip",
+          "issue": "A simplistic schematic that does not match the lattice diagram frame. The oven speed is unsupported.",
+          "fix": "Draw an optical lattice with trapped Yb atoms, as in the source frame.",
+          "axis": "diagram_fidelity",
+          "axis_label": "Redrawn Diagrams"
+        },
+        {
+          "severity": "low",
+          "location": "Band 5 takeaway list",
+          "issue": "Underlined timestamp links and a rocket emoji with mono 'Next: link to space' feel templated.",
+          "fix": "Drop the timestamps and the emoji.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "infographic",
+        "images": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_5.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_5.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_1.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_2.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_3.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_4.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/infographic/band_5.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+        "visible_text": "[p_hero] Argument · 34:27 Testing Einstein With Two Clocks and a Mountain NIST compares ytterbium clocks 2.7 km apart to look for cracks in relativity 2.7 km Height gap between the two clocks 518 trillion Ytterbium ticks per second 4,326 m Summit of Mount Blue Sky 2.89 × 10⁻¹³ Predicted rate difference (s/s)\n[p1] The Question · 1:00 Gravity Is Mostly Time Stretching Relativity says the mountain clock gains about 25 ns per day. But it is silent on mass in superposition, so the theory must fail somewhere. Δh = 2.7 km → +25 ns / day Finding the failure needs a far better clock\n[p2] CH.1 · THE CLOCK · 7:56 From Cesium Microwaves to Ytterbium Light An optical ytterbium-171 clock ticks 518 trillion times a second. Laser cooling slows the atoms and an optical lattice traps them. So the clock has to climb\n[p3] CH.2 THE CLIMB · 13:47 Hauling a Clock to 4,326 Meters The team carries the clock to the Mount Blue Sky summit and beams its signal through the air to a rooftop near Denver. 4,326 m summit · 14,000 ft ~1 m beam width by Denver 5 MHz max laser mismatch LASER 518,295,836,590,863.6 = 1 second *Officially, a second is still 9,192,631,770 oscillations of cesium-133 (for now!) No electronics can count light this fast\n[p4] CH.3 · THE COUNT A Frequency Comb Counts Light No electronics can read 518 trillion oscillations per second directly. A comb of evenly spaced teeth, about 400,000 GHz wide, bridges light and microwaves. Hänsch & Hall, Nobel 2005 *carrier-envelope offset frequency omitted Now the slope can be compared with Einstein\n[p5] The Verdict · 31:23 Locked In: Einstein Still Holds The link locks and the time offset ramps as predicted. The team has no evidence against relativity and is still analyzing the data. Predicted: 2.885 × 10⁻¹³ seconds per second “We have no evidence that says no” 🚀 Next: link to space\n[p_footer] Verdict · Argument · 34:27 Einstein is still right. The link locked and the clocks drifted as predicted, at 2.885 × 10⁻¹³ s/s. So far there is “no evidence that says no.” The analysis continues, hunting for changes at a millionth of that slope. The final digits stay secret between the groups until they compare. 1 Gravity slows time Clocks closer to Earth's mass tick slower than clocks higher up. 0:43 2 Precision finds new physics Physicists are looking for a change of a millionth of the slope. 32:19 3 Next: space The next step is a clock link to space. 33:17",
+        "dom_hint": {
+          "passed": true,
+          "score": 10.0,
+          "violation_count": 0,
+          "failing_ids": [],
+          "violations": []
+        },
+        "manifest_summary": {
+          "style_name": "Cut-Paper Spacetime — Veritasium Chapter-Card Diorama",
+          "style_tier": "TIER_1_RICH_VIDEO",
+          "plate_count": 7
+        },
+        "warnings": []
+      },
+      "elapsed_s": 20.3,
+      "errors": []
+    },
+    "charts": {
+      "ok": true,
+      "vertical": "charts",
+      "judge_mode": "claude_sonnet",
+      "judges_used": [
+        "claude-sonnet-5-5"
+      ],
+      "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+      "content_score": 69.0,
+      "visual_score": 58.0,
+      "overall_score": 63.5,
+      "axes": {
+        "narrative_flow": {
+          "axis": "narrative_flow",
+          "label": "Narrative & Coverage",
+          "title": "Narrative Thread & Video Coverage",
+          "group": "content",
+          "score": 72.0,
+          "summary": "The set covers the video's thesis: the clock, the comb and the relativity result. It has no ad content and no entity-duplication errors. Chart 03 mixes sourced facts with a partly invented ladder, and chart 01 carries unsupported \"status\" claims. There are also layout glitches and a few weak timestamps.",
+          "passed_checks": [
+            "No [AD] contamination: no NordVPN or Ingenious content in any chart",
+            "No entity duplication: Boulder vs Mount Blue Sky appears once with no 4,000 m / 4,326 m split, and Cs vs Yb are distinct entities",
+            "chart_03 includes the climax: the offset 2.885e-13, 'no evidence that says no', the 100 ppm vs 10 ppm target, and the link to space as the next step",
+            "chart_01 numbers are grounded: 518 trillion oscillations and the 9,192,631,770 cesium figure; the 56,000x factor is stated at 07:51",
+            "chart_02 comb equation and the 267,200 modes / 20.12 THz figures match the video's explanation of the comb"
+          ],
+          "failed_checks": [
+            "chart_03 'ladder' puts a 'Quantum-gravity hunt: about one millionth of the slope' row as a rung. The video says new physics would show up at about a millionth of the slope, so this is a loose reading and is not a test sensitivity level",
+            "chart_01 'Status' row says 'Candidate for future redefinition' and 'Official definition of the second (for now)'. The transcript excerpts say cesium defines the second but never discuss redefinition, so this is unsupported",
+            "chart_01 does not show the 56,000x ratio that its takeaway headlines",
+            "chart_01 microwave vs optical row ('~10 GHz', '100 THz') is cited to 19:46. That is the satellite/atmosphere discussion, and the 400,000 GHz spectrum point is at 27:15",
+            "chart_03 manifest row is 'Timing error in picoseconds' (31:26), but the chart never shows a timing-error display"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "chart_03 'Sensitivity Ladder' header row",
+              "issue": "'SENSITIVITY TO PREDICTED SLOPE' collides with the 'STATUS' header, so the text overlaps and is garbled",
+              "fix": "Widen the columns or shorten the header to 'SENSITIVITY'."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_03 row 'Quantum-gravity hunt'",
+              "issue": "The row presents 'about one millionth of the slope' as a sensitivity rung and as a 'long-term aim'. The video only says a change at that level is what new physics would look like, and the sensitivity is already there",
+              "fix": "Reword it as the new-physics signature, or remove the row. Show the predicted offset 2.885e-13 and the 100 ppm vs 10 ppm contrast."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01 'Status' row",
+              "issue": "'Candidate for future redefinition' is an invented claim that does not appear in the transcript",
+              "fix": "Replace it with a grounded row, such as 'Optical frequency 56,000x higher', or an accuracy/stability row."
+            },
+            {
+              "severity": "low",
+              "location": "chart_01 bottom-right tag '518.29 trillion Hz'",
+              "issue": "The tag is clipped at the card edge and repeats the oscillation count already shown above it",
+              "fix": "Remove the tag or merge it into the Yb cell."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02 bottom area",
+              "issue": "The PRL paper citation is a small floating text line with no label. It reads as a stray note, and the date and paper details are not clearly spoken in the transcript",
+              "fix": "Label it 'Source' or drop it."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02 equation",
+              "issue": "The omitted carrier-envelope offset is not noted on the card, and the 'n' term is described loosely",
+              "fix": "Add a small note that the carrier-envelope offset is omitted, as in the video."
+            }
+          ],
+          "evidence": [
+            "chart_01: 'Cesium-133 (official) 9,192,631,770' vs 'Ytterbium 518,295,836,590,863.6 / ~518 trillion per second', consistent with the transcript at 13:22",
+            "chart_01: the 'Candidate for future redefinition' status cell has no transcript support",
+            "chart_02: 'f(O) = n·f_rep + f_beat' matches the narration at 30:15 ('tooth position number, multiplied by the repetition rate, plus the frequency of the beat note')",
+            "chart_03: 'about 100 ppm' vs 'about 10 ppm', the 2.885e-13 subtitle and 'no disagreement with Einstein yet' match 31:23–33:17",
+            "chart_03: header overlap 'SENSITIVITY TO PREDICTED SLOPSTATUS'",
+            "No chart covers the Chapter 2 climb or the helicopter link. This is acceptable under the calibration rule, since that material is mostly non-numeric."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 72.0,
+              "summary": "The set covers the video's thesis: the clock, the comb and the relativity result. It has no ad content and no entity-duplication errors. Chart 03 mixes sourced facts with a partly invented ladder, and chart 01 carries unsupported \"status\" claims. There are also layout glitches and a few weak timestamps.",
+              "passed_checks": [
+                "No [AD] contamination: no NordVPN or Ingenious content in any chart",
+                "No entity duplication: Boulder vs Mount Blue Sky appears once with no 4,000 m / 4,326 m split, and Cs vs Yb are distinct entities",
+                "chart_03 includes the climax: the offset 2.885e-13, 'no evidence that says no', the 100 ppm vs 10 ppm target, and the link to space as the next step",
+                "chart_01 numbers are grounded: 518 trillion oscillations and the 9,192,631,770 cesium figure; the 56,000x factor is stated at 07:51",
+                "chart_02 comb equation and the 267,200 modes / 20.12 THz figures match the video's explanation of the comb"
+              ],
+              "failed_checks": [
+                "chart_03 'ladder' puts a 'Quantum-gravity hunt: about one millionth of the slope' row as a rung. The video says new physics would show up at about a millionth of the slope, so this is a loose reading and is not a test sensitivity level",
+                "chart_01 'Status' row says 'Candidate for future redefinition' and 'Official definition of the second (for now)'. The transcript excerpts say cesium defines the second but never discuss redefinition, so this is unsupported",
+                "chart_01 does not show the 56,000x ratio that its takeaway headlines",
+                "chart_01 microwave vs optical row ('~10 GHz', '100 THz') is cited to 19:46. That is the satellite/atmosphere discussion, and the 400,000 GHz spectrum point is at 27:15",
+                "chart_03 manifest row is 'Timing error in picoseconds' (31:26), but the chart never shows a timing-error display"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "chart_03 'Sensitivity Ladder' header row",
+                  "issue": "'SENSITIVITY TO PREDICTED SLOPE' collides with the 'STATUS' header, so the text overlaps and is garbled",
+                  "fix": "Widen the columns or shorten the header to 'SENSITIVITY'."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_03 row 'Quantum-gravity hunt'",
+                  "issue": "The row presents 'about one millionth of the slope' as a sensitivity rung and as a 'long-term aim'. The video only says a change at that level is what new physics would look like, and the sensitivity is already there",
+                  "fix": "Reword it as the new-physics signature, or remove the row. Show the predicted offset 2.885e-13 and the 100 ppm vs 10 ppm contrast."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01 'Status' row",
+                  "issue": "'Candidate for future redefinition' is an invented claim that does not appear in the transcript",
+                  "fix": "Replace it with a grounded row, such as 'Optical frequency 56,000x higher', or an accuracy/stability row."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_01 bottom-right tag '518.29 trillion Hz'",
+                  "issue": "The tag is clipped at the card edge and repeats the oscillation count already shown above it",
+                  "fix": "Remove the tag or merge it into the Yb cell."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02 bottom area",
+                  "issue": "The PRL paper citation is a small floating text line with no label. It reads as a stray note, and the date and paper details are not clearly spoken in the transcript",
+                  "fix": "Label it 'Source' or drop it."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02 equation",
+                  "issue": "The omitted carrier-envelope offset is not noted on the card, and the 'n' term is described loosely",
+                  "fix": "Add a small note that the carrier-envelope offset is omitted, as in the video."
+                }
+              ],
+              "evidence": [
+                "chart_01: 'Cesium-133 (official) 9,192,631,770' vs 'Ytterbium 518,295,836,590,863.6 / ~518 trillion per second', consistent with the transcript at 13:22",
+                "chart_01: the 'Candidate for future redefinition' status cell has no transcript support",
+                "chart_02: 'f(O) = n·f_rep + f_beat' matches the narration at 30:15 ('tooth position number, multiplied by the repetition rate, plus the frequency of the beat note')",
+                "chart_03: 'about 100 ppm' vs 'about 10 ppm', the 2.885e-13 subtitle and 'no disagreement with Einstein yet' match 31:23–33:17",
+                "chart_03: header overlap 'SENSITIVITY TO PREDICTED SLOPSTATUS'",
+                "No chart covers the Chapter 2 climb or the helicopter link. This is acceptable under the calibration rule, since that material is mostly non-numeric."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 16.27
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 16.4
+        },
+        "visual_geometry": {
+          "axis": "visual_geometry",
+          "label": "Overlap & Geometry",
+          "title": "Overlap, Clipping, Typography & Legibility",
+          "group": "visual",
+          "score": 58.0,
+          "summary": "Mostly clean and high-contrast, but chart_03 has a clear header text collision, chart_01 has a clipped pill label, and the subtitles sit tight against the title band's curved edge.",
+          "passed_checks": [
+            "Body text in table cells has good contrast (cream on maroon/blue, dark on yellow)",
+            "chart_02 table is clean, with clear hierarchy and no collisions",
+            "Card borders are not clipped at the canvas edges",
+            "Row text fits inside its cells in all three charts"
+          ],
+          "failed_checks": [
+            "Text overlap in chart_03 column headers",
+            "Clipping in chart_01 bottom-right pill",
+            "Subtitle crowds the wave edge in all charts",
+            "Inconsistent left margins across charts",
+            "Low-contrast small text in places"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "chart_03, column header row (y≈308)",
+              "issue": "The header 'SENSITIVITY TO PREDICTED SLOPE' runs into 'STATUS'. The final 'E' and the 'S' overprint, so it reads 'SLOPSTATUS'.",
+              "fix": "Shorten the header to 'SENSITIVITY' or wrap it onto two lines, and move the STATUS column right or give the sensitivity column a max width."
+            },
+            {
+              "severity": "high",
+              "location": "chart_01, bottom-right pill '518.29 trillion Hz'",
+              "issue": "The text fills the pill edge to edge, with no padding on the left or right. The 'H' and 'z' touch or clip against the pill boundary. The value 518.29 also conflicts with the 518,295,836,590,863.6 shown above, and the pill looks like an orphaned, tacked-on element.",
+              "fix": "Add 20–30px horizontal padding, shrink the font, and either remove the pill or tie it to the table."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01, subtitle 'MICROWAVE VERSUS OPTICAL TICKING'",
+              "issue": "The subtitle straddles the wavy boundary of the dark title band. Its baseline sits on the curve, and the thin letter-spaced yellow text on the mid-red body has weaker contrast.",
+              "fix": "Enlarge the title band or move the subtitle up so it sits wholly inside the dark band."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_02 and chart_03, subtitle lines",
+              "issue": "The subtitle formula (f(0) = n·f_rep + f_beat) and the 'Predicted offset 2.885 × 10⁻¹³ s/s' line sit right on the wave edge. The superscript in chart_03 is tiny and spaced out ('10⁻¹³'), which hurts legibility.",
+              "fix": "Add vertical clearance below the subtitle and use a real superscript at a larger size."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_03 vs chart_01/02, left margin",
+              "issue": "The title and table start at x≈75 in chart_03 but at x≈100 in the other two. The headers (TEST at x≈105) are not aligned with the card edge at x≈75.",
+              "fix": "Use one shared margin and align headers to cell text."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02, footnote 'Microwave–optical link… PRL, 29 May 2000'",
+              "issue": "The citation is small, floats on the red background with no alignment to the card above, and is visually disconnected from the '~267,200 modes' card.",
+              "fix": "Enlarge it slightly and align its baseline and edge with the card."
+            },
+            {
+              "severity": "low",
+              "location": "chart_01, empty band y≈180–270 (also in chart_02/03)",
+              "issue": "A large empty gap sits between the title band and the table, while the bottom is cramped, with the pill nearly touching the table and the canvas edge.",
+              "fix": "Rebalance the vertical spacing."
+            }
+          ],
+          "evidence": [
+            "chart_03: header text 'SLOPE' and 'STATUS' overprint at x≈1210, y≈308",
+            "chart_01: pill text '518.29 trillion Hz' spans nearly the full pill width, with the 'z' at the right edge",
+            "chart_01: the maroon cells in the Property and Cesium columns are low in visual differentiation from the background, but their text is legible",
+            "chart_02: table fits cleanly with no overlaps",
+            "chart_03: left margin x≈75 versus x≈100 in chart_01 and chart_02"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 58.0,
+              "summary": "Mostly clean and high-contrast, but chart_03 has a clear header text collision, chart_01 has a clipped pill label, and the subtitles sit tight against the title band's curved edge.",
+              "passed_checks": [
+                "Body text in table cells has good contrast (cream on maroon/blue, dark on yellow)",
+                "chart_02 table is clean, with clear hierarchy and no collisions",
+                "Card borders are not clipped at the canvas edges",
+                "Row text fits inside its cells in all three charts"
+              ],
+              "failed_checks": [
+                "Text overlap in chart_03 column headers",
+                "Clipping in chart_01 bottom-right pill",
+                "Subtitle crowds the wave edge in all charts",
+                "Inconsistent left margins across charts",
+                "Low-contrast small text in places"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "chart_03, column header row (y≈308)",
+                  "issue": "The header 'SENSITIVITY TO PREDICTED SLOPE' runs into 'STATUS'. The final 'E' and the 'S' overprint, so it reads 'SLOPSTATUS'.",
+                  "fix": "Shorten the header to 'SENSITIVITY' or wrap it onto two lines, and move the STATUS column right or give the sensitivity column a max width."
+                },
+                {
+                  "severity": "high",
+                  "location": "chart_01, bottom-right pill '518.29 trillion Hz'",
+                  "issue": "The text fills the pill edge to edge, with no padding on the left or right. The 'H' and 'z' touch or clip against the pill boundary. The value 518.29 also conflicts with the 518,295,836,590,863.6 shown above, and the pill looks like an orphaned, tacked-on element.",
+                  "fix": "Add 20–30px horizontal padding, shrink the font, and either remove the pill or tie it to the table."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01, subtitle 'MICROWAVE VERSUS OPTICAL TICKING'",
+                  "issue": "The subtitle straddles the wavy boundary of the dark title band. Its baseline sits on the curve, and the thin letter-spaced yellow text on the mid-red body has weaker contrast.",
+                  "fix": "Enlarge the title band or move the subtitle up so it sits wholly inside the dark band."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_02 and chart_03, subtitle lines",
+                  "issue": "The subtitle formula (f(0) = n·f_rep + f_beat) and the 'Predicted offset 2.885 × 10⁻¹³ s/s' line sit right on the wave edge. The superscript in chart_03 is tiny and spaced out ('10⁻¹³'), which hurts legibility.",
+                  "fix": "Add vertical clearance below the subtitle and use a real superscript at a larger size."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_03 vs chart_01/02, left margin",
+                  "issue": "The title and table start at x≈75 in chart_03 but at x≈100 in the other two. The headers (TEST at x≈105) are not aligned with the card edge at x≈75.",
+                  "fix": "Use one shared margin and align headers to cell text."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02, footnote 'Microwave–optical link… PRL, 29 May 2000'",
+                  "issue": "The citation is small, floats on the red background with no alignment to the card above, and is visually disconnected from the '~267,200 modes' card.",
+                  "fix": "Enlarge it slightly and align its baseline and edge with the card."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_01, empty band y≈180–270 (also in chart_02/03)",
+                  "issue": "A large empty gap sits between the title band and the table, while the bottom is cramped, with the pill nearly touching the table and the canvas edge.",
+                  "fix": "Rebalance the vertical spacing."
+                }
+              ],
+              "evidence": [
+                "chart_03: header text 'SLOPE' and 'STATUS' overprint at x≈1210, y≈308",
+                "chart_01: pill text '518.29 trillion Hz' spans nearly the full pill width, with the 'z' at the right edge",
+                "chart_01: the maroon cells in the Property and Cesium columns are low in visual differentiation from the background, but their text is legible",
+                "chart_02: table fits cleanly with no overlaps",
+                "chart_03: left margin x≈75 versus x≈100 in chart_01 and chart_02"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 15.37
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 15.49
+        },
+        "charts_substance": {
+          "axis": "charts_substance",
+          "label": "Charts Substance",
+          "title": "Substantive Data & Chart Validity",
+          "group": "content",
+          "score": 66.0,
+          "summary": "All three charts are substantive Mode B structured comparisons grounded in video frames: the Yb/Cs numbers, the comb equation with the 267,200-mode figure, and the 10 ppm vs 100 ppm target. None is filler. The values are mostly accurate and there is no raw float notation. The set loses points on polish and integrity. Chart 3 has a visible header collision and an unsupported \"one millionth\" row. Chart 1 shows the same Yb value twice, once exact and once rounded. The 56,000× ratio is not visualised. Chart 3 does not show the picosecond timing-error data it is supposed to represent. There are no real quantitative visuals.",
+          "passed_checks": [
+            "No trivial or filler charts; all content is domain-substantive",
+            "Mode B tables grounded in video frames (the 13:26 laser frame, the 29:36 comb spectrum, the 30:19 whiteboard equation)",
+            "No raw scientific float notation; 518 trillion is humanized and the 10⁻¹³ superscript is rendered properly",
+            "Chart 1 values match the transcript (518 trillion, 9,192,631,770, microwave ~10 GHz vs optical ~100 THz)",
+            "Chart 2 comb term definitions are correct and the 267,200 modes / 20.12 THz figure matches the paper frame"
+          ],
+          "failed_checks": [
+            "Chart 3 column header overlap: 'SENSITIVITY TO PREDICTED SLOPE' collides with 'STATUS'",
+            "Chart 3 'Quantum-gravity hunt: about one millionth of the slope' is not supported by the transcript excerpt and is vague",
+            "Chart 3 does not show the 31:26 timing-error (picoseconds) ramp that its data row describes; the ladder has no scale",
+            "Chart 1 gives the exact Yb count and the rounded ~518 trillion for the same entity, and adds a third 518.29 trillion Hz chip, which duplicates the value",
+            "The 56,000× takeaway ratio in chart 1 is not shown on the card",
+            "Chart 2 omits the carrier-envelope offset, so the equation is incomplete; it also mixes f(O) and f(0) glyphs",
+            "Chart 3's takeaway text is much longer than the card and is not rendered on it",
+            "Chart 1 mixes units: oscillations/s on one row and GHz on another, with no ratio row",
+            "Chart 1 and chart 3 are both labelled comparison_grid, but the 'Property' header column is meaningless for chart 3's ladder"
+          ],
+          "defects": [
+            {
+              "severity": "medium",
+              "location": "chart_03 column headers",
+              "issue": "'SLOPE' and 'STATUS' headers overlap, which is a visible layout bug.",
+              "fix": "Widen the column or shorten the header to 'SENSITIVITY'."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_03 row 3",
+              "issue": "'about one millionth of the slope' is an unsupported figure presented as a ladder rung, and it is not comparable to ppm.",
+              "fix": "Express it as ~1 ppm only if the video states it, or remove the row."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_03 overall",
+              "issue": "The picosecond timing-error ramp and the 2.885e-13 offset are not visualised. The ladder lacks a log-scale bar to show 100 vs 10 ppm.",
+              "fix": "Add a log-scale bar or the offset-ramp plot."
+            },
+            {
+              "severity": "low",
+              "location": "chart_01",
+              "issue": "Exact and rounded Yb values appear together, along with a redundant 518.29 trillion Hz chip. The 56,000× ratio is absent.",
+              "fix": "Show a single canonical value and add a '≈56,000× faster' row."
+            },
+            {
+              "severity": "low",
+              "location": "chart_02",
+              "issue": "The equation omits f_ceo and the card has no worked numeric example.",
+              "fix": "Add a footnote on the omitted term and an example with n and f_rep."
+            }
+          ],
+          "evidence": [
+            "chart_01: Cs 9,192,631,770 vs Yb 518,295,836,590,863.6 (~518 trillion per second), ~10 GHz vs ~100 THz",
+            "chart_02: ~267,200 modes across 20.12 THz matches the paper frame in the reference sheet (C06F4)",
+            "chart_03: header 'SENSITIVITY TO PREDICTED SLOPSTATUS' overlap; 'about one millionth of the slope' row",
+            "diagram_refs_sheet: the 31:26 picosecond screen frame is not reflected in chart_03",
+            "Transcript 07:51: ytterbium resonates 56,000 times higher; this ratio is not shown on chart_01"
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 66.0,
+              "summary": "All three charts are substantive Mode B structured comparisons grounded in video frames: the Yb/Cs numbers, the comb equation with the 267,200-mode figure, and the 10 ppm vs 100 ppm target. None is filler. The values are mostly accurate and there is no raw float notation. The set loses points on polish and integrity. Chart 3 has a visible header collision and an unsupported \"one millionth\" row. Chart 1 shows the same Yb value twice, once exact and once rounded. The 56,000× ratio is not visualised. Chart 3 does not show the picosecond timing-error data it is supposed to represent. There are no real quantitative visuals.",
+              "passed_checks": [
+                "No trivial or filler charts; all content is domain-substantive",
+                "Mode B tables grounded in video frames (the 13:26 laser frame, the 29:36 comb spectrum, the 30:19 whiteboard equation)",
+                "No raw scientific float notation; 518 trillion is humanized and the 10⁻¹³ superscript is rendered properly",
+                "Chart 1 values match the transcript (518 trillion, 9,192,631,770, microwave ~10 GHz vs optical ~100 THz)",
+                "Chart 2 comb term definitions are correct and the 267,200 modes / 20.12 THz figure matches the paper frame"
+              ],
+              "failed_checks": [
+                "Chart 3 column header overlap: 'SENSITIVITY TO PREDICTED SLOPE' collides with 'STATUS'",
+                "Chart 3 'Quantum-gravity hunt: about one millionth of the slope' is not supported by the transcript excerpt and is vague",
+                "Chart 3 does not show the 31:26 timing-error (picoseconds) ramp that its data row describes; the ladder has no scale",
+                "Chart 1 gives the exact Yb count and the rounded ~518 trillion for the same entity, and adds a third 518.29 trillion Hz chip, which duplicates the value",
+                "The 56,000× takeaway ratio in chart 1 is not shown on the card",
+                "Chart 2 omits the carrier-envelope offset, so the equation is incomplete; it also mixes f(O) and f(0) glyphs",
+                "Chart 3's takeaway text is much longer than the card and is not rendered on it",
+                "Chart 1 mixes units: oscillations/s on one row and GHz on another, with no ratio row",
+                "Chart 1 and chart 3 are both labelled comparison_grid, but the 'Property' header column is meaningless for chart 3's ladder"
+              ],
+              "defects": [
+                {
+                  "severity": "medium",
+                  "location": "chart_03 column headers",
+                  "issue": "'SLOPE' and 'STATUS' headers overlap, which is a visible layout bug.",
+                  "fix": "Widen the column or shorten the header to 'SENSITIVITY'."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_03 row 3",
+                  "issue": "'about one millionth of the slope' is an unsupported figure presented as a ladder rung, and it is not comparable to ppm.",
+                  "fix": "Express it as ~1 ppm only if the video states it, or remove the row."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_03 overall",
+                  "issue": "The picosecond timing-error ramp and the 2.885e-13 offset are not visualised. The ladder lacks a log-scale bar to show 100 vs 10 ppm.",
+                  "fix": "Add a log-scale bar or the offset-ramp plot."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_01",
+                  "issue": "Exact and rounded Yb values appear together, along with a redundant 518.29 trillion Hz chip. The 56,000× ratio is absent.",
+                  "fix": "Show a single canonical value and add a '≈56,000× faster' row."
+                },
+                {
+                  "severity": "low",
+                  "location": "chart_02",
+                  "issue": "The equation omits f_ceo and the card has no worked numeric example.",
+                  "fix": "Add a footnote on the omitted term and an example with n and f_rep."
+                }
+              ],
+              "evidence": [
+                "chart_01: Cs 9,192,631,770 vs Yb 518,295,836,590,863.6 (~518 trillion per second), ~10 GHz vs ~100 THz",
+                "chart_02: ~267,200 modes across 20.12 THz matches the paper frame in the reference sheet (C06F4)",
+                "chart_03: header 'SENSITIVITY TO PREDICTED SLOPSTATUS' overlap; 'about one millionth of the slope' row",
+                "diagram_refs_sheet: the 31:26 picosecond screen frame is not reflected in chart_03",
+                "Transcript 07:51: ytterbium resonates 56,000 times higher; this ratio is not shown on chart_01"
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 17.5
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 17.61
+        },
+        "style_anti_slop": {
+          "axis": "style_anti_slop",
+          "label": "Style & Anti-Slop",
+          "title": "Video Style Fidelity & Anti-Slop Purity",
+          "group": "visual",
+          "score": 58.0,
+          "summary": "The palette matches the reference well: brick red, slate blue, mustard, cream and teal, with a wavy paper-cut header band. But the charts are flat, rounded-rectangle table cards that read as a generic dashboard or SaaS grid. The reference's layered, textured paper-cut illustration and serif typography are missing. There are also layout bugs: overlapping header text in chart 3 and clipped text in chart 1.",
+          "passed_checks": [
+            "Palette closely matches the paper-cut reference (brick red, slate blue, mustard, cream, teal)",
+            "Wavy darker header band echoes the paper layer silhouettes",
+            "Warm dark-red polarity is consistent with the reference",
+            "No KPI tile grids or timestamp pills",
+            "Slightly rotated sticker labels add a hand-cut feel"
+          ],
+          "failed_checks": [
+            "Typography: the reference uses a classic serif, while the charts use a geometric sans plus monospace, which looks techy",
+            "No paper texture, grain or layered depth; surfaces are flat with generic drop shadows",
+            "Content is rendered as a table of uniform rounded boxes, which is the template dashboard look",
+            "The monospace uppercase letterspaced labels and tilted yellow pills read as template badges",
+            "Layout defects: 'SLOPE' and 'STATUS' headers collide in chart 3, and the '518.29 trillion Hz' pill text is clipped at its edges in chart 1",
+            "No illustrative motifs from the video, such as the clock, sun or mountain layers; the charts are just tables",
+            "Large empty band below the header in all three charts, with weak vertical rhythm"
+          ],
+          "defects": [
+            {
+              "severity": "high",
+              "location": "chart_03 column headers",
+              "issue": "'SENSITIVITY TO PREDICTED SLOPE' overlaps the 'STATUS' header.",
+              "fix": "Widen the column, shorten the label, or wrap it onto two lines."
+            },
+            {
+              "severity": "high",
+              "location": "all charts",
+              "issue": "Flat table cards with rounded boxes and shadows read as a generic dashboard rather than the paper-cut illustrative language.",
+              "fix": "Build the data from layered, torn-edge paper shapes with grain texture, and use a serif headline face."
+            },
+            {
+              "severity": "medium",
+              "location": "chart_01 bottom-right pill",
+              "issue": "The text touches or is clipped at the pill edges, and the pill is redundant with the table content.",
+              "fix": "Add padding or remove the pill."
+            },
+            {
+              "severity": "medium",
+              "location": "subtitles and pills",
+              "issue": "Monospace, letterspaced uppercase subtitle and tag pills are slop-style tells.",
+              "fix": "Use a serif italic subtitle and drop the sticker badges."
+            },
+            {
+              "severity": "low",
+              "location": "header region",
+              "issue": "Dead space under the header band, and the title is crowded against the subtitle.",
+              "fix": "Rebalance the vertical spacing."
+            }
+          ],
+          "evidence": [
+            "The reference sheet shows textured, layered paper in brick red, slate blue, mustard and teal, with serif white titles.",
+            "chart_01 uses a 3-column colored cell grid with monospace headers and a tilted mustard pill.",
+            "chart_03 shows 'SLOPSTATUS' where two header labels collide.",
+            "chart_02 has a flat blue table with a mustard highlight row and a tilted cream sticker.",
+            "None of the charts has paper grain or torn-edge layering; the only paper cue is the single wavy header curve."
+          ],
+          "per_judge": {
+            "claude_sonnet": {
+              "score": 58.0,
+              "summary": "The palette matches the reference well: brick red, slate blue, mustard, cream and teal, with a wavy paper-cut header band. But the charts are flat, rounded-rectangle table cards that read as a generic dashboard or SaaS grid. The reference's layered, textured paper-cut illustration and serif typography are missing. There are also layout bugs: overlapping header text in chart 3 and clipped text in chart 1.",
+              "passed_checks": [
+                "Palette closely matches the paper-cut reference (brick red, slate blue, mustard, cream, teal)",
+                "Wavy darker header band echoes the paper layer silhouettes",
+                "Warm dark-red polarity is consistent with the reference",
+                "No KPI tile grids or timestamp pills",
+                "Slightly rotated sticker labels add a hand-cut feel"
+              ],
+              "failed_checks": [
+                "Typography: the reference uses a classic serif, while the charts use a geometric sans plus monospace, which looks techy",
+                "No paper texture, grain or layered depth; surfaces are flat with generic drop shadows",
+                "Content is rendered as a table of uniform rounded boxes, which is the template dashboard look",
+                "The monospace uppercase letterspaced labels and tilted yellow pills read as template badges",
+                "Layout defects: 'SLOPE' and 'STATUS' headers collide in chart 3, and the '518.29 trillion Hz' pill text is clipped at its edges in chart 1",
+                "No illustrative motifs from the video, such as the clock, sun or mountain layers; the charts are just tables",
+                "Large empty band below the header in all three charts, with weak vertical rhythm"
+              ],
+              "defects": [
+                {
+                  "severity": "high",
+                  "location": "chart_03 column headers",
+                  "issue": "'SENSITIVITY TO PREDICTED SLOPE' overlaps the 'STATUS' header.",
+                  "fix": "Widen the column, shorten the label, or wrap it onto two lines."
+                },
+                {
+                  "severity": "high",
+                  "location": "all charts",
+                  "issue": "Flat table cards with rounded boxes and shadows read as a generic dashboard rather than the paper-cut illustrative language.",
+                  "fix": "Build the data from layered, torn-edge paper shapes with grain texture, and use a serif headline face."
+                },
+                {
+                  "severity": "medium",
+                  "location": "chart_01 bottom-right pill",
+                  "issue": "The text touches or is clipped at the pill edges, and the pill is redundant with the table content.",
+                  "fix": "Add padding or remove the pill."
+                },
+                {
+                  "severity": "medium",
+                  "location": "subtitles and pills",
+                  "issue": "Monospace, letterspaced uppercase subtitle and tag pills are slop-style tells.",
+                  "fix": "Use a serif italic subtitle and drop the sticker badges."
+                },
+                {
+                  "severity": "low",
+                  "location": "header region",
+                  "issue": "Dead space under the header band, and the title is crowded against the subtitle.",
+                  "fix": "Rebalance the vertical spacing."
+                }
+              ],
+              "evidence": [
+                "The reference sheet shows textured, layered paper in brick red, slate blue, mustard and teal, with serif white titles.",
+                "chart_01 uses a 3-column colored cell grid with monospace headers and a tilted mustard pill.",
+                "chart_03 shows 'SLOPSTATUS' where two header labels collide.",
+                "chart_02 has a flat blue table with a mustard highlight row and a tilted cream sticker.",
+                "None of the charts has paper grain or torn-edge layering; the only paper cue is the single wavy header curve."
+              ],
+              "model": "claude-sonnet-5-5",
+              "elapsed_s": 13.34
+            }
+          },
+          "judges_used": [
+            "claude-sonnet-5-5"
+          ],
+          "panel_note": "Single judge: Claude Sonnet 5.5 (low effort).",
+          "elapsed_s": 13.46
+        }
+      },
+      "top_defects": [
+        {
+          "severity": "high",
+          "location": "chart_03, column header row (y≈308)",
+          "issue": "The header 'SENSITIVITY TO PREDICTED SLOPE' runs into 'STATUS'. The final 'E' and the 'S' overprint, so it reads 'SLOPSTATUS'.",
+          "fix": "Shorten the header to 'SENSITIVITY' or wrap it onto two lines, and move the STATUS column right or give the sensitivity column a max width.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "chart_01, bottom-right pill '518.29 trillion Hz'",
+          "issue": "The text fills the pill edge to edge, with no padding on the left or right. The 'H' and 'z' touch or clip against the pill boundary. The value 518.29 also conflicts with the 518,295,836,590,863.6 shown above, and the pill looks like an orphaned, tacked-on element.",
+          "fix": "Add 20–30px horizontal padding, shrink the font, and either remove the pill or tie it to the table.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "high",
+          "location": "chart_03 column headers",
+          "issue": "'SENSITIVITY TO PREDICTED SLOPE' overlaps the 'STATUS' header.",
+          "fix": "Widen the column, shorten the label, or wrap it onto two lines.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "high",
+          "location": "all charts",
+          "issue": "Flat table cards with rounded boxes and shadows read as a generic dashboard rather than the paper-cut illustrative language.",
+          "fix": "Build the data from layered, torn-edge paper shapes with grain texture, and use a serif headline face.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 'Sensitivity Ladder' header row",
+          "issue": "'SENSITIVITY TO PREDICTED SLOPE' collides with the 'STATUS' header, so the text overlaps and is garbled",
+          "fix": "Widen the columns or shorten the header to 'SENSITIVITY'.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 row 'Quantum-gravity hunt'",
+          "issue": "The row presents 'about one millionth of the slope' as a sensitivity rung and as a 'long-term aim'. The video only says a change at that level is what new physics would look like, and the sensitivity is already there",
+          "fix": "Reword it as the new-physics signature, or remove the row. Show the predicted offset 2.885e-13 and the 100 ppm vs 10 ppm contrast.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01 'Status' row",
+          "issue": "'Candidate for future redefinition' is an invented claim that does not appear in the transcript",
+          "fix": "Replace it with a grounded row, such as 'Optical frequency 56,000x higher', or an accuracy/stability row.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01, subtitle 'MICROWAVE VERSUS OPTICAL TICKING'",
+          "issue": "The subtitle straddles the wavy boundary of the dark title band. Its baseline sits on the curve, and the thin letter-spaced yellow text on the mid-red body has weaker contrast.",
+          "fix": "Enlarge the title band or move the subtitle up so it sits wholly inside the dark band.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_02 and chart_03, subtitle lines",
+          "issue": "The subtitle formula (f(0) = n·f_rep + f_beat) and the 'Predicted offset 2.885 × 10⁻¹³ s/s' line sit right on the wave edge. The superscript in chart_03 is tiny and spaced out ('10⁻¹³'), which hurts legibility.",
+          "fix": "Add vertical clearance below the subtitle and use a real superscript at a larger size.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 vs chart_01/02, left margin",
+          "issue": "The title and table start at x≈75 in chart_03 but at x≈100 in the other two. The headers (TEST at x≈105) are not aligned with the card edge at x≈75.",
+          "fix": "Use one shared margin and align headers to cell text.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 column headers",
+          "issue": "'SLOPE' and 'STATUS' headers overlap, which is a visible layout bug.",
+          "fix": "Widen the column or shorten the header to 'SENSITIVITY'.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 row 3",
+          "issue": "'about one millionth of the slope' is an unsupported figure presented as a ladder rung, and it is not comparable to ppm.",
+          "fix": "Express it as ~1 ppm only if the video states it, or remove the row.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_03 overall",
+          "issue": "The picosecond timing-error ramp and the 2.885e-13 offset are not visualised. The ladder lacks a log-scale bar to show 100 vs 10 ppm.",
+          "fix": "Add a log-scale bar or the offset-ramp plot.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "medium",
+          "location": "chart_01 bottom-right pill",
+          "issue": "The text touches or is clipped at the pill edges, and the pill is redundant with the table content.",
+          "fix": "Add padding or remove the pill.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "medium",
+          "location": "subtitles and pills",
+          "issue": "Monospace, letterspaced uppercase subtitle and tag pills are slop-style tells.",
+          "fix": "Use a serif italic subtitle and drop the sticker badges.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01 bottom-right tag '518.29 trillion Hz'",
+          "issue": "The tag is clipped at the card edge and repeats the oscillation count already shown above it",
+          "fix": "Remove the tag or merge it into the Yb cell.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02 bottom area",
+          "issue": "The PRL paper citation is a small floating text line with no label. It reads as a stray note, and the date and paper details are not clearly spoken in the transcript",
+          "fix": "Label it 'Source' or drop it.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02 equation",
+          "issue": "The omitted carrier-envelope offset is not noted on the card, and the 'n' term is described loosely",
+          "fix": "Add a small note that the carrier-envelope offset is omitted, as in the video.",
+          "axis": "narrative_flow",
+          "axis_label": "Narrative & Coverage"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02, footnote 'Microwave–optical link… PRL, 29 May 2000'",
+          "issue": "The citation is small, floats on the red background with no alignment to the card above, and is visually disconnected from the '~267,200 modes' card.",
+          "fix": "Enlarge it slightly and align its baseline and edge with the card.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01, empty band y≈180–270 (also in chart_02/03)",
+          "issue": "A large empty gap sits between the title band and the table, while the bottom is cramped, with the pill nearly touching the table and the canvas edge.",
+          "fix": "Rebalance the vertical spacing.",
+          "axis": "visual_geometry",
+          "axis_label": "Overlap & Geometry"
+        },
+        {
+          "severity": "low",
+          "location": "chart_01",
+          "issue": "Exact and rounded Yb values appear together, along with a redundant 518.29 trillion Hz chip. The 56,000× ratio is absent.",
+          "fix": "Show a single canonical value and add a '≈56,000× faster' row.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "chart_02",
+          "issue": "The equation omits f_ceo and the card has no worked numeric example.",
+          "fix": "Add a footnote on the omitted term and an example with n and f_rep.",
+          "axis": "charts_substance",
+          "axis_label": "Charts Substance"
+        },
+        {
+          "severity": "low",
+          "location": "header region",
+          "issue": "Dead space under the header band, and the title is crowded against the subtitle.",
+          "fix": "Rebalance the vertical spacing.",
+          "axis": "style_anti_slop",
+          "axis_label": "Style & Anti-Slop"
+        }
+      ],
+      "visuals": {
+        "vertical": "charts",
+        "images": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_03.jpg"
+        ],
+        "preview_paths": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_03.jpg"
+        ],
+        "preview_urls": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_03.jpg"
+        ],
+        "judge_image_urls": [
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_01.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_02.jpg",
+          "/runs/_eval/snapshots/20261208_210313_01841e631a31/eval_visuals/charts/chart_03.jpg"
+        ],
+        "style_ref_path": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+        "style_ref_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/style_ref_sheet.jpg",
+        "diagram_refs_path": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+        "diagram_refs_url": "/runs/_eval/snapshots/20261208_210313_01841e631a31/session/diagram_refs_sheet.jpg",
+        "visible_text": "[chart_01 | html_svg/comparison_grid] Cesium vs Ytterbium: What Defines a Second — Optical ytterbium ticks about 56,000 times faster than cesium, enabling the precision needed to see relativistic offsets. | rows=[{\"label\": \"Yb oscillations = 1 second\", \"value\": 518295.0, \"unit\": \"\", \"display_text\": \"518,295,836,590,863.6; cesium officially 9,192,631,770\", \"timestamp\": \"13:26\"}, {\"label\": \"Yb resonant frequency\", \"value\": 518.29, \"unit\": \"\", \"display_text\": \"about 518.29 trillion Hz\", \"timestamp\": \"09:18\"}, {\"label\": \"Microwave vs optical on spectrum\", \"value\": 10.0, \"unit\": \"\", \"display_text\": \"Microwave near 10 GHz; visible near 100 THz and above\", \"timestamp\": \"19:46\"}]\n[chart_02 | html_svg/table_card] Frequency Comb as an Optical Ruler — Counting comb teeth and one beat note lets electronics measure optical frequencies directly. | rows=[{\"label\": \"Comb equation\", \"value\": 1.0, \"unit\": \"\", \"display_text\": \"f(O) = n·f_rep + f_beat (carrier-envelope offset omitted)\", \"timestamp\": \"30:19\"}, {\"label\": \"Mode-locked laser spectrum\", \"value\": 267200.0, \"unit\": \"\", \"display_text\": \"~267,200 modes across 20.12 THz\", \"timestamp\": \"29:36\"}, {\"label\": \"Direct link paper\", \"value\": 300.0, \"unit\": \"\", \"display_text\": \"Microwave–optical link with a 300 THz femtosecond laser comb, PRL, 29 May 2000\", \"timestamp\": \"29:47\"}]\n[chart_03 | html_svg/comparison_grid] Sensitivity Ladder for the Relativity Test — The link locks and the offset ramps as predicted. Einstein still holds, with no evidence that says no. The team aims for about 10 ppm, ten times better than the best Earth-based test (about 100 ppm), and the next step is a link to space. | rows=[{\"label\": \"Timing error display during link\", \"value\": 1.0, \"unit\": \"\", \"display_text\": \"Timing error in picoseconds; offset ramps over time\", \"timestamp\": \"31:26\"}]",
+        "dom_hint": null,
+        "manifest_summary": {
+          "tier": "T2",
+          "chart_strategy": "VISUAL_MATRICES_AND_STRUCTURES",
+          "data_policy": "standard",
+          "honest_notice": null,
+          "chart_count": 3,
+          "charts": [
+            {
+              "chart_id": "chart_01",
+              "title": "Cesium vs Ytterbium: What Defines a Second",
+              "subtitle": "Microwave versus optical ticking",
+              "takeaway": "Optical ytterbium ticks about 56,000 times faster than cesium, enabling the precision needed to see relativistic offsets.",
+              "chart_kind": "comparison_grid",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Yb oscillations = 1 second",
+                  "value": 518295.0,
+                  "unit": "",
+                  "display_text": "518,295,836,590,863.6; cesium officially 9,192,631,770",
+                  "timestamp": "13:26"
+                },
+                {
+                  "label": "Yb resonant frequency",
+                  "value": 518.29,
+                  "unit": "",
+                  "display_text": "about 518.29 trillion Hz",
+                  "timestamp": "09:18"
+                },
+                {
+                  "label": "Microwave vs optical on spectrum",
+                  "value": 10.0,
+                  "unit": "",
+                  "display_text": "Microwave near 10 GHz; visible near 100 THz and above",
+                  "timestamp": "19:46"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_02",
+              "title": "Frequency Comb as an Optical Ruler",
+              "subtitle": "f(O) = n·f_rep + f_beat",
+              "takeaway": "Counting comb teeth and one beat note lets electronics measure optical frequencies directly.",
+              "chart_kind": "table_card",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Comb equation",
+                  "value": 1.0,
+                  "unit": "",
+                  "display_text": "f(O) = n·f_rep + f_beat (carrier-envelope offset omitted)",
+                  "timestamp": "30:19"
+                },
+                {
+                  "label": "Mode-locked laser spectrum",
+                  "value": 267200.0,
+                  "unit": "",
+                  "display_text": "~267,200 modes across 20.12 THz",
+                  "timestamp": "29:36"
+                },
+                {
+                  "label": "Direct link paper",
+                  "value": 300.0,
+                  "unit": "",
+                  "display_text": "Microwave–optical link with a 300 THz femtosecond laser comb, PRL, 29 May 2000",
+                  "timestamp": "29:47"
+                }
+              ]
+            },
+            {
+              "chart_id": "chart_03",
+              "title": "Sensitivity Ladder for the Relativity Test",
+              "subtitle": "Predicted offset 2.885×10⁻¹³ s/s",
+              "takeaway": "The link locks and the offset ramps as predicted. Einstein still holds, with no evidence that says no. The team aims for about 10 ppm, ten times better than the best Earth-based test (about 100 ppm), and the next step is a link to space.",
+              "chart_kind": "comparison_grid",
+              "render_kind": "html_svg",
+              "tier": "T2",
+              "honest_notice": null,
+              "data_rows": [
+                {
+                  "label": "Timing error display during link",
+                  "value": 1.0,
+                  "unit": "",
+                  "display_text": "Timing error in picoseconds; offset ramps over time",
+                  "timestamp": "31:26"
+                }
+              ]
+            }
+          ]
+        },
+        "warnings": []
+      },
+      "elapsed_s": 17.71,
+      "errors": []
+    }
+  }
+}

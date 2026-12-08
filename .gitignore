@@ -1,5 +1,8 @@
-# Runtime generated artifacts, videos, frames, and eval snapshots (1.4 GB+)
-runs/
+# Runtime generated artifacts, videos, frames (1.4 GB+), keeping curated Eval Lab snapshots
+runs/*
+!runs/_eval/
+runs/_eval/uploads/
+runs/_eval/downloads/
 eval_report/
 eval_report.html
 eval_summary.json
