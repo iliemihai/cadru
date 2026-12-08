@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StyleSpecV2",
+  "description": "Frozen single source of truth at runs/<slug>/session/style_spec.json (sha256) consumed read-only by Presentation, Infographic, and Data Charts.",
+  "type": "object",
+  "required": ["schema_version", "spec_hash", "archetype_id", "content_shape", "data_policy", "evidence_mode", "polarity", "colors", "fonts", "geometry", "chart_grammar", "variation", "top_3", "provenance"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "spec_hash": { "type": "string" },
+    "archetype_id": { "type": "string" },
+    "content_shape": { "type": "string", "enum": ["ARGUMENT", "PROCESS", "CONVERSATION", "CHRONOLOGY", "COMPARISON", "DECISIONS", "SHOWCASE"] },
+    "data_policy": { "type": "string", "enum": ["standard", "finance", "clinical"] },
+    "evidence_mode": { "type": "string", "enum": ["VISUAL_LED", "HYBRID", "TEXT_LED"] },
+    "polarity": { "type": "string", "enum": ["light", "dark", "warm-paper", "vivid"] },
+    "colors": {
+      "type": "object",
+      "required": ["bg_canvas", "bg_grad_end", "surface", "surface_alt", "dark_panel", "ink_body", "ink_muted", "ink_dark", "line", "accent_text", "accent_fill", "brand_accent_raw", "brand_mode", "chart_categorical", "chart_grid", "pos_green", "neg_red"],
+      "properties": {
+        "bg_canvas": { "type": "string" },
+        "bg_grad_end": { "type": "string" },
+        "surface": { "type": "string" },
+        "surface_alt": { "type": "string" },
+        "dark_panel": { "type": "string" },
+        "ink_body": { "type": "string" },
+        "ink_muted": { "type": "string" },
+        "ink_dark": { "type": "string" },
+        "line": { "type": "string" },
+        "accent_text": { "type": "string" },
+        "accent_fill": { "type": "string" },
+        "brand_accent_raw": { "type": ["string", "null"] },
+        "brand_mode": { "type": "string", "enum": ["ARCHETYPE_DEFAULT", "ACCENT_INJECT", "BRAND_BAND", "SURFACE_TINT", "WHOLE_BLOCK"] },
+        "chart_categorical": { "type": "array", "items": { "type": "string" } },
+        "chart_grid": { "type": "string" },
+        "pos_green": { "type": "string" },
+        "neg_red": { "type": "string" }
+      }
+    },
+    "fonts": {
+      "type": "object",
+      "required": ["display", "display_weight", "body", "body_weight", "mono", "math", "symbols"],
+      "properties": {
+        "display": { "type": "string" },
+        "display_weight": { "type": "integer" },
+        "body": { "type": "string" },
+        "body_weight": { "type": "integer" },
+        "mono": { "type": "string" },
+        "math": { "type": "string" },
+        "symbols": { "type": "string" }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "required": ["radius_card", "radius_badge", "stroke_width", "density"],
+      "properties": {
+        "radius_card": { "type": "number" },
+        "radius_badge": { "type": "number" },
+        "stroke_width": { "type": "number" },
+        "density": { "type": "string", "enum": ["airy", "balanced", "dense"] }
+      }
+    },
+    "chart_grammar": {
+      "type": "object",
+      "properties": {
+        "bar_radius": { "type": "number" },
+        "grid_orientation": { "type": "string" },
+        "direct_labels": { "type": "boolean" },
+        "axis_uppercase": { "type": "boolean" }
+      }
+    },
+    "variation": {
+      "type": "object",
+      "required": ["neutral_temperature", "motif_grammar", "section_signifier", "cover_variant", "cadence_rule"],
+      "properties": {
+        "neutral_temperature": { "type": "string" },
+        "motif_grammar": { "type": "string", "enum": ["hairline_grid", "editorial_rules", "coordinate_ticks", "chalk_rules", "clean_flat"] },
+        "section_signifier": { "type": "string" },
+        "cover_variant": { "type": "string", "enum": ["hero_bleed", "stat_hero", "quote_cover", "typographic"] },
+        "cadence_rule": { "type": "string" }
+      }
+    },
+    "top_3": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["archetype_id", "label", "polarity", "reason", "swatches"],
+        "properties": {
+          "archetype_id": { "type": "string" },
+          "label": { "type": "string" },
+          "polarity": { "type": "string" },
+          "reason": { "type": "string" },
+          "swatches": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "provenance": { "type": "object" }
+  }
+}

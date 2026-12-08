@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SessionV2",
+  "description": "Frozen Step-1 session persisted at runs/<slug>/session/session.json via POST /api/session/init. Replaces 40-80MB repeated base64 POSTs across Deck, Infographic, and Data Charts.",
+  "type": "object",
+  "required": ["schema_version", "slug", "video", "chapters", "skips", "shots", "transcript", "audio_peaks", "region_map", "privacy_policy"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "slug": { "type": "string" },
+    "video": {
+      "type": "object",
+      "required": ["name", "duration_s", "width", "height", "aspect_ratio", "vertical_9x16"],
+      "properties": {
+        "name": { "type": "string" },
+        "duration_s": { "type": "number" },
+        "width": { "type": "integer" },
+        "height": { "type": "integer" },
+        "aspect_ratio": { "type": "number" },
+        "vertical_9x16": { "type": "boolean" }
+      }
+    },
+    "privacy_policy": {
+      "type": "object",
+      "description": "User PoC override: keep_faces=true by default (never drop faces unless user opts in), always redact API keys/tokens/emails before LLM.",
+      "properties": {
+        "keep_faces": { "type": "boolean", "default": true },
+        "redact_secrets_pre_llm": { "type": "boolean", "default": true },
+        "asr_primary_on_conflict": { "type": "boolean", "default": true }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["nr", "title", "start_s", "end_s", "selected", "is_ad"],
+        "properties": {
+          "nr": { "type": "integer" },
+          "title": { "type": "string" },
+          "start_s": { "type": "number" },
+          "end_s": { "type": "number" },
+          "selected": { "type": "boolean" },
+          "is_ad": { "type": "boolean" }
+        }
+      }
+    },
+    "skips": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["start_s", "end_s", "label"],
+        "properties": {
+          "start_s": { "type": "number" },
+          "end_s": { "type": "number" },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "t_s", "start_s", "end_s", "frame_rel", "thumb_rel", "ocr_lines", "faces", "g", "flat_frac", "media_class", "frame_kind"],
+        "properties": {
+          "shot_id": { "type": "string" },
+          "t_s": { "type": "number" },
+          "start_s": { "type": "number" },
+          "end_s": { "type": "number" },
+          "frame_rel": { "type": ["string", "null"] },
+          "thumb_rel": { "type": ["string", "null"] },
+          "ocr_lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["t", "x", "y", "w", "h", "conf"],
+              "properties": {
+                "t": { "type": "string" },
+                "x": { "type": "number" },
+                "y": { "type": "number" },
+                "w": { "type": "number" },
+                "h": { "type": "number" },
+                "conf": { "type": "number" }
+              }
+            }
+          },
+          "faces": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["x", "y", "w", "h"],
+              "properties": {
+                "x": { "type": "number" },
+                "y": { "type": "number" },
+                "w": { "type": "number" },
+                "h": { "type": "number" }
+              }
+            }
+          },
+          "g": { "type": "number" },
+          "flat_frac": { "type": "number" },
+          "sharpness": { "type": "number" },
+          "media_class": { "type": "string", "enum": ["DESIGNED", "SLIDES", "SCREEN", "BOARD", "CAMERA"] },
+          "frame_kind": { "type": "string", "enum": ["frame_chart", "frame_table", "frame_overlay", "frame_stat_card", "frame_ocr", "none"] },
+          "flags": { "type": "array", "items": { "type": "string" } },
+          "redacted_count": { "type": "integer" }
+        }
+      }
+    },
+    "transcript": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["t_s", "end_s", "text"],
+        "properties": {
+          "t_s": { "type": "number" },
+          "end_s": { "type": "number" },
+          "text": { "type": "string" },
+          "speaker": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "audio_peaks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["t_s", "z_rms", "kind"],
+        "properties": {
+          "t_s": { "type": "number" },
+          "z_rms": { "type": "number" },
+          "kind": { "type": "string", "enum": ["peak", "pause"] }
+        }
+      }
+    },
+    "region_map": {
+      "type": "object",
+      "properties": {
+        "hud_tiles": { "type": "array", "items": { "type": "array", "items": { "type": "integer" } } },
+        "pip_tiles": { "type": "array", "items": { "type": "array", "items": { "type": "integer" } } },
+        "corner_logo_tile": { "type": ["array", "null"] },
+        "captions_band": { "type": ["object", "null"] }
+      }
+    }
+  }
+}

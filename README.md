@@ -1,134 +1,65 @@
-# Cadru
+# Cadru — Video-to-Content Studio & Eval Lab (v6.5)
 
-Turn a video into a presentation outline: chapters, key points, and the frame worth putting on each slide.
+Transform any video (YouTube URL or local MP4/MOV/MKV/WebM up to 2 GB) into **three cohesive, video-native editorial deliverables** — a **1920×1080 Slide Deck**, a **Mega-Infographic Poster**, and **Verified Data Charts / Conceptual Frameworks** — backed by an automated **5-Axis Multimodal Eval Lab & Bradley-Terry Elo Arena**.
 
-Everything heavy runs on your own Mac. The video never leaves it. A small local server calls the
-on-device speech and text-recognition engines; the page does the rest in the browser.
+---
 
-![one screenshot would go here](docs/screenshot.png)
+## Highlights (v6.5)
 
-## What it does
+- **Video-Native Style DNA & Polarity Lock:** Samples keyframe aesthetics (`style_ref_sheet.jpg`), measures real canvas luminance (`dark` vs `light` vs `auto`), locks dark-stage videos (e.g., live concerts/lessons) to faithful dark themes with WCAG contrast guards, and bundles local SIL-OFL fonts + automatic math/symbol fallbacks (`STIX Two Math`, `Noto Sans Symbols 2`).
+- **Multimodal Visual Intelligence & Verified Data Ledger:** Combines full-video stratified ASR (`00:00 → end`), Apple Vision OCR, high-res 2×2 batch vision extraction (`visual_facts.json`), semantic `video_brief.json`, and deterministic numeric verification (`T0` / `T1` / `T2`) with zero raw `e+` scientific float leaks.
+- **3 Domain-Generic Chart Modes:**
+  - **Mode A (`QUANTITATIVE_SERIES`):** Strictly ledger-grounded empirical charts.
+  - **Mode B / B+ (`VISUAL_MATRICES_AND_STRUCTURES`):** Payoff matrices, comparison grids, `process_ladder` progressions, and `proportional_ladder` visualizations (ideal for math talks, lessons, masterclasses, and keynotes).
+  - **Mode C (`STORY_AND_PACING_TELEMETRY`):** Deterministic pacing/editing/act telemetry for dynamic multi-cut broadcasts & films (auto-falls back to Mode B+ on low-cut single-camera talks).
+- **DOM + `<svg>` Physics Kernel & Vision-Guided Pixel Repair:** Headless Playwright Chromium detects HTML + `<svg>` text overlaps (`SVG_TEXT_OVERLAP`), foreground graphic collisions (`SVG_HTML_COLLISION`), edge/pill clipping (`SVG_TEXT_CLIP`), and template leaks (`TEMPLATE_LEAK`), paired with a fail-open Vision Critic pass for surgical per-slide / per-plate / per-chart repair.
+- **Isolated `run_id` E2E Pipeline & Eval Lab (`/eval`):**
+  - Every E2E benchmark writes strictly inside `runs/<slug>/e2e_runs/<run_id>/` (zero cross-run contamination).
+  - 5 independent parallel LLM judge axes (`narrative_flow`, `visual_geometry`, `charts_substance`, `diagram_fidelity`, `style_anti_slop`), dual-order `A|B` + `B|A` blind pairwise Arena, exact Bradley-Terry Elo MLE with bootstrap 95% CI, and human↔LLM Cohen's κ calibration.
 
-1. **Reads the MP4 structure** straight from the container — bytes per frame tell you where the cuts are,
-   without decoding the video. 34 minutes of 1080p: under a second, 586 cuts.
-2. **Collapses cuts into distinct shots** by comparing 128×72 grayscale thumbnails.
-3. **Transcribes** with the macOS 26 speech engine (`SpeechAnalyzer`), on the Neural Engine: ~50× realtime.
-   Falls back to Whisper in the browser (WebGPU) when the server isn't running or the language isn't supported.
-4. **Reads the text on screen** with Vision, on every shot. Chapter cards ("Chapter 2: The Climb") become
-   the chapters; the text becomes evidence for later.
-5. **Builds the outline.** Either locally (topic shifts via embeddings) or, with an API key, by asking
-   Claude to rebuild how the video is organised: chapters → key points → one frame per point.
-6. **Verifies the chosen frames** by sending them back at 768px: burned-in subtitles, unfinished animations
-   and talking heads get replaced.
-7. **Writes the slides**: title, 2–3 bullets and a speaker note per slide, strictly from the evidence
-   collected under that slide.
+---
 
-You then adjust everything with the mouse: drag chapter edges, drag frames to move them, `F` to add a frame
-at the playhead, `C` to cut a new chapter, `⌫` to remove one.
+## Benchmark Progression (`v6.3-baseline` → `v6.5-baseline`)
 
-## Install
+Evaluated with `Claude Sonnet 5.5 (low)` across 3 distinct video genres (0 critical defects across all 9 verticals):
 
-Needs macOS 26 (for the speech engine), Xcode command line tools (`swiftc`), `ffmpeg` and `yt-dlp`.
+- **Chalkboard Math / Game Theory** *(Jacob Tsimerman — 53m)*: `67.0` → **`81.2`** (`+14.2` · Deck `81.0`, Infographic `80.0`, Charts `82.5`)
+- **Science Explainer** *(Veritasium Relativity — 34m)*: `63.2` → **`78.2`** (`+15.0` · Deck `81.0`, Infographic `79.5`, Charts `74.2`)
+- **Dark Live-Action Lesson (T0)** *(Steve Vai Guitar Lesson — 59m)*: `46.0` → **`76.9`** (`+30.9` · Deck `77.2`, Infographic `78.0`, Charts `75.5`)
 
+---
+
+## Quickstart (macOS / Hackathon Setup)
+
+### Prerequisites
+- Python 3.11+ (`python3`)
+- `ffmpeg` (`brew install ffmpeg`) and `yt-dlp` (`brew install yt-dlp`)
+- Authenticated **Claude CLI** (`claude` — primary LLM backend, runs with `effort="low"`), or `ANTHROPIC_API_KEY`
+- *(Optional)* Node.js 18+ (for Vega-Lite fallback) and **Gemini CLI** (`gemini`) or `GEMINI_API_KEY` for dual-provider eval panel
+
+### 1. Clone & Setup
 ```bash
-brew install ffmpeg yt-dlp
+git clone https://github.com/iliemihai/cadru.git
+cd cadru
+chmod +x setup.sh && ./setup.sh
 ```
 
-Optional, for the Claude passes:
-
+### 2. Start Studio & Eval Lab
 ```bash
-pip install anthropic
+source .venv/bin/activate
+python serve.py
 ```
 
-```bash
-echo "sk-ant-..." > ~/Downloads/cadru_key.txt && chmod 600 ~/Downloads/cadru_key.txt
-```
+- **Main Studio UI:** `http://127.0.0.1:8765/`
+- **Eval Lab & Elo Arena:** `http://127.0.0.1:8765/eval`
 
-The key file can also live at `~/.config/cadru/api_key`. It is read only by the local server and never
-leaves your machine except as the `Authorization` header of the API call.
+---
 
-## Run
+## Project Layout
 
-```bash
-python3 cadru_server.py
-```
-
-It opens `http://127.0.0.1:8765`. Drop a video on the page, or paste a YouTube link (yt-dlp fetches it).
-At startup the terminal says whether Claude is configured; the page header shows what is active.
-
-Without the server you can still open `cadru.html` directly, but then there is no text recognition,
-no fast transcription and no Claude — only the local fallback.
-
-## Output
-
-- **Copy skeleton** — one Markdown file: rules against invention, one slot per slide, and under each slot
-  the evidence it must be written from (what is said, what is on screen, which frame).
-- **Download package (.zip)** — the filled skeleton, `structura.json`, an SRT transcript and the frames.
-
-`structura.json` already holds the whole deck: chapters, points, slide title, bullets, speaker note, and
-the frame for each. Rendering it to HTML, PPTX or anything else is a template away.
-
-## Measured
-
-On an M-series Mac, a 34-minute 1080p video:
-
-| Step | Time |
-|---|---|
-| Parse + find 586 cuts | 1 s |
-| Scan cuts → 518 distinct shots | 17 s |
-| Text on screen (Vision) | 12 s |
-| Transcription (Apple, Neural Engine) | 41 s |
-| Chapters, frames, titles | 15 s |
-| **Local total** | **~1 min 15 s** |
-| Claude: structure + frame verification + slides | ~110 s, ~0.3 $ |
-
-## Evaluation
-
-`cadru_eval.py` scores a run against the chapters the author put on YouTube — an objective reference
-nobody on this side wrote:
-
-```bash
-python3 cadru_eval.py score structura.json --url "https://www.youtube.com/watch?v=..."
-```
-
-It reports boundary precision/recall/F1 at ±10 s and ±30 s, mean boundary error, how much of the video is
-covered by slides, gaps longer than two minutes, and what share of the numbers printed on slides actually
-appear in that slide's own source.
-
-## Design notes
-
-Three ideas carry most of the weight.
-
-**The codec already knows where things happen.** Bytes per frame spike on cuts and motion and drop when the
-picture settles. Reading that is free — no decoding, no model.
-
-**A transition is a blend of two images, so it always loses detail.** "Has the picture settled?" measured as
-"did it stop changing?" fails on slow fades, which change very little per frame. Measuring detail instead
-(hard edges over flat areas) catches every kind of transition. Where moments exist that genuinely stand
-still, the most detailed of those wins.
-
-**Invariants beat eyeballing.** After each build, `check()` asserts what must be true of any video: chapters
-in order and covering the whole duration, no frame inside a skipped range or outside the video, no
-duplicates, each chapter card attached to the chapter it announces, nothing lost on the way to the outline.
-A second pass verifies that no chosen frame was caught mid-transition. Violations go to the log, so the
-class of bug is caught rather than the instance.
-
-## Files
-
-| File | What it is |
-|---|---|
-| `cadru.html` | The whole app: MP4 parsing, shot detection, UI, exports |
-| `cadru_server.py` | Local server: static page, yt-dlp, OCR, transcription, Claude |
-| `cadru_ocr.swift` | Text recognition via Vision (compiled on first run) |
-| `cadru_asr.swift` | Transcription via SpeechAnalyzer (compiled on first run) |
-| `cadru_eval.py` | Benchmark against official YouTube chapters |
-
-## Limits
-
-- The speech engine covers the languages macOS ships; Romanian is not among them, so Romanian video falls
-  back to Whisper in the browser (~20× slower).
-- Frames are uncropped video stills. A blackboard filmed from across the room stays a blackboard filmed
-  from across the room.
-- Handwriting and formulas defeat the text recognition; there the transcript carries everything.
-- WebNN does not exist in Chrome, so a page cannot reach the Neural Engine on its own. That is why there
-  is a server.
+- `serve.py` — Entrypoint launching the local HTTP Studio & Eval server (`127.0.0.1:8765`)
+- `ingest/` — Server (`cadru_server.py`), Studio UI (`cadru.html`), Eval Lab UI (`eval.html`), and native macOS Vision OCR / Speech ASR Swift helpers (`cadru_ocr.swift`, `cadru_asr.swift`)
+- `studio/` — Core engines: visual intel, video brief, ledger, frame roles, style preview + polarity lock, HTML+SVG deck/infographic/charts compilers, DOM/SVG physics kernel, Claude SDK router, and Eval Lab (`eval_runner.py`, `eval_judges.py`, `eval_elo.py`, `eval_store.py`)
+- `fonts/` — Bundled local SIL-OFL display, editorial, mono, and math/symbol fonts (`manifest.json`)
+- `docs/schemas/` — Frozen JSON schemas (`session_v2.json`, `ledger_v2.json`, `style_spec_v2.json`)
+- `ARCHITECTURE.md` — Detailed 5-layer system architecture & data flow

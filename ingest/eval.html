@@ -1,0 +1,2019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eval Lab &amp; Elo Arena · Video Deck Studio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<style>
+:root{
+  --bg:#0b0c11;
+  --pan:#11131b;
+  --pan2:#161824;
+  --pan3:#1c1f2e;
+  --line:#222536;
+  --line2:#2c3148;
+  --fg:#f2f3f8;
+  --mut:#8e95ad;
+  --dim:#5f6680;
+  --acc:#7c5cff;
+  --acc2:#8f74ff;
+  --ok:#34d399;
+  --warn:#f5a524;
+  --err:#ff6b6b;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font:14px/1.48 "Inter Variable","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  display:flex;
+  flex-direction:column;
+}
+button,input,select,textarea{font:inherit;color:inherit}
+button{
+  background:var(--pan2);
+  border:1px solid var(--line2);
+  border-radius:10px;
+  padding:7px 13px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:background .12s,border-color .12s,transform .08s,opacity .12s;
+}
+button:hover:not(:disabled){background:#1f2334;border-color:#3d4464}
+button:active:not(:disabled){transform:translateY(1px)}
+button:disabled{opacity:.45;cursor:default}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+button.pri:hover:not(:disabled){background:var(--acc2);border-color:var(--acc2)}
+button.ok{background:rgba(52,211,153,.14);border-color:rgba(52,211,153,.45);color:#6ee7b7;font-weight:600}
+button.ok:hover:not(:disabled){background:rgba(52,211,153,.22)}
+button.ghost{background:transparent;border-color:transparent;color:var(--mut);padding:6px 10px}
+button.ghost:hover:not(:disabled){color:var(--fg);background:var(--pan2)}
+button.sm{padding:5px 10px;font-size:12.5px;border-radius:8px}
+input[type=text],input[type=password],input[type=url],select,textarea{
+  background:#0d0f17;
+  border:1px solid var(--line2);
+  border-radius:10px;
+  padding:8px 11px;
+  outline:none;
+  transition:border-color .12s;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+.mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.mut{color:var(--mut)}
+.dim{color:var(--dim)}
+[hidden]{display:none!important}
+::-webkit-scrollbar{width:7px;height:7px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#272b3f;border-radius:99px}
+
+/* Header */
+.topbar{
+  position:sticky;top:0;z-index:30;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  padding:12px 20px;
+  background:rgba(11,12,17,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.brand-wrap{display:flex;align-items:center;gap:10px;margin-right:4px}
+.brand-mark{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#7c5cff 0%,#34d399 100%);
+  color:#fff;font-weight:800;font-size:15px;box-shadow:0 2px 12px rgba(124,92,255,.35);
+}
+.brand-title{font-weight:700;font-size:16px;letter-spacing:-.015em}
+.back-link{
+  display:inline-flex;align-items:center;gap:5px;
+  text-decoration:none;color:var(--mut);font-size:13px;
+  padding:6px 11px;border-radius:9px;border:1px solid var(--line2);background:var(--pan);
+  transition:.12s;
+}
+.back-link:hover{color:var(--fg);border-color:#3d4464;background:var(--pan2)}
+.hdr-controls{display:flex;align-items:center;gap:10px;margin-left:auto;flex-wrap:wrap}
+.hdr-field{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mut)}
+.hdr-field input{width:146px;padding:6px 10px;font-size:13px}
+.hdr-field select{padding:6px 10px;font-size:13px;max-width:230px}
+.key-wrap{position:relative}
+.key-pill{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:500;
+  border:1px solid var(--line2);background:var(--pan2);
+}
+.key-pill.active{border-color:rgba(52,211,153,.45);background:rgba(52,211,153,.11);color:#6ee7b7}
+.key-pill.missing{border-color:rgba(245,165,36,.45);background:rgba(245,165,36,.12);color:#fbbf24}
+.key-popover{
+  position:absolute;right:0;top:calc(100% + 8px);width:340px;z-index:45;
+  background:var(--pan);border:1px solid var(--line2);border-radius:14px;
+  padding:14px;box-shadow:0 18px 44px rgba(0,0,0,.65);
+  display:flex;flex-direction:column;gap:10px;
+}
+.key-popover h4{margin:0;font-size:13.5px}
+.key-popover p{margin:0;font-size:12px;color:var(--mut);line-height:1.45}
+
+/* Main nav tabs */
+.tabbar{
+  display:flex;align-items:center;gap:6px;padding:10px 20px 0;
+  border-bottom:1px solid var(--line);background:var(--bg);overflow-x:auto;
+}
+.tabbtn{
+  background:transparent;border:none;border-bottom:2px solid transparent;
+  border-radius:8px 8px 0 0;padding:10px 15px;font-size:13.5px;font-weight:550;
+  color:var(--mut);display:inline-flex;align-items:center;gap:7px;
+}
+.tabbtn:hover:not(.active){color:var(--fg);background:rgba(255,255,255,.03)}
+.tabbtn.active{color:var(--fg);border-bottom-color:var(--acc);background:rgba(124,92,255,.08)}
+.tab-count{
+  font-size:11px;padding:1px 7px;border-radius:99px;
+  background:var(--pan2);border:1px solid var(--line2);color:var(--mut);
+}
+
+/* Main workspace */
+main{flex:1;padding:20px;max-width:1440px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.toast-bar{
+  position:fixed;right:20px;bottom:20px;z-index:70;
+  display:flex;flex-direction:column;gap:8px;max-width:420px;
+}
+.toast{
+  padding:10px 14px;border-radius:11px;font-size:13px;
+  background:var(--pan2);border:1px solid var(--line2);
+  box-shadow:0 12px 30px rgba(0,0,0,.55);
+  display:flex;align-items:center;gap:10px;
+}
+.toast.ok{border-color:rgba(52,211,153,.5);color:#a7f3d0}
+.toast.err{border-color:rgba(255,107,107,.55);color:#fecaca;background:#261317}
+.toast.warn{border-color:rgba(245,165,36,.5);color:#fde68a}
+
+/* Cards & Grids */
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{
+  background:var(--pan);border:1px solid var(--line);border-radius:var(--r);
+  padding:16px 18px;display:flex;flex-direction:column;gap:12px;
+}
+.card-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.card-hd h2,.card-hd h3{margin:0;font-size:15.5px;font-weight:650;letter-spacing:-.01em}
+.sub{font-size:12.5px;color:var(--mut)}
+
+/* Ingest cards */
+.ingest-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.form-row input[type=text],.form-row input[type=url]{flex:1;min-width:170px}
+.dropzone{
+  border:1.5px dashed #343a58;border-radius:11px;padding:14px 16px;
+  background:#0d0f17;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  transition:.15s;
+}
+.dropzone:hover,.dropzone.over{border-color:var(--acc);background:#151428}
+.prog-wrap{display:flex;flex-direction:column;gap:5px}
+.prog-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);gap:8px}
+.prog-bar{height:5px;border-radius:99px;background:#1d2133;overflow:hidden}
+.prog-bar > div{height:100%;width:0%;background:linear-gradient(90deg,var(--acc),#34d399);transition:width .2s}
+
+/* Benchmark video list */
+.vid-list{display:flex;flex-direction:column;gap:12px}
+.vid-card{
+  background:var(--pan);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px 18px;display:flex;flex-direction:column;gap:11px;
+  transition:border-color .15s;
+}
+.vid-card:hover{border-color:var(--line2)}
+.vid-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.vid-title{font-size:15.5px;font-weight:650;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vid-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px;font-size:12px;color:var(--mut)}
+.pill{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11.5px;padding:2px 9px;border-radius:99px;
+  background:var(--pan2);border:1px solid var(--line2);color:#c7cde2;
+}
+.pill.acc{background:rgba(124,92,255,.14);border-color:rgba(124,92,255,.4);color:#c4b5fd}
+.pill.ok{background:rgba(52,211,153,.12);border-color:rgba(52,211,153,.4);color:#6ee7b7}
+.pill.warn{background:rgba(245,165,36,.12);border-color:rgba(245,165,36,.42);color:#fcd34d}
+.pill.err{background:rgba(255,107,107,.12);border-color:rgba(255,107,107,.45);color:#fca5a5}
+.pill.dim{opacity:.55}
+
+.vid-scores{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.score-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:4px 10px;border-radius:9px;background:#0d0f17;border:1px solid var(--line);font-size:12px;
+}
+.vid-actions{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding-top:10px;border-top:1px solid var(--line);
+}
+.vert-checks{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--mut)}
+.vert-checks label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.vert-checks input{accent-color:var(--acc)}
+
+/* Collapsible checklist */
+details.coverage{
+  background:var(--pan);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;
+}
+details.coverage summary{
+  cursor:pointer;font-weight:600;font-size:14px;display:flex;align-items:center;gap:8px;list-style:none;
+}
+details.coverage summary::-webkit-details-marker{display:none}
+.cov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:12px}
+.cov-item{
+  padding:10px 12px;border-radius:10px;background:var(--pan2);border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:4px;font-size:12.5px;
+}
+.cov-item.done{border-color:rgba(52,211,153,.35)}
+
+/* Sub-tabs & pills */
+.subtabs{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.subtab{
+  padding:6px 13px;border-radius:99px;font-size:12.5px;font-weight:550;
+  background:var(--pan);border:1px solid var(--line2);color:var(--mut);
+}
+.subtab.active{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* Scorecard */
+.hero-scorecard{
+  display:grid;grid-template-columns:repeat(3,minmax(150px,1fr)) 1.2fr;gap:12px;
+}
+.metric-box{
+  background:var(--pan);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px 17px;display:flex;flex-direction:column;gap:4px;
+}
+.metric-lbl{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.metric-val{font-size:32px;font-weight:750;letter-spacing:-.02em}
+.score-good{color:var(--ok)}.score-mid{color:var(--warn)}.score-bad{color:var(--err)}
+
+/* Axis cards */
+.axis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.axis-card{
+  background:var(--pan);border:1px solid var(--line);border-radius:var(--r);
+  padding:14px 16px;display:flex;flex-direction:column;gap:10px;
+}
+.axis-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.axis-score{font-size:24px;font-weight:750}
+.judge-mini{display:flex;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--mut)}
+.checks-list{display:flex;flex-direction:column;gap:5px;font-size:12px}
+.chk-ok{color:#6ee7b7}.chk-fail{color:#fca5a5}
+
+/* Defects feed */
+.defect-list{display:flex;flex-direction:column;gap:9px}
+.defect-row{
+  background:var(--pan2);border:1px solid var(--line);border-radius:11px;
+  padding:11px 14px;display:flex;flex-direction:column;gap:5px;
+}
+.defect-row.sev-CRITICAL{border-left:3px solid var(--err)}
+.defect-row.sev-HIGH{border-left:3px solid var(--warn)}
+.defect-row.sev-MEDIUM{border-left:3px solid #60a5fa}
+.defect-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px}
+.sev-tag{font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:6px;letter-spacing:.04em}
+.sev-tag.CRITICAL{background:rgba(255,107,107,.18);color:#fca5a5}
+.sev-tag.HIGH{background:rgba(245,165,36,.18);color:#fcd34d}
+.sev-tag.MEDIUM{background:rgba(96,165,250,.18);color:#93c5fd}
+.sev-tag.LOW{background:rgba(148,163,184,.16);color:#cbd5e1}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.thumb-card{
+  background:#0d0f17;border:1px solid var(--line);border-radius:11px;overflow:hidden;
+  cursor:pointer;display:flex;flex-direction:column;transition:border-color .12s,transform .12s;
+}
+.thumb-card:hover{border-color:var(--acc);transform:translateY(-1px)}
+.thumb-card img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#07080d;display:block}
+.thumb-cap{padding:7px 10px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Tables */
+.tbl-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--pan2);color:var(--mut);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.02)}
+
+/* Blind voter */
+.blind-stage{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.blind-col{
+  background:var(--pan2);border:1px solid var(--line2);border-radius:12px;
+  padding:12px;display:flex;flex-direction:column;gap:10px;
+}
+.blind-imgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.blind-imgs img{
+  width:100%;max-height:360px;object-fit:contain;background:#07080d;
+  border-radius:8px;border:1px solid var(--line);cursor:pointer;
+}
+.vote-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* Lightbox */
+.lightbox{
+  position:fixed;inset:0;z-index:80;
+  background:rgba(6,7,12,.92);backdrop-filter:blur(10px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:20px;gap:12px;
+}
+.lb-bar{width:min(1240px,96vw);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lb-stage{
+  max-width:min(1240px,96vw);max-height:calc(100vh - 110px);
+  border-radius:12px;overflow:auto;border:1px solid var(--line2);background:#0a0b12;
+  display:grid;place-items:center;
+}
+.lb-stage img{max-width:100%;max-height:calc(100vh - 114px);height:auto;width:auto;display:block}
+
+/* Matrix cell button */
+.cell-btn{
+  background:var(--pan2);border:1px solid var(--line);border-radius:8px;
+  padding:6px 9px;display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;
+  min-width:96px;text-align:left;
+}
+.cell-btn:hover{border-color:var(--acc)}
+.delta-pos{color:var(--ok);font-size:11.5px;font-weight:600}
+.delta-neg{color:var(--err);font-size:11.5px;font-weight:600}
+.delta-zero{color:var(--mut);font-size:11.5px}
+
+@media (max-width:1020px){
+  .ingest-row,.grid-2,.blind-stage,.hero-scorecard{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand-wrap">
+    <span class="brand-mark">✦</span>
+    <span class="brand-title">Eval Lab &amp; Elo Arena</span>
+  </div>
+  <a href="/" class="back-link">← Back to Studio</a>
+
+  <div class="hdr-controls">
+    <label class="hdr-field">
+      <span>Version Tag</span>
+      <input type="text" id="versionTagIn" value="v6.3-baseline" spellcheck="false">
+    </label>
+    <label class="hdr-field">
+      <span>Judge Mode</span>
+      <select id="judgeModeSel">
+        <option value="claude_sonnet" selected>Claude Sonnet 5.5 (Low · Default)</option>
+        <option value="auto_panel">Auto Panel (Sonnet 5.5 + Gemini Flash)</option>
+        <option value="claude_haiku">Claude Haiku 4.5 (Fast · CLI)</option>
+        <option value="gemini_flash">Gemini 2.5 Flash</option>
+      </select>
+    </label>
+
+    <div class="key-wrap">
+      <button type="button" class="key-pill missing" id="geminiKeyBtn">+ Add GEMINI_API_KEY</button>
+      <div class="key-popover" id="geminiKeyPop" hidden>
+        <h4>Gemini 2.5 Flash Panel Key</h4>
+        <p>Stored safely in workspace <code>.gemini_key</code> (<code>0600</code>) and never echoed in API responses. Enables dual-provider judging alongside Claude Sonnet 5.5 (low).</p>
+        <input type="password" id="geminiKeyIn" placeholder="Paste AIza… GEMINI_API_KEY" autocomplete="off" spellcheck="false">
+        <div class="form-row" style="justify-content:flex-end">
+          <button type="button" class="ghost sm" id="geminiKeyCancel">Cancel</button>
+          <button type="button" class="pri sm" id="geminiKeySave">Save Key</button>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="sm" id="refreshBtn" title="Reload benchmark, snapshots &amp; leaderboard">↻ Refresh</button>
+  </div>
+</header>
+
+<nav class="tabbar" role="tablist">
+  <button type="button" class="tabbtn active" data-tab="benchmark">Benchmark Suite <span class="tab-count mono" id="cntVideos">0</span></button>
+  <button type="button" class="tabbtn" data-tab="diagnostics">Diagnostics &amp; Defects <span class="tab-count mono" id="cntSnaps">0</span></button>
+  <button type="button" class="tabbtn" data-tab="arena">Elo Arena (A vs B) <span class="tab-count mono" id="cntPlayers">0</span></button>
+  <button type="button" class="tabbtn" data-tab="compare">Snapshots &amp; Compare</button>
+</nav>
+
+<main>
+  <!-- TAB 1: BENCHMARK SUITE -->
+  <section id="tab-benchmark" class="tab-pane">
+    <div class="ingest-row">
+      <div class="card">
+        <div class="card-hd">
+          <h3>+ Add YouTube URL</h3>
+          <span class="sub">Server-side yt-dlp + ASR + Vision OCR</span>
+        </div>
+        <div class="form-row">
+          <input type="url" id="ytUrlIn" placeholder="https://www.youtube.com/watch?v=…" spellcheck="false">
+        </div>
+        <div class="form-row">
+          <select id="ytGenreSel" style="min-width:190px">
+            <option value="Science Explainer">Science Explainer</option>
+            <option value="Chalkboard Math / Game Theory">Chalkboard Math / Game Theory</option>
+            <option value="Sports Broadcast / Analytics">Sports Broadcast / Analytics</option>
+            <option value="Vector Science &amp; Biology">Vector Science &amp; Biology</option>
+            <option value="Racket Sports Analytics">Racket Sports Analytics</option>
+            <option value="Product Keynote / Launch">Product Keynote / Launch</option>
+            <option value="Webinar / Finance / Earnings">Webinar / Finance / Earnings</option>
+            <option value="Podcast / Talking Head">Podcast / Talking Head</option>
+            <option value="General">General</option>
+          </select>
+          <input type="text" id="ytTitleIn" placeholder="Optional custom title" spellcheck="false">
+          <button type="button" class="pri" id="ytIngestBtn">Add Video to Suite</button>
+        </div>
+        <div id="ytIngestProg" class="prog-wrap" hidden>
+          <div class="prog-meta"><span id="ytIngestStage">Starting…</span><span class="mono" id="ytIngestPct">0%</span></div>
+          <div class="prog-bar"><div id="ytIngestBar"></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h3>+ Upload Local Video</h3>
+          <span class="sub">.mp4 / .mov / .mkv / .webm up to 2 GB</span>
+        </div>
+        <div class="dropzone" id="fileDropZone">
+          <div>
+            <b id="filePickName">Drop video file here or click to choose</b>
+            <div class="sub" id="filePickMeta">Streamed directly to server storage in chunks</div>
+          </div>
+          <button type="button" class="sm" id="filePickBtn">Choose File</button>
+          <input type="file" id="localVideoIn" accept=".mp4,.mov,.mkv,.webm,video/mp4,video/quicktime,video/webm,video/x-matroska" hidden>
+        </div>
+        <div class="form-row">
+          <select id="fileGenreSel" style="min-width:190px">
+            <option value="Science Explainer">Science Explainer</option>
+            <option value="Chalkboard Math / Game Theory">Chalkboard Math / Game Theory</option>
+            <option value="Sports Broadcast / Analytics">Sports Broadcast / Analytics</option>
+            <option value="Vector Science &amp; Biology">Vector Science &amp; Biology</option>
+            <option value="Racket Sports Analytics">Racket Sports Analytics</option>
+            <option value="Product Keynote / Launch">Product Keynote / Launch</option>
+            <option value="Webinar / Finance / Earnings">Webinar / Finance / Earnings</option>
+            <option value="Podcast / Talking Head">Podcast / Talking Head</option>
+            <option value="General">General</option>
+          </select>
+          <input type="text" id="fileTitleIn" placeholder="Optional custom title" spellcheck="false">
+          <button type="button" class="pri" id="fileIngestBtn" disabled>Upload Video to Suite</button>
+        </div>
+        <div id="fileIngestProg" class="prog-wrap" hidden>
+          <div class="prog-meta"><span id="fileIngestStage">Uploading…</span><span class="mono" id="fileIngestPct">0%</span></div>
+          <div class="prog-bar"><div id="fileIngestBar"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-hd">
+        <div>
+          <h2>Active Benchmark Videos</h2>
+          <div class="sub" id="benchmarkSummary">Loading benchmark videos…</div>
+        </div>
+        <div class="form-row">
+          <label class="sub" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer">
+            <input type="checkbox" id="forceStylePreviewChk" style="accent-color:var(--acc)"> Force Style Preview on Full E2E
+          </label>
+        </div>
+      </div>
+      <div class="vid-list" id="benchmarkList"></div>
+    </div>
+
+    <details class="coverage" id="coverageBox">
+      <summary>Recommended Benchmark Coverage (5 Missing Genres) <span class="pill" id="coveragePill">0 / 5</span></summary>
+      <div class="cov-grid" id="coverageGrid"></div>
+    </details>
+
+    <div class="card" id="suiteBatchCard" style="border-color:rgba(124,92,255,.45);background:linear-gradient(135deg,rgba(124,92,255,.10),var(--pan) 55%)">
+      <div class="card-hd">
+        <div>
+          <h2>✦ Run Benchmark on Entire Video Suite</h2>
+          <div class="sub" id="suiteBatchSub">Run End-to-End generation + 5-axis scoring across all videos in your suite under the active Version Tag</div>
+        </div>
+        <div class="vert-checks">
+          <label><input type="checkbox" class="suite-vchk" value="deck" checked> Deck</label>
+          <label><input type="checkbox" class="suite-vchk" value="infographic" checked> Infographic</label>
+          <label><input type="checkbox" class="suite-vchk" value="charts" checked> Charts</label>
+        </div>
+      </div>
+      <div class="form-row" style="justify-content:space-between">
+        <div class="form-row">
+          <button type="button" id="suiteEvalAllBtn">⚡ Evaluate Existing on All Videos (0)</button>
+          <button type="button" class="pri" id="suiteE2EAllBtn">✦ Run Full E2E on Entire Suite (0 videos)</button>
+          <button type="button" class="danger sm" id="suiteStopBtn" hidden>Stop After Current</button>
+        </div>
+        <span class="sub mono" id="suiteBatchMeta"></span>
+      </div>
+      <div id="suiteBatchProg" class="prog-wrap" hidden>
+        <div class="prog-meta"><span id="suiteBatchStage">Starting suite run…</span><span class="mono" id="suiteBatchPct">0%</span></div>
+        <div class="prog-bar"><div id="suiteBatchBar"></div></div>
+        <div id="suiteBatchChips" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: DIAGNOSTICS & DEFECTS -->
+  <section id="tab-diagnostics" class="tab-pane" hidden>
+    <div class="card">
+      <div class="card-hd">
+        <div class="form-row" style="flex:1">
+          <label class="hdr-field">
+            <span>Video</span>
+            <select id="diagVideoSel" style="min-width:210px"></select>
+          </label>
+          <label class="hdr-field">
+            <span>Snapshot</span>
+            <select id="diagSnapSel" style="min-width:250px"></select>
+          </label>
+        </div>
+        <div class="subtabs" id="diagVertTabs">
+          <button type="button" class="subtab active" data-vert="deck">Slide Deck</button>
+          <button type="button" class="subtab" data-vert="infographic">Mega-Infographic</button>
+          <button type="button" class="subtab" data-vert="charts">Data Charts</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="diagEmpty" class="card" hidden>
+      <div class="sub">No snapshot selected or this vertical was not evaluated in the selected snapshot yet. Run <b>Evaluate Existing</b> or <b>Run Full E2E</b> in Benchmark Suite.</div>
+    </div>
+
+    <div id="diagBody" hidden style="display:flex;flex-direction:column;gap:16px">
+      <div class="hero-scorecard">
+        <div class="metric-box">
+          <span class="metric-lbl">Content &amp; Video Fidelity</span>
+          <span class="metric-val mono" id="diagContentScore">—</span>
+          <span class="sub">Narrative + Substance / Diagrams</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-lbl">Visual Craft &amp; Style Match</span>
+          <span class="metric-val mono" id="diagVisualScore">—</span>
+          <span class="sub">Geometry + Style / Anti-Slop</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-lbl">Overall Score</span>
+          <span class="metric-val mono" id="diagOverallScore">—</span>
+          <span class="sub" id="diagSnapMeta">—</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-lbl">Judge Panel &amp; Timing</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px" id="diagJudgeBadges"></div>
+          <div class="sub" id="diagPanelNote" style="margin-top:4px"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h3>Axis Breakdown</h3>
+          <span class="sub">Independent specialized LLM checks</span>
+        </div>
+        <div class="axis-grid" id="diagAxesGrid"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h3>Concrete Defects Feed</h3>
+          <span class="sub" id="diagDefectsCount">0 defects</span>
+        </div>
+        <div class="defect-list" id="diagDefectsList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-hd">
+          <h3>Visual Inspector Gallery</h3>
+          <span class="sub">Click any image to inspect full-screen (← / → / Esc)</span>
+        </div>
+        <div class="gallery-grid" id="diagGallery"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: ELO ARENA -->
+  <section id="tab-arena" class="tab-pane" hidden>
+    <div class="card">
+      <div class="card-hd">
+        <div>
+          <h2>Bradley-Terry Elo Leaderboards</h2>
+          <div class="sub">Iterative MM MLE with 95% bootstrap confidence intervals across version tags</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <div class="subtabs" id="arenaVertTabs">
+            <button type="button" class="subtab active" data-vert="overall">All</button>
+            <button type="button" class="subtab" data-vert="deck">Slide Deck</button>
+            <button type="button" class="subtab" data-vert="infographic">Mega-Infographic</button>
+            <button type="button" class="subtab" data-vert="charts">Data Charts</button>
+          </div>
+          <span class="pill" id="agreementBadge">Human ↔ LLM: —</span>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="card-hd" style="margin-bottom:8px">
+            <h3>LLM Judge Elo</h3>
+            <span class="sub" id="llmMatchCount">0 matches</span>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>#</th><th>Version Tag</th><th>Elo ± 95% CI</th><th>W-L-T</th><th>Win %</th></tr></thead>
+              <tbody id="llmEloBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <div class="card-hd" style="margin-bottom:8px">
+            <h3>Human Calibration Elo</h3>
+            <span class="sub" id="humanVoteCount">0 votes</span>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>#</th><th>Version Tag</th><th>Elo ± 95% CI</th><th>W-L-T</th><th>Win %</th></tr></thead>
+              <tbody id="humanEloBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <details class="coverage" id="disagreementsBox" hidden>
+        <summary>Recent Human ↔ LLM Disagreements <span class="pill warn" id="disagreeCountPill">0</span></summary>
+        <div class="defect-list" id="disagreeList" style="margin-top:10px"></div>
+      </details>
+    </div>
+
+    <div class="card">
+      <div class="card-hd">
+        <div>
+          <h3>Run Auto LLM Match (A vs B)</h3>
+          <div class="sub">Runs blind side-by-side comparison in BOTH Left/Right orders to eliminate position bias</div>
+        </div>
+      </div>
+      <div class="form-row">
+        <label class="hdr-field"><span>Video</span><select id="matchVideoSel" style="min-width:190px"></select></label>
+        <label class="hdr-field"><span>Vertical</span>
+          <select id="matchVertSel">
+            <option value="deck">Slide Deck</option>
+            <option value="infographic">Mega-Infographic</option>
+            <option value="charts">Data Charts</option>
+          </select>
+        </label>
+        <label class="hdr-field"><span>Snapshot A</span><select id="matchSnapASel" style="min-width:220px"></select></label>
+        <label class="hdr-field"><span>Snapshot B</span><select id="matchSnapBSel" style="min-width:220px"></select></label>
+        <button type="button" class="pri" id="runMatchBtn">Run Blind A vs B Match (with A↔B swap)</button>
+      </div>
+      <div id="matchProg" class="prog-wrap" hidden>
+        <div class="prog-meta"><span id="matchStage">Running match…</span><span class="mono" id="matchPct">0%</span></div>
+        <div class="prog-bar"><div id="matchBar"></div></div>
+      </div>
+      <div id="matchVerdictBox" class="defect-row" hidden></div>
+    </div>
+
+    <div class="card">
+      <div class="card-hd">
+        <div>
+          <h3>Blind Human Calibration Voter</h3>
+          <div class="sub">Version tags stay hidden until you cast your vote; style reference sheet is shown for fidelity check</div>
+        </div>
+        <div class="form-row">
+          <select id="blindVertSel">
+            <option value="all">Any Vertical</option>
+            <option value="deck">Slide Deck</option>
+            <option value="infographic">Mega-Infographic</option>
+            <option value="charts">Data Charts</option>
+          </select>
+          <button type="button" class="pri" id="loadBlindPairBtn">Load Blind Pair</button>
+        </div>
+      </div>
+
+      <div id="blindEmpty" class="sub">Click <b>Load Blind Pair</b> to compare two snapshots of the same video side-by-side without knowing their version tags. Need at least 2 snapshots on the same video &amp; vertical.</div>
+
+      <div id="blindBody" hidden style="display:flex;flex-direction:column;gap:14px">
+        <div class="card-hd">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <b id="blindVideoTitle">Video</b>
+            <span class="pill acc" id="blindVertBadge">deck</span>
+          </div>
+          <div id="blindStyleRefWrap" style="display:flex;align-items:center;gap:8px"></div>
+        </div>
+
+        <div class="blind-stage">
+          <div class="blind-col">
+            <div class="card-hd">
+              <h4>Candidate Left</h4>
+              <span class="pill" id="blindLeftTag">Hidden until vote</span>
+            </div>
+            <div class="blind-imgs" id="blindLeftImgs"></div>
+          </div>
+          <div class="blind-col">
+            <div class="card-hd">
+              <h4>Candidate Right</h4>
+              <span class="pill" id="blindRightTag">Hidden until vote</span>
+            </div>
+            <div class="blind-imgs" id="blindRightImgs"></div>
+          </div>
+        </div>
+
+        <div class="vote-bar">
+          <input type="text" id="blindNoteIn" placeholder="Optional 1-line rationale (e.g. Left diagram is cleaner, Right has text overlap)" style="flex:1;min-width:240px" spellcheck="false">
+          <button type="button" class="ok" id="voteLeftBtn">← Left Wins</button>
+          <button type="button" id="voteTieBtn">Tie</button>
+          <button type="button" class="ok" id="voteRightBtn">Right Wins →</button>
+        </div>
+
+        <div id="blindRevealBox" class="defect-row" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: SNAPSHOTS & COMPARE -->
+  <section id="tab-compare" class="tab-pane" hidden>
+    <div class="card">
+      <div class="card-hd">
+        <div>
+          <h2>Version Comparison Matrix</h2>
+          <div class="sub">Compare scores and deltas across saved version tags and benchmark videos (click any cell to open Diagnostics)</div>
+        </div>
+        <div class="form-row">
+          <div class="subtabs" id="cmpVertTabs">
+            <button type="button" class="subtab active" data-vert="overall">Overall</button>
+            <button type="button" class="subtab" data-vert="deck">Slide Deck</button>
+            <button type="button" class="subtab" data-vert="infographic">Mega-Infographic</button>
+            <button type="button" class="subtab" data-vert="charts">Data Charts</button>
+          </div>
+          <label class="hdr-field">
+            <span>Baseline Tag</span>
+            <select id="cmpBaselineSel"></select>
+          </label>
+        </div>
+      </div>
+      <div class="tbl-wrap" id="cmpMatrixWrap"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-hd">
+        <h3>All Saved Snapshots</h3>
+        <span class="sub" id="allSnapsSummary">0 snapshots</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Snapshot ID</th><th>Video</th><th>Version Tag</th><th>Mode</th><th>Deck</th><th>Infographic</th><th>Charts</th><th>Created</th><th></th></tr></thead>
+          <tbody id="allSnapsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast-bar" id="toastBar"></div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lb-bar">
+    <div style="display:flex;align-items:center;gap:10px;min-width:0">
+      <b id="lbCaption" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Preview</b>
+      <span class="pill mono" id="lbCounter">1 / 1</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px">
+      <button type="button" class="sm" id="lbPrev">← Prev</button>
+      <button type="button" class="sm" id="lbNext">Next →</button>
+      <button type="button" class="sm" id="lbClose">Esc ✕</button>
+    </div>
+  </div>
+  <div class="lb-stage"><img id="lbImg" src="" alt="Preview"></div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  const S = {
+    state: null,
+    activeTab: 'benchmark',
+    diagVideo: '',
+    diagSnapId: '',
+    diagVert: 'deck',
+    arenaVert: 'overall',
+    cmpVert: 'overall',
+    cmpBaseline: '',
+    selectedFile: null,
+    activeJobs: {},      // slug -> job_id
+    blindPair: null,
+    lbItems: [],
+    lbIdx: 0,
+  };
+
+  async function safeJson(res) {
+    const txt = await res.text();
+    let data = null;
+    if (txt) {
+      try {
+        data = JSON.parse(txt);
+      } catch (_) {
+        data = null;
+      }
+    }
+    if (!res.ok) {
+      const msg = (data && (data.error || data.message)) || txt.slice(0, 240) || `HTTP ${res.status}`;
+      throw new Error(msg);
+    }
+    if (!data || typeof data !== 'object') {
+      throw new Error(`Unexpected non-JSON response (${res.status})`);
+    }
+    return data;
+  }
+
+  function toast(msg, kind = 'ok', ms = 4200) {
+    const el = document.createElement('div');
+    el.className = `toast ${kind}`;
+    el.textContent = String(msg || '');
+    $('toastBar').appendChild(el);
+    setTimeout(() => el.remove(), ms);
+  }
+
+  function fmtDur(sec) {
+    const n = Math.max(0, Math.round(Number(sec) || 0));
+    const m = Math.floor(n / 60);
+    const s = n % 60;
+    return `${m}:${String(s).padStart(2, '0')}`;
+  }
+
+  function fmtScore(v) {
+    if (v === null || v === undefined || Number.isNaN(Number(v))) return '—';
+    return Number(v).toFixed(1);
+  }
+
+  function scoreClass(v) {
+    const n = Number(v);
+    if (Number.isNaN(n)) return '';
+    if (n >= 82) return 'score-good';
+    if (n >= 65) return 'score-mid';
+    return 'score-bad';
+  }
+
+  function fmtDate(iso) {
+    if (!iso) return '—';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return String(iso).slice(0, 19);
+    return d.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  }
+
+  function vertLabel(v) {
+    return ({ deck: 'Slide Deck', infographic: 'Mega-Infographic', charts: 'Data Charts', overall: 'All' })[v] || v;
+  }
+
+  function extractScores(vObj) {
+    if (!vObj || typeof vObj !== 'object') return null;
+    const c = vObj.content_score ?? vObj.content ?? null;
+    const vis = vObj.visual_score ?? vObj.visual ?? null;
+    const ov = vObj.overall_score ?? vObj.overall ?? (c != null && vis != null ? (Number(c) + Number(vis)) / 2 : null);
+    if (c == null && vis == null && ov == null) return null;
+    return { content: c, visual: vis, overall: ov };
+  }
+
+  function getSnapVertical(snap, vert) {
+    if (!snap || typeof snap !== 'object') return null;
+    const er = snap.eval_results || snap.verticals || snap.results || {};
+    if (er && typeof er === 'object' && er[vert] && typeof er[vert] === 'object') return er[vert];
+    if (snap[vert] && typeof snap[vert] === 'object') return snap[vert];
+    return null;
+  }
+
+  function collectVisualImages(vertObj, snap, vert) {
+    const out = [];
+    const seen = new Set();
+    const push = (url, caption) => {
+      if (!url || typeof url !== 'string') return;
+      const u = url.trim();
+      if (!u || seen.has(u)) return;
+      seen.add(u);
+      out.push({ url: u, caption: caption || u.split('/').pop() || 'Preview' });
+    };
+
+    const visuals = vertObj?.visuals || {};
+    if (typeof visuals.style_ref_url === 'string') push(visuals.style_ref_url, 'Style Reference Sheet (Bucket A)');
+    if (typeof visuals.diagram_refs_url === 'string') push(visuals.diagram_refs_url, 'Diagram Refs Sheet (Bucket B)');
+    if (typeof snap?.style_ref_url === 'string') push(snap.style_ref_url, 'Style Reference Sheet (Bucket A)');
+    if (typeof snap?.diagram_refs_url === 'string') push(snap.diagram_refs_url, 'Diagram Refs Sheet (Bucket B)');
+
+    const snapArt = snap?.artifact_urls?.[vert];
+    if (Array.isArray(snapArt)) {
+      snapArt.forEach((u, i) => push(u, `${vertLabel(vert)} Artifact ${i + 1}`));
+    }
+    const snapEvalVis = snap?.eval_visual_urls?.[vert];
+    if (Array.isArray(snapEvalVis)) {
+      snapEvalVis.forEach((u, i) => push(u, `Eval Sheet ${i + 1}`));
+    }
+
+    const pu = visuals.preview_urls;
+    if (Array.isArray(pu)) {
+      pu.forEach((item, i) => {
+        if (typeof item === 'string') push(item, `Preview ${i + 1}`);
+        else if (item && typeof item === 'object') push(item.url || item.src, item.label || item.caption || `Preview ${i + 1}`);
+      });
+    } else if (pu && typeof pu === 'object') {
+      if (pu.style_ref) push(pu.style_ref, 'Style Reference Sheet (Bucket A)');
+      if (pu.diagram_refs) push(pu.diagram_refs, 'Diagram Refs Sheet (Bucket B)');
+      for (const [k, val] of Object.entries(pu)) {
+        if (k === 'style_ref' || k === 'diagram_refs') continue;
+        if (typeof val === 'string') push(val, k);
+        else if (Array.isArray(val)) {
+          val.forEach((x, i) => {
+            if (typeof x === 'string') push(x, `${k} ${i + 1}`);
+            else if (x && typeof x === 'object') push(x.url || x.src, x.label || `${k} ${i + 1}`);
+          });
+        }
+      }
+    }
+
+    for (const key of ['judge_image_urls', 'images', 'sheets', 'bands', 'charts', 'slides', 'artifact_urls']) {
+      const arr = visuals[key] || vertObj?.[key];
+      if (Array.isArray(arr)) {
+        arr.forEach((x, i) => {
+          if (typeof x === 'string') push(x, `${key} ${i + 1}`);
+          else if (x && typeof x === 'object') push(x.url || x.src || x.png_url, x.label || x.title || `${key} ${i + 1}`);
+        });
+      }
+    }
+    return out;
+  }
+
+  /* Lightbox */
+  function openLightbox(items, startIdx = 0) {
+    if (!items || !items.length) return;
+    S.lbItems = items;
+    S.lbIdx = Math.max(0, Math.min(startIdx, items.length - 1));
+    renderLightbox();
+    $('lightbox').hidden = false;
+  }
+  function renderLightbox() {
+    const it = S.lbItems[S.lbIdx];
+    if (!it) return;
+    $('lbImg').src = it.url;
+    $('lbCaption').textContent = it.caption || 'Preview';
+    $('lbCounter').textContent = `${S.lbIdx + 1} / ${S.lbItems.length}`;
+    $('lbPrev').disabled = S.lbItems.length <= 1;
+    $('lbNext').disabled = S.lbItems.length <= 1;
+  }
+  function stepLightbox(delta) {
+    if (!S.lbItems.length) return;
+    S.lbIdx = (S.lbIdx + delta + S.lbItems.length) % S.lbItems.length;
+    renderLightbox();
+  }
+  $('lbPrev').onclick = () => stepLightbox(-1);
+  $('lbNext').onclick = () => stepLightbox(1);
+  $('lbClose').onclick = () => { $('lightbox').hidden = true; };
+  $('lightbox').onclick = (e) => { if (e.target === $('lightbox')) $('lightbox').hidden = true; };
+  document.addEventListener('keydown', (e) => {
+    if ($('lightbox').hidden) return;
+    if (e.key === 'Escape') $('lightbox').hidden = true;
+    else if (e.key === 'ArrowLeft') stepLightbox(-1);
+    else if (e.key === 'ArrowRight') stepLightbox(1);
+  });
+
+  /* Job Polling */
+  async function pollJob(jobId, onProgress) {
+    while (true) {
+      const data = await safeJson(await fetch(`/api/eval/job/${encodeURIComponent(jobId)}`, { cache: 'no-store' }));
+      const job = data.job || data;
+      if (onProgress) onProgress(job);
+      const st = String(job.state || job.status || '').toLowerCase();
+      if (st === 'done' || st === 'completed' || st === 'succeeded') return job;
+      if (st === 'error' || st === 'failed') throw new Error(job.error || job.detail || 'Eval job failed');
+      await new Promise((r) => setTimeout(r, 950));
+    }
+  }
+
+  /* State Loading & Header */
+  async function loadState() {
+    const data = await safeJson(await fetch('/api/eval/state', { cache: 'no-store' }));
+    S.state = data;
+    renderAll();
+  }
+
+  function renderHeader() {
+    const st = S.state || {};
+    const js = st.judge_status || {};
+    const geminiOk = Boolean(js.gemini_active ?? (js.gemini_configured && js.gemini_sdk_installed));
+    const pill = $('geminiKeyBtn');
+    if (geminiOk) {
+      pill.className = 'key-pill active';
+      pill.textContent = js.gemini_provider === 'gemini_cli'
+        ? '✓ Gemini 2.5 Flash (CLI OAuth)'
+        : '✓ Gemini 2.5 Flash Active';
+    } else if (js.gemini_cli_installed && !js.gemini_cli_logged_in) {
+      pill.className = 'key-pill missing';
+      pill.textContent = '⚠ Login `gemini` CLI / Key';
+    } else {
+      pill.className = 'key-pill missing';
+      pill.textContent = '+ Gemini CLI OAuth / Key';
+    }
+    if (js.panel_note) pill.title = js.panel_note;
+    if (st.judge_mode) {
+      $('judgeModeSel').value = st.judge_mode;
+    }
+    const videos = st.benchmark?.videos || [];
+    const snaps = st.snapshots || [];
+    const players = st.leaderboard?.overall?.llm || st.leaderboard?.llm?.overall || [];
+    $('cntVideos').textContent = String(videos.length);
+    $('cntSnaps').textContent = String(snaps.length);
+    $('cntPlayers').textContent = String(players.length || (st.leaderboard?.version_tags || []).length);
+  }
+
+  /* Tab 1: Benchmark Suite */
+  function renderBenchmark() {
+    const bm = S.state?.benchmark || {};
+    const videos = bm.videos || [];
+    const counts = bm.counts || {};
+    $('benchmarkSummary').textContent = `${counts.total ?? videos.length} videos · ${counts.with_session ?? videos.filter((v) => v.has_session).length} with session · ${counts.evaluated ?? videos.filter((v) => v.snapshot_count > 0).length} evaluated`;
+
+    const listEl = $('benchmarkList');
+    if (!videos.length) {
+      listEl.innerHTML = '<div class="sub">No benchmark videos yet. Add a YouTube URL or upload a local video above.</div>';
+    } else {
+      listEl.innerHTML = videos.map((v) => {
+        const arts = v.artifacts || {};
+        const ls = v.latest_scores || {};
+        const scoreBadges = ['deck', 'infographic', 'charts'].map((vert) => {
+          const sc = extractScores(ls[vert]);
+          if (!sc) return '';
+          return `<span class="score-chip"><span>${esc(vertLabel(vert))}</span><b class="mono ${scoreClass(sc.content)}">C:${fmtScore(sc.content)}</b><b class="mono ${scoreClass(sc.visual)}">V:${fmtScore(sc.visual)}</b></span>`;
+        }).filter(Boolean).join('');
+
+        return `
+        <div class="vid-card" data-slug="${esc(v.slug)}">
+          <div class="vid-top">
+            <div>
+              <div class="vid-title">
+                <span>${esc(v.title || v.slug)}</span>
+                <span class="pill acc">${esc(v.genre || v.tier || 'General')}</span>
+                ${v.tier && v.tier !== v.genre ? `<span class="pill">${esc(v.tier)}</span>` : ''}
+                ${v.latest_version_tag ? `<span class="pill ok mono">${esc(v.latest_version_tag)}</span>` : ''}
+                ${v.latest_run_id ? `<span class="pill mono" title="Latest isolated E2E run_id">run:${esc(v.latest_run_id)}</span>` : ''}
+              </div>
+              <div class="vid-meta">
+                <span class="mono">${esc(v.slug)}</span>
+                <span>·</span>
+                <span class="mono">${fmtDur(v.duration_s)}</span>
+                <span>·</span>
+                <span>${esc(v.source_type || 'session')}</span>
+                <span>·</span>
+                <span class="mono">${v.snapshot_count || 0} snapshots</span>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+              <span class="pill ${arts.deck ? 'ok' : 'dim'}">${arts.deck ? '✓' : '·'} Deck</span>
+              <span class="pill ${arts.infographic ? 'ok' : 'dim'}">${arts.infographic ? '✓' : '·'} Infographic</span>
+              <span class="pill ${arts.charts ? 'ok' : 'dim'}">${arts.charts ? '✓' : '·'} Charts</span>
+            </div>
+          </div>
+
+          ${scoreBadges ? `<div class="vid-scores">${scoreBadges}</div>` : '<div class="sub">Not evaluated yet — run Evaluate Existing or Run Full E2E.</div>'}
+
+          <div class="vid-actions">
+            <div class="vert-checks">
+              <label><input type="checkbox" class="vchk" value="deck" ${arts.deck || !v.snapshot_count ? 'checked' : ''}> Deck</label>
+              <label><input type="checkbox" class="vchk" value="infographic" ${arts.infographic || !v.snapshot_count ? 'checked' : ''}> Infographic</label>
+              <label><input type="checkbox" class="vchk" value="charts" ${arts.charts || !v.snapshot_count ? 'checked' : ''}> Charts</label>
+            </div>
+            <div class="form-row">
+              ${v.latest_snapshot_id ? `<button type="button" class="sm ghost btn-inspect" data-snap="${esc(v.latest_snapshot_id)}">Inspect Latest →</button>` : ''}
+              <button type="button" class="sm btn-eval-only" ${!v.has_session ? 'disabled' : ''}>Evaluate Existing <span class="dim">(~20s)</span></button>
+              <button type="button" class="sm pri btn-full-e2e" ${!v.has_session ? 'disabled' : ''}>Run Full E2E <span style="opacity:.8">(~3m)</span></button>
+              <button type="button" class="sm danger ghost btn-remove" title="Remove video from benchmark suite">✕ Remove</button>
+            </div>
+          </div>
+
+          <div class="prog-wrap vid-prog" hidden>
+            <div class="prog-meta"><span class="vp-stage">Running…</span><span class="mono vp-pct">0%</span></div>
+            <div class="prog-bar"><div class="vp-bar"></div></div>
+          </div>
+        </div>`;
+      }).join('');
+
+      listEl.querySelectorAll('.vid-card').forEach((card) => {
+        const slug = card.dataset.slug;
+        const selectedVerticals = () => [...card.querySelectorAll('.vchk:checked')].map((c) => c.value);
+        card.querySelector('.btn-eval-only')?.addEventListener('click', () => runBenchmarkJob(slug, 'eval_only', selectedVerticals(), card));
+        card.querySelector('.btn-full-e2e')?.addEventListener('click', () => runBenchmarkJob(slug, 'full_e2e', selectedVerticals(), card));
+        card.querySelector('.btn-inspect')?.addEventListener('click', (e) => {
+          S.diagVideo = slug;
+          S.diagSnapId = e.currentTarget.dataset.snap;
+          switchTab('diagnostics');
+        });
+        card.querySelector('.btn-remove')?.addEventListener('click', async () => {
+          const vTitle = card.querySelector('.vid-title span')?.textContent || slug;
+          if (!confirm(`Remove "${vTitle}" from Benchmark Suite?`)) return;
+          try {
+            await safeJson(await fetch('/api/eval/benchmark/remove', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ slug }),
+            }));
+            toast(`Removed "${vTitle}" from suite.`, 'ok');
+            await loadState();
+          } catch (err) {
+            toast(err.message || 'Failed to remove video', 'err');
+          }
+        });
+      });
+    }
+
+    const slots = bm.missing_genre_slots || [];
+    const covGrid = $('coverageGrid');
+    const coveredCount = slots.filter((s) => typeof s === 'object' && s.covered).length;
+    $('coveragePill').textContent = `${coveredCount} / ${slots.length}`;
+    covGrid.innerHTML = slots.map((slot) => {
+      if (typeof slot === 'string') {
+        return `<div class="cov-item"><b>${esc(slot)}</b><span class="mut">Pending benchmark video</span></div>`;
+      }
+      const ok = Boolean(slot.covered);
+      return `<div class="cov-item ${ok ? 'done' : ''}">
+        <div style="display:flex;justify-content:space-between;gap:6px"><b>${esc(slot.label || slot.genre || slot.title || 'Genre Slot')}</b><span>${ok ? '✓' : '○'}</span></div>
+        ${slot.description ? `<span class="mut">${esc(slot.description)}</span>` : ''}
+      </div>`;
+    }).join('');
+
+    const readyVideos = videos.filter((v) => v.has_session);
+    const nReady = readyVideos.length;
+    if ($('suiteEvalAllBtn')) {
+      $('suiteEvalAllBtn').textContent = `⚡ Evaluate Existing on All Videos (${nReady})`;
+      if (!S.suiteRunning) $('suiteEvalAllBtn').disabled = nReady === 0;
+    }
+    if ($('suiteE2EAllBtn')) {
+      $('suiteE2EAllBtn').textContent = `✦ Run Full E2E on Entire Suite (${nReady} video${nReady === 1 ? '' : 's'})`;
+      if (!S.suiteRunning) $('suiteE2EAllBtn').disabled = nReady === 0;
+    }
+    if ($('suiteBatchMeta')) {
+      $('suiteBatchMeta').textContent = `Tag: ${$('versionTagIn')?.value.trim() || 'v6.3-baseline'} · Judge: ${$('judgeModeSel')?.value || 'auto_panel'}`;
+    }
+  }
+
+  async function runEntireSuite(mode) {
+    const videos = (S.state?.benchmark?.videos || []).filter((v) => v.has_session);
+    if (!videos.length) {
+      toast('No ingested videos in Benchmark Suite yet.', 'warn');
+      return;
+    }
+    const verticals = [...document.querySelectorAll('.suite-vchk:checked')].map((c) => c.value);
+    if (!verticals.length) {
+      toast('Select at least one vertical (Deck, Infographic, or Charts).', 'warn');
+      return;
+    }
+    const versionTag = $('versionTagIn').value.trim() || (mode === 'eval_only' ? 'v6.3-baseline' : 'v6.3-run');
+    const judgeMode = $('judgeModeSel').value;
+    const forceStyle = Boolean($('forceStylePreviewChk')?.checked);
+
+    S.suiteRunning = true;
+    S.suiteStopRequested = false;
+    $('suiteEvalAllBtn').disabled = true;
+    $('suiteE2EAllBtn').disabled = true;
+    $('suiteStopBtn').hidden = false;
+    $('suiteBatchProg').hidden = false;
+
+    const statuses = videos.map((v) => ({ slug: v.slug, title: v.title || v.slug, st: 'pending' }));
+    const renderChips = () => {
+      $('suiteBatchChips').innerHTML = statuses.map((it) => {
+        const cls = it.st === 'done' ? 'ok' : it.st === 'running' ? 'acc' : it.st === 'error' ? 'err' : 'dim';
+        const ico = it.st === 'done' ? '✓' : it.st === 'running' ? '⏳' : it.st === 'error' ? '✕' : '○';
+        return `<span class="pill ${cls}">${ico} ${esc(it.title)}</span>`;
+      }).join('');
+    };
+    renderChips();
+
+    let doneCount = 0;
+    let errCount = 0;
+    try {
+      for (let i = 0; i < videos.length; i++) {
+        if (S.suiteStopRequested) {
+          toast(`Stopped suite after ${doneCount}/${videos.length} videos.`, 'warn', 4500);
+          break;
+        }
+        const v = videos[i];
+        statuses[i].st = 'running';
+        renderChips();
+        const basePct = (i / videos.length) * 100;
+        const spanPct = 100 / videos.length;
+        $('suiteBatchStage').textContent = `Video ${i + 1}/${videos.length}: ${v.title || v.slug} — starting ${mode === 'eval_only' ? 'evaluation' : 'Full E2E'}…`;
+        $('suiteBatchPct').textContent = `${Math.round(basePct)}%`;
+        $('suiteBatchBar').style.width = `${basePct}%`;
+
+        try {
+          const res = await safeJson(await fetch('/api/eval/run', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              slug: v.slug,
+              mode,
+              version_tag: versionTag,
+              judge_mode: judgeMode,
+              verticals,
+              force_style_preview: forceStyle,
+            }),
+          }));
+          await pollJob(res.job_id, (j) => {
+            const subPct = Math.max(0, Math.min(100, Number(j.pct ?? j.progress ?? 0)));
+            const totPct = basePct + (subPct / 100) * spanPct;
+            $('suiteBatchStage').textContent = `Video ${i + 1}/${videos.length}: ${v.title || v.slug} — ${j.stage || 'Running'}${j.detail ? ` (${j.detail})` : ''}`;
+            $('suiteBatchPct').textContent = `${Math.round(totPct)}%`;
+            $('suiteBatchBar').style.width = `${totPct}%`;
+          });
+          statuses[i].st = 'done';
+          doneCount++;
+        } catch (err) {
+          statuses[i].st = 'error';
+          errCount++;
+          toast(`${v.title || v.slug}: ${err.message}`, 'err', 5000);
+        }
+        renderChips();
+        await loadState();
+      }
+      if (!S.suiteStopRequested) {
+        $('suiteBatchPct').textContent = '100%';
+        $('suiteBatchBar').style.width = '100%';
+        $('suiteBatchStage').textContent = `Suite complete: ${doneCount}/${videos.length} succeeded${errCount ? ` (${errCount} failed)` : ''} · Tag: ${versionTag}`;
+        toast(`Entire suite finished (${doneCount}/${videos.length}) under ${versionTag}!`, errCount ? 'warn' : 'ok', 6000);
+      }
+    } finally {
+      S.suiteRunning = false;
+      S.suiteStopRequested = false;
+      $('suiteStopBtn').hidden = true;
+      renderBenchmark();
+    }
+  }
+
+  async function runBenchmarkJob(slug, mode, verticals, cardEl) {
+    if (!verticals.length) {
+      toast('Select at least one vertical (Deck, Infographic, or Charts).', 'warn');
+      return;
+    }
+    const versionTag = $('versionTagIn').value.trim() || (mode === 'eval_only' ? 'v6.3-baseline' : 'v6.3-run');
+    const judgeMode = $('judgeModeSel').value;
+    const forceStyle = Boolean($('forceStylePreviewChk').checked);
+
+    const prog = cardEl.querySelector('.vid-prog');
+    const stEl = cardEl.querySelector('.vp-stage');
+    const pctEl = cardEl.querySelector('.vp-pct');
+    const barEl = cardEl.querySelector('.vp-bar');
+    const btns = cardEl.querySelectorAll('button');
+    btns.forEach((b) => { b.disabled = true; });
+    prog.hidden = false;
+    stEl.textContent = mode === 'eval_only' ? 'Starting evaluation…' : 'Starting full E2E pipeline…';
+    pctEl.textContent = '2%';
+    barEl.style.width = '2%';
+
+    try {
+      const res = await safeJson(await fetch('/api/eval/run', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          slug,
+          mode,
+          version_tag: versionTag,
+          judge_mode: judgeMode,
+          verticals,
+          force_style_preview: forceStyle,
+        }),
+      }));
+      const job = await pollJob(res.job_id, (j) => {
+        const pct = Math.max(0, Math.min(100, Number(j.pct ?? j.progress ?? 0)));
+        stEl.textContent = `${j.stage || 'Running'}${j.detail ? ` — ${j.detail}` : ''}`;
+        pctEl.textContent = `${Math.round(pct)}%`;
+        barEl.style.width = `${pct}%`;
+      });
+      toast(`${slug} (${versionTag}) complete!`, 'ok');
+      const snapId = job.result?.snapshot_id || job.result?.id;
+      await loadState();
+      if (snapId) {
+        S.diagVideo = slug;
+        S.diagSnapId = snapId;
+      }
+    } catch (err) {
+      toast(err.message || String(err), 'err', 6000);
+      stEl.textContent = `Error: ${err.message}`;
+    } finally {
+      btns.forEach((b) => { b.disabled = false; });
+    }
+  }
+
+  /* Tab 2: Diagnostics & Defects */
+  function renderDiagnostics() {
+    const videos = S.state?.benchmark?.videos || [];
+    const allSnaps = S.state?.snapshots || [];
+
+    const vSel = $('diagVideoSel');
+    const sSel = $('diagSnapSel');
+    if (!videos.length && !allSnaps.length) {
+      vSel.innerHTML = '<option value="">No videos</option>';
+      sSel.innerHTML = '<option value="">No snapshots</option>';
+      $('diagEmpty').hidden = false;
+      $('diagBody').hidden = true;
+      return;
+    }
+
+    if (!S.diagVideo || !videos.some((v) => v.slug === S.diagVideo)) {
+      const withSnaps = videos.find((v) => v.snapshot_count > 0) || videos[0];
+      S.diagVideo = withSnaps ? withSnaps.slug : (allSnaps[0]?.slug || '');
+    }
+
+    vSel.innerHTML = videos.map((v) => `<option value="${esc(v.slug)}">${esc(v.title || v.slug)} (${v.snapshot_count || 0})</option>`).join('');
+    vSel.value = S.diagVideo;
+
+    const vidSnaps = allSnaps.filter((sn) => sn.slug === S.diagVideo);
+    if (!vidSnaps.length) {
+      sSel.innerHTML = '<option value="">No snapshots for this video</option>';
+      $('diagEmpty').hidden = false;
+      $('diagBody').hidden = true;
+      return;
+    }
+
+    if (!S.diagSnapId || !vidSnaps.some((sn) => sn.snapshot_id === S.diagSnapId)) {
+      S.diagSnapId = vidSnaps[0].snapshot_id;
+    }
+
+    sSel.innerHTML = vidSnaps.map((sn) => {
+      const ov = sn.overall_score != null ? ` · ${fmtScore(sn.overall_score)}` : '';
+      const rid = sn.run_id ? ` · run:${sn.run_id}` : '';
+      return `<option value="${esc(sn.snapshot_id)}">${esc(sn.version_tag || sn.snapshot_id)}${rid}${ov} (${fmtDate(sn.created_at)})</option>`;
+    }).join('');
+    sSel.value = S.diagSnapId;
+
+    const snap = vidSnaps.find((sn) => sn.snapshot_id === S.diagSnapId) || vidSnaps[0];
+    const vertObj = getSnapVertical(snap, S.diagVert);
+    $('diagVertTabs').querySelectorAll('.subtab').forEach((b) => {
+      b.classList.toggle('active', b.dataset.vert === S.diagVert);
+    });
+
+    const hasAxes = vertObj?.axes && Object.keys(vertObj.axes).length > 0;
+    if (!vertObj || (vertObj.ok === false && !hasAxes)) {
+      $('diagEmpty').hidden = false;
+      $('diagEmpty').querySelector('.sub').textContent = vertObj?.error
+        ? `Error evaluating ${vertLabel(S.diagVert)}: ${vertObj.error}`
+        : `No ${vertLabel(S.diagVert)} evaluation found in snapshot ${snap.version_tag || snap.snapshot_id}.`;
+      $('diagBody').hidden = true;
+      return;
+    }
+
+    $('diagEmpty').hidden = true;
+    $('diagBody').hidden = false;
+
+    const sc = extractScores(vertObj) || {};
+    $('diagContentScore').textContent = fmtScore(sc.content);
+    $('diagContentScore').className = `metric-val mono ${scoreClass(sc.content)}`;
+    $('diagVisualScore').textContent = fmtScore(sc.visual);
+    $('diagVisualScore').className = `metric-val mono ${scoreClass(sc.visual)}`;
+    $('diagOverallScore').textContent = fmtScore(sc.overall);
+    $('diagOverallScore').className = `metric-val mono ${scoreClass(sc.overall)}`;
+    $('diagSnapMeta').textContent = `${snap.version_tag || ''}${snap.run_id ? ` · run:${snap.run_id}` : ''} · ${snap.run_mode || ''} · ${fmtDate(snap.created_at)}`;
+
+    const judges = vertObj.judges_used || [];
+    const elapsed = vertObj.elapsed_s != null ? `${Number(vertObj.elapsed_s).toFixed(1)}s` : '';
+    const badgesEl = $('diagJudgeBadges');
+    badgesEl.innerHTML = (Array.isArray(judges) ? judges : [judges]).filter(Boolean).map((j) => `<span class="pill acc">${esc(j)}</span>`).join('')
+      + (elapsed ? `<span class="pill mono">⏱ ${esc(elapsed)}</span>` : '');
+    $('diagPanelNote').textContent = vertObj.panel_note || '';
+
+    // Axes
+    const axesMeta = S.state?.axes || {};
+    const vertAxes = S.state?.vertical_axes?.[S.diagVert] || Object.keys(vertObj.axes || {});
+    const axesData = vertObj.axes || {};
+    $('diagAxesGrid').innerHTML = vertAxes.map((axKey) => {
+      const ax = axesData[axKey] || {};
+      const meta = axesMeta[axKey] || {};
+      const label = meta.label || meta.title || axKey;
+      const group = meta.group || ax.group || '';
+      const score = ax.score;
+      const pj = ax.per_judge || {};
+      const pjLine = Object.entries(pj).map(([jk, jv]) => {
+        const jsVal = typeof jv === 'object' ? (jv?.score ?? '—') : jv;
+        return `<span>${esc(jk)}: <b class="mono">${esc(jsVal)}</b></span>`;
+      }).join(' · ');
+      const passed = Array.isArray(ax.passed_checks) ? ax.passed_checks : [];
+      const failed = Array.isArray(ax.failed_checks) ? ax.failed_checks : [];
+      return `
+      <div class="axis-card">
+        <div class="axis-head">
+          <div>
+            <b>${esc(label)}</b>
+            ${group ? `<div style="margin-top:3px"><span class="pill">${esc(group)}</span></div>` : ''}
+          </div>
+          <span class="axis-score mono ${scoreClass(score)}">${fmtScore(score)}</span>
+        </div>
+        ${pjLine ? `<div class="judge-mini">${pjLine}</div>` : ''}
+        ${ax.summary ? `<div class="sub" style="color:#d1d6eb">${esc(ax.summary)}</div>` : ''}
+        <div class="checks-list">
+          ${failed.map((c) => `<div class="chk-fail">✕ ${esc(c)}</div>`).join('')}
+          ${passed.map((c) => `<div class="chk-ok">✓ ${esc(c)}</div>`).join('')}
+        </div>
+      </div>`;
+    }).join('');
+
+    // Defects
+    const sevRank = { CRITICAL: 0, HIGH: 1, MEDIUM: 2, LOW: 3 };
+    const defects = [...(vertObj.top_defects || vertObj.defects || [])].sort(
+      (a, b) => (sevRank[String(a.severity || 'LOW').toUpperCase()] ?? 9) - (sevRank[String(b.severity || 'LOW').toUpperCase()] ?? 9)
+    );
+    $('diagDefectsCount').textContent = `${defects.length} defect${defects.length === 1 ? '' : 's'}`;
+    if (!defects.length) {
+      $('diagDefectsList').innerHTML = '<div class="sub">No defects reported for this vertical.</div>';
+    } else {
+      $('diagDefectsList').innerHTML = defects.map((d) => {
+        const sev = String(d.severity || 'MEDIUM').toUpperCase();
+        return `
+        <div class="defect-row sev-${esc(sev)}">
+          <div class="defect-top">
+            <span class="sev-tag ${esc(sev)}">${esc(sev)}</span>
+            ${d.axis ? `<span class="pill">${esc(axesMeta[d.axis]?.label || d.axis)}</span>` : ''}
+            ${d.location ? `<b class="mono">${esc(d.location)}</b>` : ''}
+          </div>
+          <div>${esc(d.issue || d.description || '')}</div>
+          ${d.fix ? `<div class="sub" style="color:#a7f3d0">Fix: ${esc(d.fix)}</div>` : ''}
+        </div>`;
+      }).join('');
+    }
+
+    // Gallery
+    const imgs = collectVisualImages(vertObj, snap, S.diagVert);
+    const galEl = $('diagGallery');
+    if (!imgs.length) {
+      galEl.innerHTML = '<div class="sub">No visual preview images attached to this snapshot.</div>';
+    } else {
+      galEl.innerHTML = imgs.map((im, idx) => `
+      <div class="thumb-card" data-idx="${idx}">
+        <img src="${esc(im.url)}" alt="${esc(im.caption)}" loading="lazy">
+        <div class="thumb-cap">${esc(im.caption)}</div>
+      </div>`).join('');
+      galEl.querySelectorAll('.thumb-card').forEach((card) => {
+        card.addEventListener('click', () => openLightbox(imgs, Number(card.dataset.idx)));
+      });
+    }
+  }
+
+  /* Tab 3: Elo Arena */
+  function getBoardRows(lb, kind, vert) {
+    if (!lb || typeof lb !== 'object') return [];
+    if (lb[vert] && Array.isArray(lb[vert][kind])) return lb[vert][kind];
+    if (lb[kind] && Array.isArray(lb[kind][vert])) return lb[kind][vert];
+    if (lb.leaderboards?.[vert]?.[kind]) return lb.leaderboards[vert][kind];
+    return [];
+  }
+
+  function renderEloRows(tbodyId, rows) {
+    const tbody = $(tbodyId);
+    if (!rows || !rows.length) {
+      tbody.innerHTML = '<tr><td colspan="5" class="mut">No matches recorded for this vertical yet.</td></tr>';
+      return;
+    }
+    tbody.innerHTML = rows.map((r, i) => {
+      const ci = r.ci_half != null ? `±${Number(r.ci_half).toFixed(0)}` : (r.ci_low != null && r.ci_high != null ? `[${Math.round(r.ci_low)}–${Math.round(r.ci_high)}]` : '');
+      const wlt = `${r.wins ?? 0}-${r.losses ?? 0}-${r.ties ?? 0}`;
+      const wr = r.win_rate != null ? `${Number(r.win_rate).toFixed(1)}%` : '—';
+      return `<tr>
+        <td class="mono">${i + 1}</td>
+        <td><b>${esc(r.player || r.version_tag)}</b></td>
+        <td class="mono"><b>${Math.round(Number(r.elo) || 1500)}</b> <span class="mut">${esc(ci)}</span></td>
+        <td class="mono">${esc(wlt)}</td>
+        <td class="mono">${esc(wr)}</td>
+      </tr>`;
+    }).join('');
+  }
+
+  function renderArena() {
+    const lb = S.state?.leaderboard || {};
+    $('arenaVertTabs').querySelectorAll('.subtab').forEach((b) => {
+      b.classList.toggle('active', b.dataset.vert === S.arenaVert);
+    });
+
+    const llmRows = getBoardRows(lb, 'llm', S.arenaVert);
+    const humanRows = getBoardRows(lb, 'human', S.arenaVert);
+    renderEloRows('llmEloBody', llmRows);
+    renderEloRows('humanEloBody', humanRows);
+
+    const llmTotal = llmRows.reduce((acc, r) => acc + (Number(r.matches) || 0), 0) / 2;
+    const humTotal = humanRows.reduce((acc, r) => acc + (Number(r.matches) || 0), 0) / 2;
+    $('llmMatchCount').textContent = `${Math.round(llmTotal)} match-sides`;
+    $('humanVoteCount').textContent = `${Math.round(humTotal)} vote-sides`;
+
+    // Agreement badge
+    const ag = (S.arenaVert !== 'overall' && lb.agreement_by_vertical?.[S.arenaVert]) || lb.agreement || {};
+    const status = ag.calibration_status || 'need_more_votes';
+    const pct = ag.non_tie_agreement_pct ?? ag.exact_agreement_pct;
+    const kappa = ag.cohen_kappa;
+    const badge = $('agreementBadge');
+    badge.className = `pill ${status === 'aligned' ? 'ok' : (status === 'needs_tuning' ? 'warn' : '')}`;
+    const pctStr = pct != null ? `${Number(pct).toFixed(1)}%` : '—';
+    const kStr = kappa != null ? ` · κ=${Number(kappa).toFixed(2)}` : '';
+    badge.textContent = `Human ↔ LLM: ${pctStr}${kStr} (${ag.overlap_pairs ?? 0} pairs · ${status.replace(/_/g, ' ')})`;
+
+    const disagrees = ag.disagreements || [];
+    $('disagreementsBox').hidden = !disagrees.length;
+    $('disagreeCountPill').textContent = String(disagrees.length);
+    $('disagreeList').innerHTML = disagrees.map((d) => `
+      <div class="defect-row sev-HIGH">
+        <div class="defect-top">
+          <span class="pill">${esc(d.vertical)}</span>
+          <span class="mono">${esc(d.snapshot_a)} vs ${esc(d.snapshot_b)}</span>
+          <span class="pill warn">Human: ${esc(d.human_winner)} · LLM: ${esc(d.llm_winner)}</span>
+        </div>
+        ${d.human_note ? `<div class="sub">Human note: ${esc(d.human_note)}</div>` : ''}
+        ${d.llm_rationale ? `<div class="sub">LLM rationale: ${esc(d.llm_rationale)}</div>` : ''}
+      </div>`).join('');
+
+    // Match builder selectors
+    const videos = S.state?.benchmark?.videos || [];
+    const snaps = S.state?.snapshots || [];
+    const mv = $('matchVideoSel');
+    const curVid = mv.value;
+    mv.innerHTML = videos.map((v) => `<option value="${esc(v.slug)}">${esc(v.title || v.slug)}</option>`).join('');
+    if (curVid && videos.some((v) => v.slug === curVid)) mv.value = curVid;
+    populateMatchSnapshots(snaps);
+  }
+
+  function populateMatchSnapshots(allSnaps) {
+    const slug = $('matchVideoSel').value;
+    const snaps = (allSnaps || S.state?.snapshots || []).filter((sn) => !slug || sn.slug === slug);
+    const opts = snaps.map((sn) => `<option value="${esc(sn.snapshot_id)}">${esc(sn.version_tag || sn.snapshot_id)} (${fmtDate(sn.created_at)})</option>`).join('');
+    const prevA = $('matchSnapASel').value;
+    const prevB = $('matchSnapBSel').value;
+    $('matchSnapASel').innerHTML = opts || '<option value="">Need snapshots</option>';
+    $('matchSnapBSel').innerHTML = opts || '<option value="">Need snapshots</option>';
+    if (prevA && snaps.some((s) => s.snapshot_id === prevA)) $('matchSnapASel').value = prevA;
+    if (prevB && snaps.some((s) => s.snapshot_id === prevB)) $('matchSnapBSel').value = prevB;
+    else if (snaps.length >= 2) $('matchSnapBSel').value = snaps[1].snapshot_id;
+  }
+
+  function renderBlindPairImages(containerId, candidateObj) {
+    const el = $(containerId);
+    const urls = [];
+    const pu = candidateObj?.preview_urls || candidateObj?.images || [];
+    if (Array.isArray(pu)) {
+      pu.forEach((x, i) => {
+        if (typeof x === 'string') urls.push({ url: x, caption: `Preview ${i + 1}` });
+        else if (x && typeof x === 'object') urls.push({ url: x.url || x.src, caption: x.label || `Preview ${i + 1}` });
+      });
+    } else if (pu && typeof pu === 'object') {
+      for (const [k, v] of Object.entries(pu)) {
+        if (typeof v === 'string') urls.push({ url: v, caption: k });
+        else if (Array.isArray(v)) v.forEach((x, i) => urls.push({ url: typeof x === 'string' ? x : x?.url, caption: `${k} ${i + 1}` }));
+      }
+    }
+    const clean = urls.filter((u) => u.url);
+    if (!clean.length) {
+      el.innerHTML = '<div class="sub">No preview images available</div>';
+      return;
+    }
+    el.innerHTML = clean.map((im, idx) => `<img src="${esc(im.url)}" alt="${esc(im.caption)}" data-idx="${idx}" loading="lazy">`).join('');
+    el.querySelectorAll('img').forEach((img) => {
+      img.addEventListener('click', () => openLightbox(clean, Number(img.dataset.idx)));
+    });
+  }
+
+  async function loadBlindPair() {
+    const vertical = $('blindVertSel').value || 'all';
+    $('loadBlindPairBtn').disabled = true;
+    try {
+      const data = await safeJson(await fetch(`/api/eval/arena/next_pair?vertical=${encodeURIComponent(vertical)}`, { cache: 'no-store' }));
+      const pair = data.pair;
+      S.blindPair = pair;
+      if (!pair) {
+        $('blindBody').hidden = true;
+        $('blindEmpty').hidden = false;
+        $('blindEmpty').textContent = 'No unvoted comparable snapshot pairs found for this filter. Evaluate or run at least 2 versions of the same video!';
+        return;
+      }
+      $('blindEmpty').hidden = true;
+      $('blindBody').hidden = false;
+      $('blindRevealBox').hidden = true;
+      $('blindNoteIn').value = '';
+      $('blindLeftTag').textContent = 'Hidden until vote';
+      $('blindLeftTag').className = 'pill';
+      $('blindRightTag').textContent = 'Hidden until vote';
+      $('blindRightTag').className = 'pill';
+      ['voteLeftBtn', 'voteTieBtn', 'voteRightBtn'].forEach((id) => { $(id).disabled = false; });
+
+      $('blindVideoTitle').textContent = pair.video_title || pair.slug || 'Benchmark Video';
+      $('blindVertBadge').textContent = vertLabel(pair.vertical);
+
+      const refWrap = $('blindStyleRefWrap');
+      if (pair.style_ref_url) {
+        refWrap.innerHTML = `<button type="button" class="sm" id="blindRefBtn">View Style Ref Sheet</button>`;
+        $('blindRefBtn').onclick = () => openLightbox([{ url: pair.style_ref_url, caption: 'Style Reference Sheet (Bucket A)' }], 0);
+      } else {
+        refWrap.innerHTML = '';
+      }
+      renderBlindPairImages('blindLeftImgs', pair.left || {});
+      renderBlindPairImages('blindRightImgs', pair.right || {});
+    } catch (err) {
+      toast(err.message || String(err), 'err');
+    } finally {
+      $('loadBlindPairBtn').disabled = false;
+    }
+  }
+
+  async function submitBlindVote(choice) {
+    if (!S.blindPair?.pair_token) return;
+    ['voteLeftBtn', 'voteTieBtn', 'voteRightBtn'].forEach((id) => { $(id).disabled = true; });
+    try {
+      const note = $('blindNoteIn').value.trim();
+      const data = await safeJson(await fetch('/api/eval/arena/vote', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pair_token: S.blindPair.pair_token, choice, note }),
+      }));
+      const rev = data.revealed || {};
+      $('blindLeftTag').textContent = rev.left_tag || 'Left';
+      $('blindLeftTag').className = `pill ${choice === 'left' ? 'ok' : 'acc'}`;
+      $('blindRightTag').textContent = rev.right_tag || 'Right';
+      $('blindRightTag').className = `pill ${choice === 'right' ? 'ok' : 'acc'}`;
+
+      const rb = $('blindRevealBox');
+      rb.hidden = false;
+      rb.className = 'defect-row sev-MEDIUM';
+      rb.innerHTML = `<div class="defect-top">
+        <span class="pill ok">Vote Recorded: ${esc(choice.toUpperCase())}</span>
+        <span>Left = <b>${esc(rev.left_tag || '?')}</b></span>
+        <span>·</span>
+        <span>Right = <b>${esc(rev.right_tag || '?')}</b></span>
+        ${rev.winner_tag ? `<span class="pill acc">Winner: ${esc(rev.winner_tag)}</span>` : ''}
+      </div>`;
+      if (data.leaderboard && S.state) {
+        S.state.leaderboard = data.leaderboard;
+        renderArena();
+        renderHeader();
+      } else {
+        await loadState();
+      }
+      toast('Blind vote recorded & Elo updated.', 'ok');
+    } catch (err) {
+      toast(err.message || String(err), 'err');
+      ['voteLeftBtn', 'voteTieBtn', 'voteRightBtn'].forEach((id) => { $(id).disabled = false; });
+    }
+  }
+
+  /* Tab 4: Snapshots & Compare */
+  function snapScoreForVert(snap, vert) {
+    if (!snap) return null;
+    if (vert === 'overall') {
+      if (snap.overall_score != null) return Number(snap.overall_score);
+      const vals = ['deck', 'infographic', 'charts']
+        .map((v) => extractScores(getSnapVertical(snap, v))?.overall)
+        .filter((x) => x != null && !Number.isNaN(Number(x)));
+      return vals.length ? vals.reduce((a, b) => a + Number(b), 0) / vals.length : null;
+    }
+    const sc = extractScores(getSnapVertical(snap, vert));
+    return sc?.overall != null ? Number(sc.overall) : null;
+  }
+
+  function renderCompare() {
+    $('cmpVertTabs').querySelectorAll('.subtab').forEach((b) => {
+      b.classList.toggle('active', b.dataset.vert === S.cmpVert);
+    });
+
+    const videos = S.state?.benchmark?.videos || [];
+    const snaps = S.state?.snapshots || [];
+    const tags = [...new Set(snaps.map((s) => s.version_tag).filter(Boolean))];
+    const baseSel = $('cmpBaselineSel');
+    baseSel.innerHTML = '<option value="">None (no delta)</option>' + tags.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
+    if (!S.cmpBaseline && tags.length > 1) S.cmpBaseline = tags[tags.length - 1];
+    if (S.cmpBaseline && tags.includes(S.cmpBaseline)) baseSel.value = S.cmpBaseline;
+
+    // Matrix: videos x version tags (latest snapshot per (slug, version_tag))
+    const byKey = new Map();
+    for (const sn of snaps) {
+      const k = `${sn.slug}::${sn.version_tag}`;
+      if (!byKey.has(k)) byKey.set(k, sn); // snaps are newest first
+    }
+
+    const wrap = $('cmpMatrixWrap');
+    if (!videos.length || !tags.length) {
+      wrap.innerHTML = '<div style="padding:16px" class="sub">Run at least one evaluation snapshot to populate the comparison matrix.</div>';
+    } else {
+      const head = `<tr><th>Video</th>${tags.map((t) => `<th>${esc(t)}</th>`).join('')}</tr>`;
+      const rows = videos.map((v) => {
+        const baseSnap = S.cmpBaseline ? byKey.get(`${v.slug}::${S.cmpBaseline}`) : null;
+        const baseScore = snapScoreForVert(baseSnap, S.cmpVert);
+        const cells = tags.map((tag) => {
+          const sn = byKey.get(`${v.slug}::${tag}`);
+          if (!sn) return '<td class="dim">—</td>';
+          const score = snapScoreForVert(sn, S.cmpVert);
+          let deltaHtml = '';
+          if (baseScore != null && score != null && tag !== S.cmpBaseline) {
+            const d = score - baseScore;
+            const cls = d > 0.05 ? 'delta-pos' : (d < -0.05 ? 'delta-neg' : 'delta-zero');
+            deltaHtml = `<span class="${cls} mono">${d >= 0 ? '+' : ''}${d.toFixed(1)}</span>`;
+          }
+          return `<td>
+            <button type="button" class="cell-btn cmp-jump" data-slug="${esc(v.slug)}" data-snap="${esc(sn.snapshot_id)}">
+              <b class="mono ${scoreClass(score)}">${fmtScore(score)}</b>
+              ${deltaHtml || `<span class="dim mono" style="font-size:11px">${esc(sn.run_mode || '')}</span>`}
+            </button>
+          </td>`;
+        }).join('');
+        return `<tr><td><b>${esc(v.title || v.slug)}</b><div class="sub mono">${esc(v.slug)}</div></td>${cells}</tr>`;
+      }).join('');
+      wrap.innerHTML = `<table><thead>${head}</thead><tbody>${rows}</tbody></table>`;
+      wrap.querySelectorAll('.cmp-jump').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          S.diagVideo = btn.dataset.slug;
+          S.diagSnapId = btn.dataset.snap;
+          if (S.cmpVert !== 'overall') S.diagVert = S.cmpVert;
+          switchTab('diagnostics');
+        });
+      });
+    }
+
+    $('allSnapsSummary').textContent = `${snaps.length} saved snapshot${snaps.length === 1 ? '' : 's'}`;
+    const tbody = $('allSnapsBody');
+    if (!snaps.length) {
+      tbody.innerHTML = '<tr><td colspan="9" class="mut">No snapshots saved yet.</td></tr>';
+    } else {
+      tbody.innerHTML = snaps.map((sn) => {
+        const d = snapScoreForVert(sn, 'deck');
+        const inf = snapScoreForVert(sn, 'infographic');
+        const ch = snapScoreForVert(sn, 'charts');
+        return `<tr>
+          <td class="mono" style="font-size:12px">
+            <div>${esc(sn.snapshot_id)}</div>
+            ${sn.run_id ? `<div class="mut" style="font-size:11px">run: ${esc(sn.run_id)}</div>` : ''}
+          </td>
+          <td>${esc(sn.video_title || sn.slug)}</td>
+          <td><span class="pill acc mono">${esc(sn.version_tag || '—')}</span></td>
+          <td class="mut">${esc(sn.run_mode || '—')}</td>
+          <td class="mono ${scoreClass(d)}">${fmtScore(d)}</td>
+          <td class="mono ${scoreClass(inf)}">${fmtScore(inf)}</td>
+          <td class="mono ${scoreClass(ch)}">${fmtScore(ch)}</td>
+          <td class="mut">${fmtDate(sn.created_at)}</td>
+          <td><button type="button" class="sm snap-open" data-slug="${esc(sn.slug)}" data-snap="${esc(sn.snapshot_id)}">Inspect</button></td>
+        </tr>`;
+      }).join('');
+      tbody.querySelectorAll('.snap-open').forEach((b) => {
+        b.addEventListener('click', () => {
+          S.diagVideo = b.dataset.slug;
+          S.diagSnapId = b.dataset.snap;
+          switchTab('diagnostics');
+        });
+      });
+    }
+  }
+
+  function renderAll() {
+    renderHeader();
+    renderBenchmark();
+    renderDiagnostics();
+    renderArena();
+    renderCompare();
+  }
+
+  function switchTab(tabName) {
+    S.activeTab = tabName;
+    document.querySelectorAll('.tabbtn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabName));
+    document.querySelectorAll('.tab-pane').forEach((p) => { p.hidden = p.id !== `tab-${tabName}`; });
+    renderAll();
+  }
+
+  /* Event Bindings */
+  document.querySelectorAll('.tabbtn').forEach((b) => {
+    b.addEventListener('click', () => switchTab(b.dataset.tab));
+  });
+
+  $('refreshBtn').addEventListener('click', () => {
+    loadState().then(() => toast('Refreshed.', 'ok', 2000)).catch((e) => toast(e.message, 'err'));
+  });
+
+  $('judgeModeSel').addEventListener('change', async () => {
+    try {
+      const data = await safeJson(await fetch('/api/eval/settings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ judge_mode: $('judgeModeSel').value }),
+      }));
+      if (S.state) {
+        S.state.judge_mode = data.judge_mode;
+        S.state.judge_status = data.judge_status;
+      }
+      toast(`Judge mode set to ${$('judgeModeSel').value}`, 'ok', 2400);
+    } catch (err) {
+      toast(err.message, 'err');
+    }
+  });
+
+  $('geminiKeyBtn').addEventListener('click', () => {
+    $('geminiKeyPop').hidden = !$('geminiKeyPop').hidden;
+    if (!$('geminiKeyPop').hidden) $('geminiKeyIn').focus();
+  });
+  $('geminiKeyCancel').addEventListener('click', () => { $('geminiKeyPop').hidden = true; });
+  $('geminiKeySave').addEventListener('click', async () => {
+    const key = $('geminiKeyIn').value.trim();
+    if (!key) { toast('Paste a GEMINI_API_KEY first.', 'warn'); return; }
+    $('geminiKeySave').disabled = true;
+    try {
+      const data = await safeJson(await fetch('/api/eval/settings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ gemini_api_key: key }),
+      }));
+      $('geminiKeyIn').value = '';
+      $('geminiKeyPop').hidden = true;
+      if (S.state) S.state.judge_status = data.judge_status;
+      renderHeader();
+      toast('GEMINI_API_KEY saved securely to .gemini_key.', 'ok');
+    } catch (err) {
+      toast(err.message, 'err');
+    } finally {
+      $('geminiKeySave').disabled = false;
+    }
+  });
+
+  // YouTube URL ingest
+  $('ytIngestBtn').addEventListener('click', async () => {
+    const url = $('ytUrlIn').value.trim();
+    if (!url) { toast('Paste a YouTube URL first.', 'warn'); return; }
+    const genre = $('ytGenreSel').value;
+    const title = $('ytTitleIn').value.trim();
+    $('ytIngestBtn').disabled = true;
+    $('ytIngestProg').hidden = false;
+    $('ytIngestStage').textContent = 'Submitting YouTube ingest…';
+    $('ytIngestPct').textContent = '2%';
+    $('ytIngestBar').style.width = '2%';
+    try {
+      const res = await safeJson(await fetch('/api/eval/ingest_url', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ url, genre, title: title || undefined }),
+      }));
+      await pollJob(res.job_id, (j) => {
+        const pct = Math.max(0, Math.min(100, Number(j.pct ?? j.progress ?? 0)));
+        $('ytIngestStage').textContent = `${j.stage || 'Ingesting'}${j.detail ? ` — ${j.detail}` : ''}`;
+        $('ytIngestPct').textContent = `${Math.round(pct)}%`;
+        $('ytIngestBar').style.width = `${pct}%`;
+      });
+      $('ytUrlIn').value = '';
+      $('ytTitleIn').value = '';
+      toast('YouTube video added to Benchmark Suite! Click "Run Full E2E" on it or run the entire suite below.', 'ok', 5000);
+      await loadState();
+    } catch (err) {
+      toast(err.message, 'err', 6000);
+      $('ytIngestStage').textContent = `Error: ${err.message}`;
+    } finally {
+      $('ytIngestBtn').disabled = false;
+    }
+  });
+
+  // Local file upload + ingest
+  function selectLocalFile(file) {
+    if (!file) return;
+    S.selectedFile = file;
+    $('filePickName').textContent = file.name;
+    const mb = (file.size / (1024 * 1024)).toFixed(1);
+    $('filePickMeta').textContent = `${mb} MB · Ready to upload`;
+    $('fileIngestBtn').disabled = false;
+  }
+  $('filePickBtn').addEventListener('click', (e) => { e.stopPropagation(); $('localVideoIn').click(); });
+  $('fileDropZone').addEventListener('click', () => $('localVideoIn').click());
+  $('localVideoIn').addEventListener('change', (e) => selectLocalFile(e.target.files?.[0]));
+  $('fileDropZone').addEventListener('dragover', (e) => { e.preventDefault(); $('fileDropZone').classList.add('over'); });
+  $('fileDropZone').addEventListener('dragleave', () => $('fileDropZone').classList.remove('over'));
+  $('fileDropZone').addEventListener('drop', (e) => {
+    e.preventDefault();
+    $('fileDropZone').classList.remove('over');
+    selectLocalFile(e.dataTransfer?.files?.[0]);
+  });
+
+  $('fileIngestBtn').addEventListener('click', async () => {
+    const file = S.selectedFile;
+    if (!file) return;
+    const genre = $('fileGenreSel').value;
+    const title = $('fileTitleIn').value.trim();
+
+    $('fileIngestBtn').disabled = true;
+    $('fileIngestProg').hidden = false;
+    $('fileIngestStage').textContent = 'Uploading video…';
+    $('fileIngestPct').textContent = '0%';
+    $('fileIngestBar').style.width = '0%';
+
+    try {
+      const uploadRes = await new Promise((resolve, reject) => {
+        const xhr = new XMLHttpRequest();
+        xhr.open('POST', '/api/eval/ingest_file', true);
+        xhr.setRequestHeader('X-Filename', encodeURIComponent(file.name));
+        xhr.setRequestHeader('X-Genre', encodeURIComponent(genre));
+        if (title) xhr.setRequestHeader('X-Title', encodeURIComponent(title));
+        xhr.upload.onprogress = (ev) => {
+          if (ev.lengthComputable) {
+            const pct = Math.round((ev.loaded / ev.total) * 100);
+            $('fileIngestStage').textContent = `Uploading ${file.name} (${(ev.loaded / (1024 * 1024)).toFixed(1)} MB)…`;
+            $('fileIngestPct').textContent = `${pct}%`;
+            $('fileIngestBar').style.width = `${pct}%`;
+          }
+        };
+        xhr.onload = () => {
+          let data = null;
+          try { data = JSON.parse(xhr.responseText || '{}'); } catch (_) {}
+          if (xhr.status >= 200 && xhr.status < 300 && data?.job_id) resolve(data);
+          else reject(new Error(data?.error || `Upload failed (${xhr.status})`));
+        };
+        xhr.onerror = () => reject(new Error('Network error during file upload'));
+        xhr.send(file);
+      });
+
+      await pollJob(uploadRes.job_id, (j) => {
+        const pct = Math.max(0, Math.min(100, Number(j.pct ?? j.progress ?? 0)));
+        $('fileIngestStage').textContent = `${j.stage || 'Ingesting'}${j.detail ? ` — ${j.detail}` : ''}`;
+        $('fileIngestPct').textContent = `${Math.round(pct)}%`;
+        $('fileIngestBar').style.width = `${pct}%`;
+      });
+
+      S.selectedFile = null;
+      $('localVideoIn').value = '';
+      $('fileTitleIn').value = '';
+      $('filePickName').textContent = 'Drop video file here or click to choose';
+      $('filePickMeta').textContent = 'Streamed directly to server storage in chunks';
+      toast('Local video added to Benchmark Suite! Click "Run Full E2E" on it or run the entire suite below.', 'ok', 5000);
+      await loadState();
+    } catch (err) {
+      toast(err.message || String(err), 'err', 6000);
+      $('fileIngestStage').textContent = `Error: ${err.message}`;
+      $('fileIngestBtn').disabled = false;
+    }
+  });
+
+  // Diagnostics selectors
+  $('diagVideoSel').addEventListener('change', (e) => { S.diagVideo = e.target.value; S.diagSnapId = ''; renderDiagnostics(); });
+  $('diagSnapSel').addEventListener('change', (e) => { S.diagSnapId = e.target.value; renderDiagnostics(); });
+  $('diagVertTabs').querySelectorAll('.subtab').forEach((b) => {
+    b.addEventListener('click', () => { S.diagVert = b.dataset.vert; renderDiagnostics(); });
+  });
+
+  // Arena controls
+  $('arenaVertTabs').querySelectorAll('.subtab').forEach((b) => {
+    b.addEventListener('click', () => { S.arenaVert = b.dataset.vert; renderArena(); });
+  });
+  $('matchVideoSel').addEventListener('change', () => populateMatchSnapshots());
+  $('runMatchBtn').addEventListener('click', async () => {
+    const snapA = $('matchSnapASel').value;
+    const snapB = $('matchSnapBSel').value;
+    const vertical = $('matchVertSel').value;
+    const judgeMode = $('judgeModeSel').value;
+    if (!snapA || !snapB || snapA === snapB) {
+      toast('Select two different snapshots (A and B) to run a match.', 'warn');
+      return;
+    }
+    $('runMatchBtn').disabled = true;
+    $('matchProg').hidden = false;
+    $('matchVerdictBox').hidden = true;
+    $('matchStage').textContent = 'Running blind A vs B match (Order 1 + Order 2)…';
+    $('matchPct').textContent = '5%';
+    $('matchBar').style.width = '5%';
+    try {
+      const res = await safeJson(await fetch('/api/eval/arena/match', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ snapshot_a_id: snapA, snapshot_b_id: snapB, vertical, judge_mode: judgeMode }),
+      }));
+      const job = await pollJob(res.job_id, (j) => {
+        const pct = Math.max(0, Math.min(100, Number(j.pct ?? j.progress ?? 0)));
+        $('matchStage').textContent = `${j.stage || 'Judging'}${j.detail ? ` — ${j.detail}` : ''}`;
+        $('matchPct').textContent = `${Math.round(pct)}%`;
+        $('matchBar').style.width = `${pct}%`;
+      });
+      const m = job.result?.match || job.result || {};
+      const box = $('matchVerdictBox');
+      box.hidden = false;
+      box.className = 'defect-row sev-MEDIUM';
+      const aw = m.axis_winners || {};
+      box.innerHTML = `<div class="defect-top">
+        <span class="pill ok">Winner: ${esc(String(m.winner || 'tie').toUpperCase())}</span>
+        <span class="pill ${m.position_consistent ? 'ok' : 'warn'}">${m.position_consistent ? 'Position Consistent' : 'Order Disagreed → Tie'}</span>
+        ${m.confidence ? `<span class="pill">Confidence: ${esc(m.confidence)}</span>` : ''}
+        ${aw.content ? `<span class="pill">Content: ${esc(aw.content)} · Visual: ${esc(aw.visual || '—')} · Style: ${esc(aw.style || '—')}</span>` : ''}
+      </div>
+      <div>${esc(m.rationale || 'Match completed.')}</div>`;
+      await loadState();
+      toast('Arena match completed & Elo updated.', 'ok');
+    } catch (err) {
+      toast(err.message || String(err), 'err', 6000);
+      $('matchStage').textContent = `Error: ${err.message}`;
+    } finally {
+      $('runMatchBtn').disabled = false;
+    }
+  });
+
+  $('loadBlindPairBtn').addEventListener('click', loadBlindPair);
+  $('voteLeftBtn').addEventListener('click', () => submitBlindVote('left'));
+  $('voteTieBtn').addEventListener('click', () => submitBlindVote('tie'));
+  $('voteRightBtn').addEventListener('click', () => submitBlindVote('right'));
+
+  // Compare controls
+  $('cmpVertTabs').querySelectorAll('.subtab').forEach((b) => {
+    b.addEventListener('click', () => { S.cmpVert = b.dataset.vert; renderCompare(); });
+  });
+  $('cmpBaselineSel').addEventListener('change', (e) => { S.cmpBaseline = e.target.value; renderCompare(); });
+
+  // Entire Suite batch controls
+  $('suiteEvalAllBtn').addEventListener('click', () => runEntireSuite('eval_only'));
+  $('suiteE2EAllBtn').addEventListener('click', () => runEntireSuite('full_e2e'));
+  $('suiteStopBtn').addEventListener('click', () => {
+    S.suiteStopRequested = true;
+    $('suiteStopBtn').disabled = true;
+    $('suiteStopBtn').textContent = 'Stopping after current…';
+  });
+  $('versionTagIn').addEventListener('input', () => {
+    if ($('suiteBatchMeta')) {
+      $('suiteBatchMeta').textContent = `Tag: ${$('versionTagIn').value.trim() || 'v6.3-baseline'} · Judge: ${$('judgeModeSel').value || 'auto_panel'}`;
+    }
+  });
+
+  // Initial load
+  loadState().catch((err) => toast(`Failed to load Eval state: ${err.message}`, 'err', 6000));
+})();
+</script>
+</body>
+</html>

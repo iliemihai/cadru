@@ -1,14 +1,45 @@
-# cheia API — nu intră niciodată în repository
-cadru_key.txt
-*_key.txt
+# Runtime generated artifacts, videos, frames, and eval snapshots (1.4 GB+)
+runs/
+eval_report/
+eval_report.html
+eval_summary.json
+benchmarks/
+legacy_sources/
+studio_app.html
+*.log
 
-# rezultate și fișiere de lucru
-*.zip
+# Compiled macOS helper binaries (rebuilt locally from ingest/*.swift by setup.sh)
+bin/cadru_ocr
+bin/cadru_asr
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Media files
 *.mp4
 *.mov
-*.m4a
+*.mkv
+*.webm
+*.m4v
 *.wav
-structura.json
-rezultate/
-__pycache__/
+*.mp3
+
+# OS / IDE
 .DS_Store
+.vscode/
+.idea/
+*.swp

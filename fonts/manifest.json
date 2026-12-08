@@ -1,0 +1,394 @@
+{
+  "schema_version": 2,
+  "fallback_chain": [
+    "STIX Two Math",
+    "Noto Sans Symbols 2",
+    "Noto Music"
+  ],
+  "entries": [
+    {
+      "family": "Inter",
+      "weight": 400,
+      "style": "normal",
+      "file": "Inter-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Inter",
+      "weight": 500,
+      "style": "normal",
+      "file": "Inter-Medium.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Inter",
+      "weight": 600,
+      "style": "normal",
+      "file": "Inter-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Inter",
+      "weight": 700,
+      "style": "normal",
+      "file": "Inter-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Inter",
+      "weight": 800,
+      "style": "normal",
+      "file": "Inter-ExtraBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Inter",
+      "weight": 400,
+      "style": "italic",
+      "file": "Inter-Italic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Inter",
+      "weight": 700,
+      "style": "italic",
+      "file": "Inter-BoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 400,
+      "style": "normal",
+      "file": "PlusJakartaSans-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 500,
+      "style": "normal",
+      "file": "PlusJakartaSans-Medium.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 600,
+      "style": "normal",
+      "file": "PlusJakartaSans-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 700,
+      "style": "normal",
+      "file": "PlusJakartaSans-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 800,
+      "style": "normal",
+      "file": "PlusJakartaSans-ExtraBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 400,
+      "style": "italic",
+      "file": "PlusJakartaSans-Italic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "weight": 700,
+      "style": "italic",
+      "file": "PlusJakartaSans-BoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "weight": 400,
+      "style": "normal",
+      "file": "IBMPlexSans-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "weight": 500,
+      "style": "normal",
+      "file": "IBMPlexSans-Medium.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "weight": 600,
+      "style": "normal",
+      "file": "IBMPlexSans-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "weight": 700,
+      "style": "normal",
+      "file": "IBMPlexSans-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "weight": 400,
+      "style": "italic",
+      "file": "IBMPlexSans-Italic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "weight": 700,
+      "style": "italic",
+      "file": "IBMPlexSans-BoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Space Grotesk",
+      "weight": 500,
+      "style": "normal",
+      "file": "SpaceGrotesk-Medium.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Space Grotesk",
+      "weight": 700,
+      "style": "normal",
+      "file": "SpaceGrotesk-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": 600,
+      "style": "normal",
+      "file": "BarlowCondensed-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Barlow Condensed",
+      "weight": 800,
+      "style": "normal",
+      "file": "BarlowCondensed-ExtraBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Bricolage Grotesque",
+      "weight": 700,
+      "style": "normal",
+      "file": "BricolageGrotesque-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Bricolage Grotesque",
+      "weight": 800,
+      "style": "normal",
+      "file": "BricolageGrotesque-ExtraBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Source Serif 4",
+      "weight": 400,
+      "style": "normal",
+      "file": "SourceSerif4-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Source Serif 4",
+      "weight": 600,
+      "style": "normal",
+      "file": "SourceSerif4-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Source Serif 4",
+      "weight": 700,
+      "style": "normal",
+      "file": "SourceSerif4-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Source Serif 4",
+      "weight": 400,
+      "style": "italic",
+      "file": "SourceSerif4-Italic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Source Serif 4",
+      "weight": 700,
+      "style": "italic",
+      "file": "SourceSerif4-BoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Newsreader",
+      "weight": 400,
+      "style": "normal",
+      "file": "Newsreader-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Newsreader",
+      "weight": 600,
+      "style": "normal",
+      "file": "Newsreader-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Newsreader",
+      "weight": 700,
+      "style": "normal",
+      "file": "Newsreader-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Newsreader",
+      "weight": 400,
+      "style": "italic",
+      "file": "Newsreader-Italic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Newsreader",
+      "weight": 700,
+      "style": "italic",
+      "file": "Newsreader-BoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Fraunces",
+      "weight": 600,
+      "style": "normal",
+      "file": "Fraunces-SemiBold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Fraunces",
+      "weight": 700,
+      "style": "normal",
+      "file": "Fraunces-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Fraunces",
+      "weight": 600,
+      "style": "italic",
+      "file": "Fraunces-SemiBoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Fraunces",
+      "weight": 700,
+      "style": "italic",
+      "file": "Fraunces-BoldItalic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Instrument Serif",
+      "weight": 400,
+      "style": "normal",
+      "file": "InstrumentSerif-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "Instrument Serif",
+      "weight": 400,
+      "style": "italic",
+      "file": "InstrumentSerif-Italic.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "text"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": 400,
+      "style": "normal",
+      "file": "JetBrainsMono-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "mono"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": 500,
+      "style": "normal",
+      "file": "JetBrainsMono-Medium.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "mono"
+    },
+    {
+      "family": "JetBrains Mono",
+      "weight": 700,
+      "style": "normal",
+      "file": "JetBrainsMono-Bold.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "mono"
+    },
+    {
+      "family": "Noto Sans Symbols 2",
+      "weight": 400,
+      "style": "normal",
+      "file": "NotoSansSymbols2-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "utility"
+    },
+    {
+      "family": "Noto Music",
+      "weight": 400,
+      "style": "normal",
+      "file": "NotoMusic-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "utility"
+    },
+    {
+      "family": "STIX Two Math",
+      "weight": 400,
+      "style": "normal",
+      "file": "STIXTwoMath-Regular.ttf",
+      "license": "SIL-OFL-1.1",
+      "role_hint": "math"
+    }
+  ]
+}

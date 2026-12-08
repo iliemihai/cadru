@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LedgerV2",
+  "description": "Deterministic verified Data Ledger built once at runs/<slug>/session/ledger.json. User override: when OCR and ASR conflict on value, ASR is primary trusted numeric value while visual frame remains primary jump anchor and conflict badge shows both.",
+  "type": "object",
+  "required": ["schema_version", "tier", "admissible_count", "comparable_groups", "facts", "rejected_facts", "video_anatomy"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "tier": { "type": "string", "enum": ["T0", "T1", "T2"] },
+    "admissible_count": { "type": "integer" },
+    "comparable_groups": { "type": "integer" },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fact_id", "raw_text", "value", "unit", "value_format", "polarity_dir", "admissible", "anchors", "primary_value_source", "primary_jump_source", "conflict"],
+        "properties": {
+          "fact_id": { "type": "string" },
+          "raw_text": { "type": "string" },
+          "display_text": { "type": "string" },
+          "value": { "type": "number" },
+          "unit": { "type": "string" },
+          "scale": { "type": ["string", "null"] },
+          "value_format": { "type": "string", "enum": ["number", "percent", "currency", "duration_mmss_ms", "rank_ordinal", "delta_s", "bpm"] },
+          "polarity_dir": { "type": "string", "enum": ["higher_better", "lower_better", "neutral"] },
+          "entity": { "type": ["string", "null"] },
+          "period": { "type": ["string", "null"] },
+          "basis": { "type": ["string", "null"] },
+          "accounting_basis": { "type": ["string", "null"] },
+          "currency": { "type": ["string", "null"] },
+          "admissible": { "type": "boolean" },
+          "reject_reason": { "type": ["string", "null"] },
+          "anchors": {
+            "type": "object",
+            "properties": {
+              "visual": {
+                "type": ["object", "null"],
+                "properties": {
+                  "t_s": { "type": "number" },
+                  "shot_id": { "type": "string" },
+                  "frame_kind": { "type": "string" },
+                  "bbox": { "type": "array", "items": { "type": "number" } },
+                  "thumb": { "type": ["string", "null"] },
+                  "ocr_conf": { "type": "number" }
+                }
+              },
+              "spoken": {
+                "type": ["object", "null"],
+                "properties": {
+                  "t_s": { "type": "number" },
+                  "quote": { "type": "string" },
+                  "speaker": { "type": ["string", "null"] }
+                }
+              }
+            }
+          },
+          "primary_value_source": { "type": "string", "enum": ["spoken", "visual"] },
+          "primary_jump_source": { "type": "string", "enum": ["visual", "spoken"] },
+          "conflict": {
+            "type": "object",
+            "required": ["flag", "visual_value", "spoken_value"],
+            "properties": {
+              "flag": { "type": "boolean" },
+              "visual_value": { "type": ["number", "null"] },
+              "spoken_value": { "type": ["number", "null"] },
+              "visual_text": { "type": ["string", "null"] },
+              "spoken_text": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "rejected_facts": { "type": "array" },
+    "video_anatomy": {
+      "type": "array",
+      "description": "Deterministic chapter time-share breakdown for honest T0 mode.",
+      "items": {
+        "type": "object",
+        "required": ["chapter", "start_s", "end_s", "duration_s", "share_pct"],
+        "properties": {
+          "chapter": { "type": "string" },
+          "start_s": { "type": "number" },
+          "end_s": { "type": "number" },
+          "duration_s": { "type": "number" },
+          "share_pct": { "type": "number" }
+        }
+      }
+    }
+  }
+}

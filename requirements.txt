@@ -1,0 +1,18 @@
+# Core Studio, Rendering & Eval Lab dependencies
+pillow>=10.0.0
+numpy>=1.26.0
+playwright>=1.45.0
+fonttools>=4.50.0
+yt-dlp>=2024.10.0
+
+# LLM Backends (Claude CLI SDK default; Anthropic / Gemini optional APIs)
+anthropic>=0.40.0
+claude-agent-sdk>=0.1.0
+google-genai>=1.0.0
+
+# Optional legacy Typst compiler fallback
+typst>=0.12.0
+
+# Optional Apple Silicon local ASR acceleration (install separately on macOS M-series):
+# mlx-whisper>=0.4.0
+# parakeet-mlx>=0.2.0
