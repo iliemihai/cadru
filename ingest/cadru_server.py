@@ -89,6 +89,9 @@ _EVAL_LOCK = threading.Lock()
 _EVAL_STORE: Any = None
 _EVAL_JOBS: Any = None
 _EVAL_SETTINGS: dict[str, str] = {"judge_mode": "claude_sonnet"}
+_PODCAST_LOCK = threading.Lock()
+_PODCAST_JOBS: dict[str, dict[str, Any]] = {}
+_PODCAST_MAX_JOBS = 128
 SELECT_MAX_BYTES, SELECT_MAX_IMAGES = 40 << 20, 24
 SESSION_INIT_MAX_BYTES = 120 << 20
 _CLI_CACHE: dict[str, object] = {"ts": 0.0, "info": None}
@@ -669,6 +672,178 @@ def _get_eval_jobs() -> Any:
 def _submit_eval_job(jobs: Any, kind: str, slug: str, fn: Any) -> str:
     """Submit a job via EvalJobManager.submit across both callback and 0-arg conventions."""
     return str(jobs.submit(kind, slug, fn))
+
+
+def parse_http_byte_range(
+    range_header: str | None,
+    total_size: int,
+) -> tuple[int, int] | str | None:
+    """Parse an HTTP RFC 7233 ``Range`` header for a file of ``total_size`` bytes.
+
+    Returns:
+      - ``None`` when no Range header is present (or multi-range fallback to 200 OK).
+      - ``(start, end)`` inclusive byte offsets for a valid single byte range.
+      - ``"invalid"`` when the range is malformed or unsatisfiable (send 416).
+    """
+    if not range_header:
+        return None
+    raw = str(range_header).strip()
+    if not raw:
+        return None
+    if not raw.lower().startswith("bytes="):
+        return "invalid"
+    spec = raw[6:].strip()
+    if not spec:
+        return "invalid"
+    # Multi-range (comma-separated): per RFC 7233 §4.1 server may ignore and return 200
+    if "," in spec:
+        return None
+    if total_size <= 0:
+        return "invalid"
+    if "-" not in spec:
+        return "invalid"
+    start_s, end_s = spec.split("-", 1)
+    start_s = start_s.strip()
+    end_s = end_s.strip()
+    try:
+        if not start_s:
+            # Suffix byte range: bytes=-N (last N bytes)
+            if not end_s:
+                return "invalid"
+            suffix = int(end_s)
+            if suffix <= 0:
+                return "invalid"
+            start = max(0, total_size - suffix)
+            end = total_size - 1
+            return (start, end)
+        start = int(start_s)
+        if start < 0 or start >= total_size:
+            return "invalid"
+        if not end_s:
+            end = total_size - 1
+        else:
+            end = int(end_s)
+            if end < start:
+                return "invalid"
+            end = min(end, total_size - 1)
+        return (start, end)
+    except ValueError:
+        return "invalid"
+
+
+def _submit_podcast_job(
+    *,
+    slug: str | None,
+    video_path: str | None,
+    youtube_url: str | None,
+    tts_provider: str,
+    voice_a: str,
+    voice_b: str,
+    force: bool,
+) -> str:
+    """Launch an async v7 Podcast Video generation job on a daemon thread."""
+    job_id = f"pod_{uuid.uuid4().hex[:12]}"
+    now_ts = time.time()
+    rec: dict[str, Any] = {
+        "job_id": job_id,
+        "slug": slug or "",
+        "status": "queued",
+        "pct": 0,
+        "stage": "Queued",
+        "detail": "Starting Podcast Video pipeline…",
+        "created_at": now_ts,
+        "started_at": None,
+        "finished_at": None,
+        "elapsed_s": 0.0,
+        "result": None,
+        "error": None,
+    }
+    with _PODCAST_LOCK:
+        # H2 fix: deduplicate concurrent jobs targeting the same slug
+        if slug:
+            for existing_id, existing in _PODCAST_JOBS.items():
+                if existing.get("slug") == slug and existing.get("status") in ("queued", "running"):
+                    return existing_id
+        _PODCAST_JOBS[job_id] = rec
+        # Prune oldest completed jobs if map grows large
+        if len(_PODCAST_JOBS) > _PODCAST_MAX_JOBS:
+            finished_ids = [
+                jid
+                for jid, j in sorted(_PODCAST_JOBS.items(), key=lambda kv: kv[1].get("created_at", 0.0))
+                if j.get("status") in ("done", "error")
+            ]
+            for jid in finished_ids[: max(0, len(_PODCAST_JOBS) - _PODCAST_MAX_JOBS)]:
+                _PODCAST_JOBS.pop(jid, None)
+
+    def _progress_cb(pct: int, stage: str, detail: str = "") -> None:
+        with _PODCAST_LOCK:
+            job = _PODCAST_JOBS.get(job_id)
+            if not job:
+                return
+            job["pct"] = max(0, min(100, int(pct)))
+            job["stage"] = str(stage)
+            job["detail"] = str(detail)
+            if job.get("started_at"):
+                job["elapsed_s"] = round(time.time() - float(job["started_at"]), 1)
+
+    def _worker() -> None:
+        t_start = time.time()
+        with _PODCAST_LOCK:
+            job = _PODCAST_JOBS.get(job_id)
+            if job:
+                job["status"] = "running"
+                job["started_at"] = t_start
+        try:
+            podcast_pipeline = importlib.import_module("studio.podcast_pipeline")
+            _maybe_dev_reload(podcast_pipeline)
+            manifest = podcast_pipeline.run_podcast_video_pipeline(
+                RUNS_DIR,
+                slug=slug or None,
+                video_path=video_path or None,
+                youtube_url=youtube_url or None,
+                tts_provider=tts_provider,
+                voice_a=voice_a,
+                voice_b=voice_b,
+                force=force,
+                progress_cb=_progress_cb,
+            )
+            t_end = time.time()
+            with _PODCAST_LOCK:
+                job = _PODCAST_JOBS.get(job_id)
+                if job:
+                    job["status"] = "done"
+                    job["pct"] = 100
+                    job["stage"] = "Podcast Video ready"
+                    job["finished_at"] = t_end
+                    job["elapsed_s"] = round(t_end - t_start, 1)
+                    if isinstance(manifest, dict) and manifest.get("slug"):
+                        job["slug"] = str(manifest["slug"])
+                    job["result"] = manifest
+        except Exception as exc:  # noqa: BLE001
+            t_end = time.time()
+            with _PODCAST_LOCK:
+                job = _PODCAST_JOBS.get(job_id)
+                if job:
+                    job["status"] = "error"
+                    job["stage"] = "Failed"
+                    job["detail"] = str(exc)[:400]
+                    job["error"] = str(exc)[:600]
+                    job["finished_at"] = t_end
+                    job["elapsed_s"] = round(t_end - t_start, 1)
+
+    threading.Thread(target=_worker, name=f"podcast-{job_id}", daemon=True).start()
+    return job_id
+
+
+def _get_podcast_job_snapshot(job_id: str) -> dict[str, Any] | None:
+    with _PODCAST_LOCK:
+        job = _PODCAST_JOBS.get(job_id)
+        if not job:
+            return None
+        snap = dict(job)
+        if snap.get("status") == "running" and snap.get("started_at"):
+            snap["elapsed_s"] = round(time.time() - float(snap["started_at"]), 1)
+        return snap
 
 
 def _safe_eval_upload_filename(raw_name: str | None) -> tuple[str, str]:
@@ -2512,14 +2687,31 @@ class Handler(BaseHTTPRequestHandler):
     def _host_ok(self) -> bool:
         return (self.headers.get("Host") or "").split(":")[0] in ("127.0.0.1", "localhost")
 
-    def _json(self, code: int, obj: Any) -> None:
+    def _needs_cors(self) -> bool:
+        # H1 fix: UI is same-origin localhost; do not expose wildcard CORS to arbitrary websites
+        return False
+
+    def _send_cors_headers(self) -> None:
+        origin = (self.headers.get("Origin") or "").strip()
+        if origin and re.match(r"^https?://(?:127\.0\.0\.1|localhost)(?::\d+)?$", origin):
+            self.send_header("Access-Control-Allow-Origin", origin)
+            self.send_header("Vary", "Origin")
+            self.send_header("Access-Control-Allow-Headers", "Range, Content-Type")
+            self.send_header("Access-Control-Allow-Methods", "GET, POST, HEAD, OPTIONS")
+            self.send_header("Access-Control-Expose-Headers", "Content-Range, Content-Length, Accept-Ranges")
+
+    def _json(self, code: int, obj: Any, *, cors: bool | None = None) -> None:
         body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
+        use_cors = self._needs_cors() if cors is None else bool(cors)
         try:
             self.send_response(code)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
+            if use_cors:
+                self._send_cors_headers()
             self.end_headers()
-            self.wfile.write(body)
+            if not getattr(self, "_head_only", False):
+                self.wfile.write(body)
         except (BrokenPipeError, ConnectionResetError):
             pass
 
@@ -2532,7 +2724,31 @@ class Handler(BaseHTTPRequestHandler):
             raise ValueError("request body missing or too large")
         return self.rfile.read(n)
 
+    def do_OPTIONS(self):
+        try:
+            if not self._host_ok():
+                return self._json(403, {"error": "forbidden host"})
+            self.send_response(204)
+            self._send_cors_headers()
+            self.send_header("Access-Control-Max-Age", "86400")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+
+    def do_HEAD(self):
+        self._head_only = True
+        try:
+            self._handle_get()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        except Exception as e:  # noqa: BLE001
+            self._json(500, {"error": str(e)[:500]})
+        finally:
+            self._head_only = False
+
     def do_GET(self):
+        self._head_only = False
         try:
             self._handle_get()
         except (BrokenPipeError, ConnectionResetError):
@@ -2589,12 +2805,28 @@ class Handler(BaseHTTPRequestHandler):
                 ctype = "image/png"
             elif suf == ".pdf":
                 ctype = "application/pdf"
+            elif suf == ".mp3":
+                ctype = "audio/mpeg"
+            elif suf in (".mp4", ".m4v"):
+                ctype = "video/mp4"
+            elif suf == ".mov":
+                ctype = "video/quicktime"
+            elif suf == ".webm":
+                ctype = "video/webm"
+            elif suf == ".mkv":
+                ctype = "video/x-matroska"
+            elif suf == ".m4a":
+                ctype = "audio/mp4"
+            elif suf == ".wav":
+                ctype = "audio/wav"
+            elif suf == ".vtt":
+                ctype = "text/vtt; charset=utf-8"
             cache_ctrl = (
                 "public, max-age=300"
                 if ("/session/thumbs/" in path or "/session/frames/" in path)
                 else "no-store"
             )
-            return self._file(target, ctype, cache_control=cache_ctrl)
+            return self._file(target, ctype, cache_control=cache_ctrl, cors=True)
 
         if path == "/api/health":
             import studio.claude_sdk_engine
@@ -2638,6 +2870,12 @@ class Handler(BaseHTTPRequestHandler):
 
         if m := re.fullmatch(r"/api/eval/snapshot/([A-Za-z0-9_.-]{4,120})", path):
             return self._eval_get_snapshot(m.group(1))
+
+        if m := re.fullmatch(r"/api/podcast/job/([A-Za-z0-9_-]{4,80})", path):
+            return self._podcast_get_job(m.group(1))
+
+        if m := re.fullmatch(r"/api/podcast/([A-Za-z0-9][A-Za-z0-9._-]{0,127})", path):
+            return self._podcast_get_manifest(m.group(1))
 
         if path == "/api/trace_log":
             raw_slug = (query.get("slug") or [""])[0]
@@ -2749,6 +2987,8 @@ class Handler(BaseHTTPRequestHandler):
             return self._eval_arena_match()
         if path == "/api/eval/arena/vote":
             return self._eval_arena_vote()
+        if path == "/api/podcast/generate":
+            return self._podcast_generate()
         self._json(404, {"error": "not found"})
 
     def _session_init(self):
@@ -3912,18 +4152,161 @@ class Handler(BaseHTTPRequestHandler):
         except Exception as e:  # noqa: BLE001
             return self._json(500, {"error": str(e)[:500]})
 
-    def _file(self, p: Path, ctype: str, cache_control: str = "no-store") -> None:
+    def _podcast_generate(self):
+        try:
+            req = json.loads(self._body(32768))
+            if not isinstance(req, dict):
+                return self._json(400, {"error": "JSON object expected"}, cors=True)
+            raw_slug = str(req.get("slug") or "").strip()
+            slug = _sanitize_slug(raw_slug) if raw_slug else ""
+            if raw_slug and not slug:
+                return self._json(400, {"error": "invalid slug"}, cors=True)
+            video_path = str(req.get("video_path") or "").strip() or None
+            if video_path:
+                vp_res = Path(video_path).expanduser().resolve()
+                runs_res = RUNS_DIR.resolve()
+                try:
+                    vp_res.relative_to(runs_res)
+                except ValueError:
+                    return self._json(400, {"error": "video_path must reside inside runs/"}, cors=True)
+                video_path = str(vp_res)
+            youtube_url = str(req.get("youtube_url") or "").strip() or None
+            if not slug and not video_path and not youtube_url:
+                return self._json(
+                    400,
+                    {"error": "slug, video_path, or youtube_url is required"},
+                    cors=True,
+                )
+            tts_provider = str(req.get("tts_provider") or "auto").strip().lower()
+            if tts_provider not in ("auto", "kokoro", "say"):
+                return self._json(
+                    400,
+                    {"error": f"unsupported tts_provider '{tts_provider}'"},
+                    cors=True,
+                )
+            voice_a = str(req.get("voice_a") or "af_heart").strip() or "af_heart"
+            voice_b = str(req.get("voice_b") or "am_fenrir").strip() or "am_fenrir"
+            if not re.match(r"^[a-z]{2}_[a-z0-9_]+$", voice_a):
+                return self._json(400, {"error": f"invalid voice_a '{voice_a}'"}, cors=True)
+            if not re.match(r"^[a-z]{2}_[a-z0-9_]+$", voice_b):
+                return self._json(400, {"error": f"invalid voice_b '{voice_b}'"}, cors=True)
+            if voice_b.lower() == "am_adam":
+                voice_b = "am_fenrir"
+            force = bool(req.get("force", False))
+            job_id = _submit_podcast_job(
+                slug=slug or None,
+                video_path=video_path,
+                youtube_url=youtube_url,
+                tts_provider=tts_provider,
+                voice_a=voice_a,
+                voice_b=voice_b,
+                force=force,
+            )
+            return self._json(200, {"ok": True, "job_id": job_id}, cors=True)
+        except (ValueError, json.JSONDecodeError) as e:
+            return self._json(400, {"error": str(e) or "invalid podcast generate payload"}, cors=True)
+        except Exception as e:  # noqa: BLE001
+            return self._json(500, {"error": str(e)[:500]}, cors=True)
+
+    def _podcast_get_job(self, job_id: str):
+        snap = _get_podcast_job_snapshot(job_id)
+        if not snap:
+            return self._json(404, {"ok": False, "error": "podcast job not found"}, cors=True)
+        return self._json(200, {"ok": True, "job": snap}, cors=True)
+
+    def _podcast_get_manifest(self, raw_slug: str):
+        slug = _sanitize_slug(raw_slug)
+        if not slug:
+            return self._json(400, {"ok": False, "error": "invalid slug"}, cors=True)
+        try:
+            podcast_pipeline = importlib.import_module("studio.podcast_pipeline")
+            _maybe_dev_reload(podcast_pipeline)
+            manifest = podcast_pipeline.load_podcast_manifest(RUNS_DIR, slug)
+        except Exception:
+            manifest = None
+            mp = RUNS_DIR / slug / "podcast_v7" / "podcast_manifest.json"
+            if mp.is_file():
+                try:
+                    raw = json.loads(mp.read_text(encoding="utf-8"))
+                    if isinstance(raw, dict):
+                        manifest = raw
+                except Exception:
+                    manifest = None
+        if not manifest:
+            return self._json(200, {"ok": False, "exists": False, "slug": slug}, cors=True)
+        out = dict(manifest)
+        out["ok"] = True
+        out["exists"] = True
+        out.setdefault("slug", slug)
+        return self._json(200, out, cors=True)
+
+    def _file(
+        self,
+        p: Path,
+        ctype: str,
+        cache_control: str = "no-store",
+        *,
+        head_only: bool = False,
+        cors: bool | None = None,
+    ) -> None:
         if not p.is_file():
             return self._json(404, {"error": f"missing {p.name}"})
         size = p.stat().st_size
+        is_head = bool(head_only or getattr(self, "_head_only", False))
+        use_cors = self._needs_cors() if cors is None else bool(cors)
+        range_spec = parse_http_byte_range(self.headers.get("Range"), size)
         try:
+            if range_spec == "invalid":
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{size}")
+                self.send_header("Accept-Ranges", "bytes")
+                self.send_header("Content-Length", "0")
+                if use_cors:
+                    self._send_cors_headers()
+                self.end_headers()
+                return
+
+            if isinstance(range_spec, tuple):
+                start, end = range_spec
+                length = end - start + 1
+                self.send_response(206)
+                self.send_header("Content-Type", ctype)
+                self.send_header("Accept-Ranges", "bytes")
+                self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+                self.send_header("Content-Length", str(length))
+                self.send_header("Cache-Control", cache_control)
+                if use_cors:
+                    self._send_cors_headers()
+                self.end_headers()
+                if is_head:
+                    return
+                with p.open("rb") as f:
+                    f.seek(start)
+                    remaining = length
+                    while remaining > 0:
+                        chunk = f.read(min(65536, remaining))
+                        if not chunk:
+                            break
+                        self.wfile.write(chunk)
+                        remaining -= len(chunk)
+                return
+
             self.send_response(200)
             self.send_header("Content-Type", ctype)
+            self.send_header("Accept-Ranges", "bytes")
             self.send_header("Content-Length", str(size))
             self.send_header("Cache-Control", cache_control)
+            if use_cors:
+                self._send_cors_headers()
             self.end_headers()
+            if is_head:
+                return
             with p.open("rb") as f:
-                shutil.copyfileobj(f, self.wfile, 1 << 20)
+                while True:
+                    chunk = f.read(65536)
+                    if not chunk:
+                        break
+                    self.wfile.write(chunk)
         except (BrokenPipeError, ConnectionResetError):
             pass
 

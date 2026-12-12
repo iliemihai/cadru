@@ -124,12 +124,54 @@ for rel in ("ingest/eval.html", "ingest/cadru.html"):
 
 ---
 
-## 5. Recommended Hackathon Next Steps (v7.0 Ideas)
+## 5. v7.1 Podcast Presentation Video Pipeline (30m–4h Video → 2-Host 1080p MP4 + Synced Web Player)
 
-When extending this repo during the hackathon:
-1. **Expand Benchmark Diversity First:** Add 4–5 new genres via `/eval` (`+ Add YouTube URL` / `+ Upload Local Video`): Product Launch Keynote (Apple/Stripe/NVIDIA), Finance/Earnings Call, Vector Science (3Blue1Brown/Kurzgesagt), Sports Broadcast (F1/Tennis), and Film/Documentary. Run `Run Full E2E` with a new `Version Tag` (e.g., `v7.0-exp`) and compare blind in **Elo Arena** against `v6.5-baseline`.
-2. **High-Leverage Product Features for Hackathon Demo:**
-   - One-click **Export Bundle** (ZIP with interactive HTML deck, PDF deck, 2× PNG infographic, CSV+SVG charts, and speaker notes).
-   - **Live Video-Linked Interactive Player** (clicking any slide, infographic plate, or chart bar seeks the embedded YouTube/local video to `data-t` with instant source quote overlay).
-   - **Real-Time Streaming Progress & Per-Slide Regenerate** in Studio UI with custom user instruction (`"make slide 4 darker"`, `"turn chart 2 into a timeline"`).
-3. **Never Overfit Without Eval Evidence:** Always freeze a baseline snapshot before modifying prompts/engines, run deterministic checks (`py_compile` + Playwright DOM/SVG checks) before burning LLM tokens, and verify wins via blind A/B Arena matches.
+Built and verified live on **Adobe MAX 2026 Opening Keynote (2h 33m / 153 min, 0 YouTube chapters)** (`slug: 7c5a80a6_adobe_max_2026_opening_keyno`).
+
+### Module Map (`studio/` + `ingest/`)
+1. `studio/long_video_segmenter.py` — **2-Level Anti-Starvation Segmentation + Adaptive `dhash64` Frames**:
+   - Uses real YouTube chapters if present (rejecting auto-equal `Section N` chunks & ADs); otherwise runs 1 fast `claude-sonnet-5-5` call over a 1-line-per-minute transcript index (finds all 13–16 real semantic chapters of a 2.5h keynote in ~3.5s).
+   - Splits long chapters into bounded leaves (`<= 15m / 1800 words`), preserving **100% verbatim ASR** (zero truncation) + adaptive `2–12` `dhash64`-unique frames packed into `1–3` `2×2` Vision sheets (no raw noisy OCR fed to Map workers).
+   - Exports `build_long_video_segments`, `extract_sharp_frame_on_demand`, `find_source_video_path`.
+2. `studio/podcast_architect.py` — **Parallel Multimodal Map (`6× claude-sonnet-5-5`) + Central Narrative Architect (`claude-opus-5-5`)**:
+   - Extracts globally unique `S01_F01..` atomic facts + visual observations per leaf (`understanding/<seg_id>.json`).
+   - Reduces into dynamic `3–7` thematic **Pillars**, **Single Slide Ownership** (`V00`, `V01..V0K`, `V_recap`), and verified strictly-backward cross-pillar **Callbacks** (`blueprint.json`).
+3. `studio/podcast_dialogue.py` — **High-Freedom 2-Host Dialogue Writer (`claude-sonnet-5-5`)**:
+   - Locked hosts: **Maya (`A`, enthusiastic female)** + **Liam (`B`, analytical male)**, section-by-section with rolling memory (`last 14 turns` + `spoken_anchors`), concrete naming & verb-tense rules, cliché ban-list retry, and `blueprint_hash` cache guard (`podcast_turns.json`).
+4. `studio/podcast_audio.py` — **Local Kokoro-82M Multi-Voice TTS + Broadcast Mastering**:
+   - Auto-detects `mlx_audio` → `kokoro_onnx` (`~/.cache/kokoro_onnx/kokoro-v1.0.onnx` + `voices-v1.0.bin`, `af_heart` Maya + `am_fenrir`/`bm_fable` Liam, blocking `am_adam`) → macOS `say` fallback.
+   - Dynamic per-`speech_act` speed modulation, sample-exact 24kHz NumPy stitching (`-85ms` interjection overlap, `+145ms` normal handoff, `+340ms` visual change pause, `-54dB` pink room tone), `loudnorm` `-16 LUFS` CBR 192k `podcast.mp3`, 200-bucket `waveform_peaks`, `subtitles.vtt`, `turn_timings.json`.
+5. `studio/podcast_video.py` — **Vision-Verified Frame Picker + Unified 1920×1080 Plates + FFmpeg Concat MP4**:
+   - `_select_best_verified_frame`: 4-candidate `2×2` contact sheet judged by `claude-sonnet-5-5` Vision to prefer direct full-screen UI feeds / clean speaker portraits and reject dark auditorium wide shots or skewed stage projections.
+   - Per-turn sub-demo beat cuts (`>= 45s` shift from slide base), Hero-framed Cover (`V00`), Visual Highlights Recap (`V_recap`), readable hero-photo Callback PiP card, and `libx264 -tune stillimage` concat assembly (~15–17 MB crisp 1080p `final.mp4`, zero `drawtext`/`libass` dependency).
+6. `studio/podcast_pipeline.py` & `studio/podcast_eval.py` — Full 6-stage CLI/API orchestrator (`python3 -m studio.podcast_pipeline --slug <slug>`) + deterministic & LLM faithfulness evaluator (`evaluate_podcast_run`, `evaluate_boundary_f1`).
+7. `ingest/cadru_server.py` & `ingest/cadru.html` — RFC 7233 `206 Partial Content` streaming, job deduplication, same-origin CORS guard, `/api/podcast/*`, and the **Podcast Video** Studio tab.
+
+### Fast Iteration Commands (For Upgrading Visuals Without Re-Running 5-Min LLMs!)
+```bash
+# Full E2E pipeline from any session slug (or --youtube-url "https://..."):
+python3 -m studio.podcast_pipeline --slug 7c5a80a6_adobe_max_2026_opening_keyno --tts-provider auto
+
+# FAST (~25s) video-only re-render reusing existing blueprint.json + turn_timings.json + podcast.mp3:
+python3 -c "
+import json
+from pathlib import Path
+from studio.podcast_video import render_podcast_video
+base = Path('runs/7c5a80a6_adobe_max_2026_opening_keyno')
+out = base / 'podcast_v7'
+render_podcast_video(base/'session', json.loads((out/'blueprint.json').read_text()), json.loads((out/'turn_timings.json').read_text()), out, force=True)
+"
+
+# Deterministic + Faithfulness Eval:
+python3 -c "
+import json
+from studio.podcast_eval import evaluate_podcast_run
+print(json.dumps(evaluate_podcast_run('runs/7c5a80a6_adobe_max_2026_opening_keyno/podcast_v7', run_faithfulness_judge=False), indent=2))
+"
+```
+
+### Known Remaining Anti-Slop Opportunities (Best Places to Push Quality Further)
+1. **Motion & Editorial Direction in `studio/podcast_video.py`:** Plates are still static per-turn PNGs (no subtle Ken Burns zoom on spotlight frames, no smooth crossfade between cuts, no progressive bullet/chart animation, and the dark-card/pill framing still reads slightly "dark SaaS dashboard" rather than **Vox / The Verge / Apple Keynote** editorial video).
+2. **Dynamic Captions:** Bottom HUD currently holds a full 2-line turn static for ~10–12s instead of word/phrase-highlighted captions.
+3. **Voice Expressiveness:** Local Kokoro-82M (`kokoro_onnx`) is fast and free (~15s total), but adding an optional expressive TTS backend (e.g., ElevenLabs / Gemini TTS / OpenAI Audio) in `podcast_audio.py` would elevate human warmth/laughter for stage demos.
+4. **Strict FFmpeg Constraint on This Mac:** Homebrew `ffmpeg` here is built **without `libass` or `libfreetype`**, so `drawtext`/`ass`/`subtitles` filters do NOT exist — bake typography via Playwright/Pillow/SVG or Canvas, and composite/animate via standard FFmpeg filters (`zoompan`, `xfade`, `overlay`, `scale`, `crop`).

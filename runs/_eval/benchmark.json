@@ -40,6 +40,17 @@
       "source_ref": "Steve_Vai_Guitar_Lesson.mp4",
       "added_at": "2026-12-08T19:25:55Z",
       "updated_at": "2026-12-08T19:25:55Z"
+    },
+    "7c5a80a6_adobe_max_2026_opening_keyno": {
+      "slug": "7c5a80a6_adobe_max_2026_opening_keyno",
+      "title": "Adobe MAX 2026 Opening Keynote",
+      "genre": "Keynote / Product Launch",
+      "tier": "HYBRID",
+      "duration_s": 9177.97,
+      "source_type": "youtube",
+      "source_ref": "https://www.youtube.com/watch?v=BhId0EeP-NI",
+      "added_at": "2026-12-11T23:41:18Z",
+      "updated_at": "2026-12-11T23:42:19Z"
     }
   },
   "removed_slugs": [
